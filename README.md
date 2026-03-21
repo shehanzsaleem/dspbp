@@ -57,6 +57,15 @@ dspbp -i 'blueprint.txt' info
 
 See [here](https://pypi.org/project/dspbp/).
 
+## Blueprint format compatibility
+
+The game's blueprint text format uses a comma-separated header after the `BLUEPRINT:` prefix. Older game versions used **12 fields**; newer versions (e.g. 0.10.32.x and later) use **15 fields**, with three extra fields after `icon_text`. dspbp supports both:
+
+- **12-field (legacy):** `0, layout, icon0..icon4, 0, timestamp, game_version, icon_text, desc"<base64>"`.
+- **15-field (current):** same as above with three additional header fields before `desc`; these are preserved when editing and written back unchanged.
+
+If you see "Expected 12 CSV elements, got 15", you were using an older dspbp build; update to a release that supports the 15-field format.
+
 ## Acknowledgements
 
 * Thanks to johndoe31415 and his https://github.com/johndoe31415/dspbptk. He

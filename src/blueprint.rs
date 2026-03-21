@@ -16,13 +16,24 @@ use serde::{Deserialize, Serialize};
 
 use crate::md5::{Algo, MD5Hash, MD5};
 
+/// Extra CSV header fields introduced in newer DSP versions (e.g. 15-field format).
+/// Preserved for round-trip; exact meaning may vary by game version.
 #[cfg_attr(feature = "dump", derive(Serialize, Deserialize))]
 pub struct Blueprint {
+    /// First header field (0 in legacy format; may be non-zero in newer DSP).
+    #[cfg_attr(feature = "dump", serde(default))]
+    pub header_fixed0_1: u32,
     pub layout: u32,
     pub icons: [u32; 5],
     pub timestamp: u64,
     pub game_version: String,
     pub icon_text: String,
+    /// Second fixed header field (0 in legacy format; may be non-zero in newer DSP).
+    #[cfg_attr(feature = "dump", serde(default))]
+    pub header_fixed0_2: u32,
+    /// Extra header fields between icon_text and desc (present in 15-field format).
+    #[cfg_attr(feature = "dump", serde(default))]
+    pub extra_header_fields: Vec<String>,
     pub desc: String,
     pub data: BlueprintData,
 }
@@ -106,18 +117,28 @@ impl Blueprint {
         }
         data = &data[PREFIX.len()..];
 
+        // BLUEPRINT header CSV: 0, layout, icon0..icon4, 0, timestamp, game_version, icon_text,
+        // [optional extra fields...], desc"b64data
+        // Legacy format: 12 fields. Newer DSP (e.g. 0.10.32): 15 fields (3 extra after icon_text).
         let fields: Vec<&str> = data.split(',').collect();
-        if fields.len() != 12 {
+        if fields.len() < 12 {
             return Err(some_error(format!(
-                "Expected 12 CSV elements, got {}",
+                "Expected at least 12 CSV elements, got {}",
                 fields.len()
             )));
         }
 
         let [fixed0_1, layout]: [&str; 2] = fields[0..2].try_into().unwrap();
         let icons = &fields[2..7];
-        let [fixed0_2, timestamp, game_version, icon_text, desc_plus_b64data]: [&str; 5] =
-            fields[7..12].try_into().unwrap();
+        let fixed0_2 = fields[7];
+        let timestamp = fields[8];
+        let game_version = fields[9];
+        let icon_text = fields[10];
+        let extra_header_fields: Vec<String> = fields[11..fields.len() - 1]
+            .iter()
+            .map(|s| (*s).to_string())
+            .collect();
+        let desc_plus_b64data = fields.last().unwrap();
         let [desc, b64data]: [&str; 2] = desc_plus_b64data
             .split('"')
             .collect::<Vec<&str>>()
@@ -133,22 +154,18 @@ impl Blueprint {
         let fixed0_2: u32 = Self::int(fixed0_2, "fixed0_2")?;
         let timestamp = Self::int(timestamp, "timestamp")?;
 
-        if fixed0_1 != 0 {
-            return Err(some_error("fixed0_1 is not 0"));
-        }
-        if fixed0_2 != 0 {
-            return Err(some_error("fixed0_2 is not 0"));
-        }
-
         let (data, raw_bp) = Self::unpack_data(b64data)?;
 
         Ok((
             Self {
+                header_fixed0_1: fixed0_1,
                 layout,
                 icons: icons.try_into().unwrap(),
                 timestamp,
                 game_version: game_version.into(),
                 icon_text: icon_text.into(),
+                header_fixed0_2: fixed0_2,
+                extra_header_fields,
                 desc: desc.into(),
                 data,
             },
@@ -157,16 +174,40 @@ impl Blueprint {
     }
     pub fn into_bp_string(&self, level: u32) -> anyhow::Result<String> {
         let icons = self.icons.map(|x| x.to_string()).join(",");
-        let mut out = format!(
-            "BLUEPRINT:0,{},{},0,{},{},{},{}\"{}",
-            self.layout,
-            icons,
-            self.timestamp,
-            self.game_version,
-            self.icon_text,
-            self.desc,
-            self.pack_data(Compression::new(level))?
-        );
+        let extra = self
+            .extra_header_fields
+            .iter()
+            .map(String::as_str)
+            .collect::<Vec<_>>()
+            .join(",");
+        let mut out = if extra.is_empty() {
+            format!(
+                "BLUEPRINT:{},{},{},{},{},{},{},{}\"{}",
+                self.header_fixed0_1,
+                self.layout,
+                icons,
+                self.header_fixed0_2,
+                self.timestamp,
+                self.game_version,
+                self.icon_text,
+                self.desc,
+                self.pack_data(Compression::new(level))?
+            )
+        } else {
+            format!(
+                "BLUEPRINT:{},{},{},{},{},{},{},{},{}\"{}",
+                self.header_fixed0_1,
+                self.layout,
+                icons,
+                self.header_fixed0_2,
+                self.timestamp,
+                self.game_version,
+                self.icon_text,
+                extra,
+                self.desc,
+                self.pack_data(Compression::new(level))?
+            )
+        };
         let hash = Self::hash(&out);
         write!(&mut out, "\"").unwrap();
         for b in hash {

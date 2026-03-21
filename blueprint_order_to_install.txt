@@ -1,0 +1,59 @@
+000 - Early Foundations
+001 - Starter Oil
+002 - Starter 10 Energetic Graphene
+003 - Starter Red Science
+004 - 24 Thermal Power Plants (Coal and Refined Oil)
+005 - Remove Coal Later
+006 - Unlock 900 Facilities
+007 - 24 Refineries Blueprint
+008 - Destroy Starter Oil
+009 - X Ray Cracking Starter
+010 - Starter 10X Water Pump
+011 - Wind Turbine for Planet
+012 - Manual Titanium Mine - Take a bunch of Hydrogen with you
+013 - 80 Yellow - Titanium Alloy Upgrade
+014 - 120 Yellow - Interstellar Logistics Upgrade
+015 - 2 - Interstellar Logistics Stations
+016 - 2 - Interstellar Logistics Ships
+017 - 1000 Titanium Ingots
+018 - 1200 for Science
+019 - 320 for Logistics Station x 2
+020 - 480 for Logistics Ship x 4
+021 - Starter Yellow Science
+022 - Polar Yellow Science Upgrade
+023 - Interstellar Logistics Part 1 and Part 2
+024 - Link Silicone and Titanium Import
+025 - Start Modular Building
+026 - BluePrints #4
+027 - Sorters Mk3 360/min
+028 - Plan Mining of all Ores across the Home planet
+029 - Queue Logistics Carrier Capacity Upgrades x3 and Logistics Carrier Engine Speed x2
+030 - Mid Game Blue Science
+031 - Smelters - Mid Game Iron Ingot Smelter
+032 - Smelters - Mid Game Copper Ingot Smelter
+033 - Smelters - Mid Game Magnets Smelter
+034 - Products Midgame Circuits v3 - Downgrade 3x
+035 - Products Midgame Mid Game Magnetic Coils
+036 - From Scratch - MK3 Belts
+037 - More Yellow Science (Initial)
+038 - Early Game Titanium Smelter
+039 - Early Game Diamond Smelter
+040 - Early Game Organic Crystals
+041 - Crystal Silicone Smelter Early Game
+042 - Oil Refinery - Planetary Science Plasma Refining
+043 - Oil Refinery - XRay Cracking Mid Game (Make Myself)
+044 - Planetary Science Plastic
+045 - Organic Crystal Mid Game x 24
+046 - Energetic Graphite Smelter Early Game
+047 - Electromagnetic Turbine Early Game
+048 - Super Magnetic Rings Early Game
+049 - Make Battery and Charge Starter & Gas Extractor Upgrade
+050 - 216MW Hydrogen Power
+051 - Lay 40 Gas Extractors
+052 - Graphene Starter
+053 - MK3 Belts ILS
+054 - PLS Early Midgame Sulfuric Acid
+055 - Titanium Alloy Bars Smelter
+056 - PLS (Late Game) - Deuteron Fuel 10 Per Sec
+057 - Setup All Smelting Factories with ILS
+058 - 14 Blueprints

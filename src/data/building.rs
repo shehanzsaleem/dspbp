@@ -1,4 +1,5 @@
-use binrw::{BinRead, BinWrite};
+use binrw::io::{Read, Seek};
+use binrw::{BinRead, BinResult, BinWrite, Endian};
 use num_enum::TryFromPrimitiveError;
 #[cfg(feature = "dump")]
 use serde::{Deserialize, Serialize};
@@ -15,9 +16,68 @@ fn b_is(i: ItemId<u16>, f: fn(&DSPItem) -> bool) -> bool {
     i.try_into().as_ref().map(f).unwrap_or(false)
 }
 
+/// In blueprint v1, Unknown param is param_count u32s. In v2, it is param_count bytes (opaque).
+#[cfg_attr(feature = "dump", derive(Serialize, Deserialize))]
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct UnknownParamData(pub Vec<u8>);
+
+/// Args for UnknownParamData (version and param_count; building unused but required by derive).
+#[derive(Clone, Copy, binrw::NamedArgs)]
+pub struct UnknownParamDataArgs {
+    pub param_count: usize,
+    pub building: super::traits::ItemId<u16>,
+    pub version: u32,
+}
+
+impl Default for UnknownParamDataArgs {
+    fn default() -> Self {
+        Self {
+            param_count: 0,
+            building: super::traits::ItemId(0u16),
+            version: 0,
+        }
+    }
+}
+
+impl BinRead for UnknownParamData {
+    type Args<'a> = UnknownParamDataArgs;
+
+    fn read_options<R: Read + Seek>(
+        reader: &mut R,
+        _endian: Endian,
+        args: Self::Args<'_>,
+    ) -> BinResult<Self> {
+        let version = args.version;
+        let param_count = args.param_count;
+        let byte_count: usize = if version >= 2 {
+            param_count
+        } else {
+            param_count.saturating_mul(4)
+        };
+        let mut buf = vec![0u8; byte_count];
+        reader.read_exact(&mut buf)?;
+        Ok(UnknownParamData(buf))
+    }
+}
+
+impl BinWrite for UnknownParamData {
+    type Args<'a> = UnknownParamDataArgs;
+
+    fn write_options<W: binrw::io::Write + Seek>(
+        &self,
+        writer: &mut W,
+        _endian: Endian,
+        _args: Self::Args<'_>,
+    ) -> BinResult<()> {
+        use binrw::io::Write;
+        writer.write_all(&self.0)?;
+        Ok(())
+    }
+}
+
 #[cfg_attr(feature = "dump", derive(Serialize, Deserialize))]
 #[derive(BinRead, BinWrite)]
-#[br(import { param_count: usize, building: ItemId<u16> })]
+#[br(import { param_count: usize, building: ItemId<u16>, version: u32 })]
 #[br(pre_assert(param_count <= 32768))]
 pub enum BuildingParam {
     #[br(pre_assert(b_is(building, DSPItem::is_station)))]
@@ -32,9 +92,8 @@ pub enum BuildingParam {
         Option<Belt>,
     ),
     Unknown(
-        #[br(count = param_count)]
-        #[br(little)]
-        Vec<u32>,
+        #[br(args { param_count, building, version })]
+        UnknownParamData,
     ),
 }
 
@@ -82,11 +141,44 @@ pub struct BuildingHeader {
     pub parameter_count: u16,
 }
 
+fn write_building_param<W: binrw::io::Write + Seek>(
+    param: &BuildingParam,
+    writer: &mut W,
+    endian: Endian,
+    (param_count, building, version): (usize, ItemId<u16>, u32),
+) -> BinResult<()> {
+    use binrw::BinWrite;
+    match param {
+        BuildingParam::Station(s) => s.write_options(writer, endian, ())?,
+        BuildingParam::Belt(b) => b.write_options(writer, endian, ())?,
+        BuildingParam::Unknown(u) => {
+            let args = UnknownParamDataArgs {
+                param_count,
+                building,
+                version,
+            };
+            u.write_options(writer, endian, args)?;
+        }
+    }
+    Ok(())
+}
+
 #[cfg_attr(feature = "dump", derive(Serialize, Deserialize))]
 #[derive(BinRead, BinWrite)]
+#[br(import(version: u32))]
+#[bw(import(version: u32))]
 pub struct Building {
     pub header: BuildingHeader,
-    #[br(args { param_count: header.parameter_count as usize, building: header.item_id })]
+    #[br(args {
+        param_count: header.parameter_count as usize,
+        building: header.item_id,
+        version,
+    })]
+    #[bw(write_with = write_building_param, args(
+        header.parameter_count as usize,
+        header.item_id,
+        version,
+    ))]
     pub param: BuildingParam,
 }
 
