@@ -1,0 +1,3 @@
+FAIL-mangled
+  fields=15 gameversion=0.10.34.28470 datahdr_version=2 rawbytes=6111
+  header=['1', '10', '1109', '0', '0', '0', '0', '0', '639077895372207075', '0.10.34.28470', '2%20-%2010%20Energetic%20Graphene']

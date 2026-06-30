@@ -1,0 +1,146 @@
+{
+  "categories": [
+    {
+      "count": 22,
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸",
+      "example": "mangled: 000 - Early Foundations (1).txt"
+    },
+    {
+      "count": 4,
+      "err": "Error: assertion failed: `header.version >= 1 && header.version <= 2` ",
+      "example": "zip: Polar Hub w Exchangers.txt"
+    }
+  ],
+  "fails": [
+    {
+      "tag": "zip",
+      "path": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Polar Hub w Exchangers.txt",
+      "err": "Error: assertion failed: `header.version >= 1 && header.version <= 2` at 0x0"
+    },
+    {
+      "tag": "zip",
+      "path": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Power + Solar.txt",
+      "err": "Error: assertion failed: `header.version >= 1 && header.version <= 2` at 0x0"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\000 - Early Foundations (1).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\001 - Starter Oil (2).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\001 - Starter Oil (3).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\002 - Starter 10 Energetic Graphene.txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\004 - 24 Thermal Power Plants (Coal and Refined Oil).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\007 - 24 Refineries Blueprint (1).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\007 - 24 Refineries Blueprint (4).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\009 - X Ray Cracking Starter (1).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\009 - X Ray Cracking Starter (2).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\011 - Wind Turbine for Planet (1).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\012 - Manual Titanium Mine - Take a bunch of Hydrogen with you.txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\015 - 2 - Interstellar Logistics Stations (3).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\015 - 2 - Interstellar Logistics Stations (4).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\022 - Polar Yellow Science Upgrade (7).txt",
+      "err": "Error: assertion failed: `header.version >= 1 && header.version <= 2` at 0x0"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\023 - Interstellar Logistics Part 1 and Part 2.txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\027 - Sorters Mk3 360-min (1).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\027 - Sorters Mk3 360-min.txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\030 - Mid Game Blue Science (2).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\038 - Early Game Titanium Smelter (5).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\045 - Organic Crystal Mid Game x 24 (1).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\045 - Organic Crystal Mid Game x 24.txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\049 - Make Battery and Charge Starter & Gas Extractor Upgrade.txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\050 - 216MW Hydrogen Power (4).txt",
+      "err": "Error: assertion failed: `header.version >= 1 && header.version <= 2` at 0x0"
+    },
+    {
+      "tag": "mangled",
+      "path": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\052 - Graphene Starter (2).txt",
+      "err": " ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸"
+    }
+  ]
+}

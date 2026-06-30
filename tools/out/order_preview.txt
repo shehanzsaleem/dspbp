@@ -1,0 +1,294 @@
+=== FLAT PLAY-ORDER PLAYLIST ===
+
+001  [0/  10]  #01 Circuits + Coils
+002  [0/  20]  #02 Smelters
+003  [0/  30]  #03 Storage
+004  [0/  31]  #3.1 Storage
+005  [0/  40]  #04 Gears
+006  [0/  41]  #4.1 Gears
+007  [0/  50]  #05 Belt+Sorter+Assembler
+008  [0/  60]  #06 Miner + Smelter + Tesla
+009  [0/  70]  #07 Storage + Wind + Splitter
+010  [0/  80]  #08 Power + Engine + Pump
+011  [0/  90]  #09 Monitor + Lab + Tank
+012  [0/ 100]  #10 Steel Smelting
+013  [0/ 110]  #11 Chemicals
+014  [0/ 120]  #12 Logistics Drone Upgrade
+015  [0/ 500]  Starter Oil
+016  [1/ 110]  Early Foundations - v1
+017  [1/ 110]  Early Foundations - v2
+018  [1/ 110]  Early Foundations - v3
+019  [1/ 110]  Early Foundations - v4
+020  [1/ 112]  Starter Oil - v2
+021  [1/ 112]  Starter Oil - v3
+022  [1/ 116]  Wind Turbine for Planet - v1
+023  [1/ 118]  24 Thermal Power Plants (Coal and Refined Oil)
+024  [1/ 118]  Power + Solar
+025  [1/ 118]  Power + Solar 2
+026  [1/ 118]  Solar + Signal Tower
+027  [1/ 120]  24 Refineries Blueprint - v1
+028  [1/ 120]  24 Refineries Blueprint - v4
+029  [1/ 122]  Starter 10 Energetic Graphene
+030  [1/ 124]  X Ray Cracking Starter - v1
+031  [1/ 124]  X Ray Cracking Starter - v2
+032  [1/ 126]  Make Battery and Charge Starter & Gas Extractor Upgrade
+033  [1/ 128]  Manual Titanium Mine - Take a bunch of Hydrogen with you
+034  [1/ 142]  Sorters Mk3 360-min
+035  [1/ 142]  Sorters Mk3 360-min - v1
+036  [1/ 150]  Logistics HUB
+037  [1/ 150]  New Early HUB (Upgraded with ILS)
+038  [1/ 150]  New Make Everything HUB
+039  [1/ 150]  Request Everything To Here
+040  [1/ 210]  Iron 120 per sec
+041  [1/ 210]  Smelter - Iron 48 per sec
+042  [1/ 212]  Copper 120 per sec
+043  [1/ 212]  Smelter - Copper 48 per sec
+044  [1/ 214]  Smelter - Stone Brick 240 per sec
+045  [1/ 214]  Smelter - Stone Brick 48 per sec
+046  [1/ 214]  Stone Brick 120 per sec
+047  [1/ 216]  Magnet 80 per sec
+048  [1/ 216]  Magnetic Coil 48 per sec
+049  [1/ 216]  Magnetic Coil 80 per sec
+050  [1/ 216]  Smelter - Magnet 32 per sec
+051  [1/ 218]  Graphite 120 per sec
+052  [1/ 218]  Smelter - Graphite 24 per sec
+053  [1/ 220]  Glass 60 per sec
+054  [1/ 220]  Smelter - Glass 24 per sec
+055  [1/ 222]  Crystal Silicon (Fractal) 120 per sec
+056  [1/ 222]  Crystal Silicon 30 per sec
+057  [1/ 222]  Silicon 60 per sec
+058  [1/ 222]  Smelter - Crystal Silicon 12 per sec
+059  [1/ 222]  Smelter - Silicon 120 per sec
+060  [1/ 222]  Smelter - Silicon 24 per sec
+061  [1/ 224]  Smelter - Steel 40 per sec
+062  [1/ 224]  Smelter - Steel 8 per sec
+063  [1/ 224]  Steel 20 per sec
+064  [1/ 226]  Smelter - Titanium 24 per sec
+065  [1/ 226]  Titanium 60 per sec
+066  [1/ 228]  Diamond (Coal) 30 per sec
+067  [1/ 228]  Diamonds (Kimberlite) 160 per sec
+068  [1/ 228]  Smelter - Diamond (Coal) 12 per sec
+069  [1/ 230]  Early Game Titanium Smelter - v5
+070  [1/ 306]  Circuit 36
+071  [1/ 310]  Blue Science 30
+072  [1/ 310]  Mid Game Blue Science - v2
+073  [1/ 312]  Electric Motor 24
+074  [1/ 312]  Electric Motor 32.5 per sec
+075  [1/ 312]  Electromagnetic Turbine 12.5
+076  [1/ 312]  Electromagnetic Turbine 15 per sec
+077  [1/ 312]  Electromagnetic Turbine 18.75
+078  [1/ 312]  Electromagnetic Turbine 3 per sec
+079  [1/ 312]  Electromagnetic Turbine 4 per sec
+080  [1/ 312]  Electromagnetic Turbine 9.4 per sec
+081  [1/ 314]  Super Magnetic Ring 30
+082  [1/ 314]  Super Magnetic Ring 37.5 per sec
+083  [1/ 314]  Super-Magnetic Ring 19.2 per sec
+084  [1/ 405]  Plasma Refining 32.5
+085  [1/ 406]  Plastic 20.8
+086  [1/ 406]  Plastic 4.8 per sec
+087  [1/ 408]  Sulfuric Acid 10 per sec
+088  [1/ 409]  Graphene (Fire Ice) 48 per sed
+089  [1/ 409]  Graphene 32
+090  [1/ 409]  Graphene 40 per sec
+091  [1/ 409]  Graphene 8 per sec
+092  [1/ 409]  Graphene 80 per sec
+093  [1/ 409]  Graphene Starter - v2
+094  [1/ 410]  Red Science 1 of 8
+095  [1/ 410]  Red Science 2 of 8
+096  [1/ 410]  Red Science 3 of 8
+097  [1/ 410]  Red Science 30
+098  [1/ 410]  Red Science 4 of 8
+099  [1/ 410]  Red Science 5 of 8
+100  [1/ 410]  Red Science 6 of 8
+101  [1/ 410]  Red Science 7 of 8
+102  [1/ 410]  Red Science 8 of 8
+103  [1/ 410]  Red Science Complete
+104  [1/ 412]  216MW Hydrogen Power
+105  [1/ 412]  Hydrogen Fuel 8 per sec
+106  [1/ 414]  Fractionator
+107  [1/ 414]  Fractionator 28.8
+108  [1/ 414]  Fractionator 43.2 per sec
+109  [1/ 414]  Refractionator 48
+110  [1/ 414]  Refractionator 57.6
+111  [1/ 505]  Titanium Alloy 35 per sec
+112  [1/ 505]  Titanium Alloy 60
+113  [1/ 505]  Titanium Alloy 7.2 per sec
+114  [1/ 505]  Titanium Crystal 24
+115  [1/ 505]  Titanium Glass 33
+116  [1/ 505]  Titanium Glass 54
+117  [1/ 506]  Frame Material 26.25
+118  [1/ 506]  Frame Material 9.6 per sec
+119  [1/ 507]  Organic Crystal Mid Game x 24
+120  [1/ 507]  Organic Crystal Mid Game x 24 - v1
+121  [1/ 510]  Structure Matrix (YELLOW) (Final) 5 per sec
+122  [1/ 510]  Structure Matrix (YELLOW) (Initial) 5 per sec
+123  [1/ 510]  Yellow Science + Proliferator
+124  [1/ 510]  Yellow Science 1 of 3
+125  [1/ 510]  Yellow Science 2 of 3
+126  [1/ 510]  Yellow Science 3 of 3
+127  [1/ 510]  Yellow Science 30
+128  [1/ 512]  2 - Interstellar Logistics Stations - v3
+129  [1/ 512]  2 - Interstellar Logistics Stations - v4
+130  [1/ 512]  Interstellar Logistics Part 1 and Part 2
+131  [1/ 512]  Mid Hub + ILS
+132  [1/ 520]  Generic 2 Item 48 Assembler Build
+133  [1/ 520]  Generic 3 Item 48 Assembler Build
+134  [1/ 520]  Starter Turbines 1.5 per sec
+135  [1/ 600]  Matrix Labs 37.5
+136  [1/ 605]  Processor 18.75 per sec
+137  [1/ 605]  Processor 18.75 per sec
+138  [1/ 605]  Processor 18.8
+139  [1/ 605]  Processor 21
+140  [1/ 605]  Processor 3 per sec (1 of 2)
+141  [1/ 605]  Processor 3 per sec (2 of 2)
+142  [1/ 605]  Processor 8.6 per sec
+143  [1/ 606]  Particle Broadband  24.6
+144  [1/ 606]  Particle Broadband 7.2 per sec
+145  [1/ 607]  Particle Container 14.4 per sec
+146  [1/ 607]  Particle Container 16.9
+147  [1/ 607]  Particle Container 28 per sec
+148  [1/ 608]  Carbon Nanotube (Spiniform) 50 per sec
+149  [1/ 608]  Carbon Nanotubes 14.4 per sec
+150  [1/ 608]  Carbon Nanotubes 20 per sec
+151  [1/ 608]  Carbon Nanotubes 40 per sec
+152  [1/ 609]  Casimir Crystal 16.8
+153  [1/ 609]  Casimir Crystal 26
+154  [1/ 610]  Information Matrix (PURPLE) (Final) 5 per sec
+155  [1/ 610]  Information Matrix (PURPLE) (Initial) 5 per sec
+156  [1/ 610]  Purple Science (Proliferated)
+157  [1/ 610]  Purple Science + sub components
+158  [1/ 610]  Purple Science 30
+159  [1/ 710]  Green Science + Proliferator
+160  [1/ 710]  MK3 Proliferator
+161  [1/ 710]  Proliferator MK2
+162  [1/ 710]  Proliferator MK3 18.75 per sec
+163  [1/ 710]  Proliferator MK3 18.75 per sec
+164  [1/ 710]  Quantum Chip + Proliferator
+165  [1/ 710]  Self Proliferator
+166  [1/ 710]  Self-Proliferator x2
+167  [1/ 805]  Graviton Lense 3.125 per sec
+168  [1/ 805]  Green Lenses 12.5
+169  [1/ 805]  Green Lenses 9.6 per sec
+170  [1/ 806]  Quantum Chip 12.5
+171  [1/ 806]  Quantum Chips 2.5 per sec
+172  [1/ 807]  Strange Matter 4.8 per sec
+173  [1/ 807]  Strange Matter 5
+174  [1/ 810]  Gravity Matrix (GREEN) (Final) 5 per sec
+175  [1/ 810]  Gravity Matrix (GREEN) (Initial) 4 per sec
+176  [1/ 810]  Green Science 2 per sec
+177  [1/ 810]  Green Science 30
+178  [1/ 812]  Plane Filter 10
+179  [1/ 905]  Extra Solar Launcher (North Pole)
+180  [1/ 905]  Fast DS Builder
+181  [1/ 905]  Solar Sail 78.75
+182  [1/ 905]  Solar Sails 32 per sec
+183  [1/ 905]  Solar Sails 37.5 per sec (Glass)
+184  [1/ 905]  Solar Sails 37.5 per sec (Optical)
+185  [1/ 906]  Photon Combiner 32.5
+186  [1/ 906]  Ray Receiver (South) - Circle 1
+187  [1/ 906]  Ray Receiver (South) - Circle 2
+188  [1/ 906]  Ray Receiver (South) - Circle 3
+189  [1/ 906]  Ray Receiver (South) - Circle 4
+190  [1/ 906]  Ray Receiver (South) 10 GW
+191  [1/ 906]  Ray Receiver 4 Rings
+192  [1/ 908]  Rocket Launcher 16
+193  [1/ 908]  Small Carrier Rocket 1.875 per sec
+194  [1/ 908]  Small Carrier Rockets 20
+195  [1/ 909]  Critical Photon 60
+196  [1/ 909]  DS Components 16.8
+197  [1/ 909]  Dyson Sphere Builder (South Pole)
+198  [1/ 910]  Foundation 18 per sec
+199  [1/1005]  Annihilation Constraint Sphere 3.75
+200  [1/1005]  Antimatter
+201  [1/1005]  Antimatter 30
+202  [1/1005]  Antimatter 30
+203  [1/1005]  Antimatter Fuel 2 per sec
+204  [1/1005]  Antimatter Fuel 6.25
+205  [1/1006]  Deuteron Fuel 10 per sec
+206  [1/1006]  Deuteron Fuel 20
+207  [1/1006]  Deuteron Fuel 9.6 per sec
+208  [1/1010]  All Science 30
+209  [1/1010]  Science Unit 67500 per sec
+210  [1/1010]  White Science 37.5
+211  [1/1110]  1. Polar HUB (Dark Fog)
+212  [1/1110]  2. Polar HUB - Outer Towers
+213  [1/1110]  3a. Polar HUB - Power (Fusion)
+214  [1/1110]  3b. Polar HUB - Power (6 Star)
+215  [1/1110]  3c. Polar HUB - Power (24 Star)
+216  [1/1110]  5. Polar HUB (Complete)
+217  [1/1110]  New Polar HUB (Dark Fog) - Logistics Bots
+218  [1/1110]  New Polar HUB - Logistics Bots
+219  [1/1110]  Polar HUB (Dark Fog materials)
+220  [1/1110]  Polar Hub (Exchanger+Sun)
+221  [1/1110]  Polar Hub w Exchangers
+222  [1/1110]  Polar Science (1 of 4)
+223  [1/1110]  Polar Science (2 of 4)
+224  [1/1110]  Polar Science (3 of 4)
+225  [1/1110]  Polar Science (4 of 4)
+226  [1/1110]  Polar Science Complete
+227  [1/1112]  Central HUB
+228  [1/1112]  Cross Dock Hub
+229  [1/1112]  Galactic Cross Docking Planet
+230  [1/1205]  12 Chargers
+231  [1/1205]  Self-Balanced Exchanger
+232  [2/9999]  New Blueprint 001
+
+=== _Dark Fog Only (58) ===
+  Dark Fog End Game Science/All Science 37.5.txt
+  Dark Fog End Game Science/Blue Science 30.txt
+  Dark Fog End Game Science/Green Science 10.txt
+  Dark Fog End Game Science/Purple Science 10.txt
+  Dark Fog End Game Science/Red Science 30.txt
+  Dark Fog End Game Science/White Science 37.5.txt
+  Dark Fog End Game Science/Yellow Science 30.txt
+  Dark Fog HUB/HUB Module (Mid game).txt
+  Dark Fog HUB/Hub Segment Complete.txt
+  Dark Fog HUB/Starter HUB Module.txt
+  Dark Fog HUB/Starter HUB Storage.txt
+  Death World/BAB (Filtered for Level 9).txt
+  Death World/BAB + 2 Assemblers.txt
+  Death World/Early Game Ammo Factory.txt
+  Death World/Explosive Unit 10 per sec.txt
+  Death World/Landfall Fortress.txt
+  Death World/Landfill Fortress (Equator).txt
+  Death World/Laser Farm.txt
+  Death World/MIssiles MK2 12.5 per sec.txt
+  Death World/Micro HUB.txt
+  Death World/Missile Factory 2.4 per sec.txt
+  Death World/Planet Defogger.txt
+  Death World/Polar Dark Fog Farm.txt
+  Death World/Polar Defogger.txt
+  Death World/Polar Farm.txt
+  Death World/Precision Drone + BAB.txt
+  Death World/Smallest Possible Missile Factory.txt
+  Death World/Starter Blue Science.txt
+  Death World/Starter Missile Factory (Complete).txt
+  Intermediate (Re-composing)/Deuteron Fuel 20 (ILS).txt
+  Intermediate (Re-composing)/Processor 37.5 (ILS).txt
+  Intermediate (Re-composing)/Processor 37.5.txt
+  Intermediate (Re-composing)/Quantum Chips 5 (ILS).txt
+  Intermediate (Re-composing)/Rockets 3.75 (ILS).txt
+  Intermediate (Re-composing)/Rockets 3.75.txt
+  Intermediate (Re-composing)/Solar Sails 75 (ILS).txt
+  Intermediate (Re-composing)/Solar Sails 75.txt
+  Intermediate (Re-composing)/Titanium Alloy 120 (ILS).txt
+  Loot Sorter/Dark Fog Loot Sorter Level 0+.txt
+  Loot Sorter/Dark Fog Loot Sorter Level 12+.txt
+  Loot Sorter/Dark Fog Loot Sorter Level 3+.txt
+  Loot Sorter/Dark Fog Loot Sorter Level 6+.txt
+  Loot Sorter/Dark Fog Loot Sorter Level 9+.txt
+  Misc/Blue Science 30.txt
+  Misc/Quantum Chips 5.txt
+  Smelters (Negentropy)/Copper 120.txt
+  Smelters (Negentropy)/FORGE WORLD.txt
+  Smelters (Negentropy)/Forge Planet (Half Sphere).txt
+  Smelters (Negentropy)/Glass 60.txt
+  Smelters (Negentropy)/Graphite 60.txt
+  Smelters (Negentropy)/Iron 120.txt
+  Smelters (Negentropy)/Magnet 80.txt
+  Smelters (Negentropy)/Silicon 60.txt
+  Smelters (Negentropy)/Steel 20.txt
+  Smelters (Negentropy)/Stone Brick 120.txt
+  Smelters (Negentropy)/Titanium 60.txt
+  Solar Sails/Solar Sails 75 (Grating Crystal).txt
+  Combat/4. Polar Missile Ring.txt

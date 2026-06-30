@@ -1,0 +1,625 @@
+=== NEW STRUCTURE (folder: count) ===
+
+  [25] 00 - Starter (Manual, Pre-Blueprint)
+  [ 3] 01 - Power
+  [ 5] 01 - Power\Planet Scale
+  [11] 02 - Smelters\Early
+  [ 3] 02 - Smelters\Late (Plane Smelter)
+  [13] 02 - Smelters\Mid
+  [ 2] 03 - Science (Matrices)\Gravity (Green)
+  [ 2] 03 - Science (Matrices)\Information (Purple)
+  [ 2] 03 - Science (Matrices)\Planet Scale
+  [21] 03 - Science (Matrices)\Planetary
+  [ 5] 03 - Science (Matrices)\Polar Lab
+  [ 2] 03 - Science (Matrices)\Structure (Yellow)
+  [ 9] 03 - Science (Matrices)\_Old Designs\Energy (Red)
+  [ 2] 03 - Science (Matrices)\_Old Designs\Gravity (Green)
+  [ 2] 03 - Science (Matrices)\_Old Designs\Information (Purple)
+  [ 4] 03 - Science (Matrices)\_Old Designs\Structure (Yellow)
+  [ 5] 04 - Logistics & Intermediate\Fractionator
+  [ 7] 04 - Logistics & Intermediate\ILS
+  [24] 04 - Logistics & Intermediate\PLS (Early-Mid)
+  [16] 04 - Logistics & Intermediate\PLS (Late)
+  [ 4] 04 - Logistics & Intermediate\Processor
+  [15] 05 - HUB & Mall\Early HUB
+  [ 4] 05 - HUB & Mall\Make-Everything
+  [ 3] 05 - HUB & Mall\Planet Scale
+  [10] 05 - HUB & Mall\Polar HUB
+  [ 5] 06 - Proliferator
+  [ 9] 07 - Dyson Sphere\Rockets
+  [ 3] 07 - Dyson Sphere\Solar Sails
+  [11] 07 - Dyson Sphere\Sphere Builder
+  [ 4] 08 - Antimatter & Endgame Fuel
+  [ 2] 09 - Misc & Utility\Planet Scale
+  [ 7] _Dark Fog Only (not buildable - DF off)\Dark Fog End Game Science
+  [ 4] _Dark Fog Only (not buildable - DF off)\Dark Fog HUB
+  [18] _Dark Fog Only (not buildable - DF off)\Death World
+  [ 9] _Dark Fog Only (not buildable - DF off)\Intermediate (Re-composing)
+  [ 5] _Dark Fog Only (not buildable - DF off)\Loot Sorter
+  [ 2] _Dark Fog Only (not buildable - DF off)\Misc
+  [11] _Dark Fog Only (not buildable - DF off)\Smelters (Negentropy)
+  [ 1] _Dark Fog Only (not buildable - DF off)\Solar Sails
+
+TOTAL FILES: 290
+
+=== FULL MAPPING ===
+  00 - Starter (Manual, Pre-Blueprint)/2 - Interstellar Logistics Stations - v3.txt
+        <- [mangled_starter] 015 - 2 - Interstellar Logistics Stations (3).txt
+  00 - Starter (Manual, Pre-Blueprint)/2 - Interstellar Logistics Stations - v4.txt
+        <- [mangled_starter] 015 - 2 - Interstellar Logistics Stations (4).txt
+  00 - Starter (Manual, Pre-Blueprint)/24 Refineries Blueprint - v1.txt
+        <- [mangled_starter] 007 - 24 Refineries Blueprint (1).txt
+  00 - Starter (Manual, Pre-Blueprint)/24 Refineries Blueprint - v4.txt
+        <- [mangled_starter] 007 - 24 Refineries Blueprint (4).txt
+  00 - Starter (Manual, Pre-Blueprint)/24 Thermal Power Plants (Coal and Refined Oil).txt
+        <- [mangled_starter] 004 - 24 Thermal Power Plants (Coal and Refined Oil).txt
+  00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v1.txt
+        <- [mangled_starter] 000 - Early Foundations (1).txt
+  00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v2.txt
+        <- [mangled_starter] 000 - Early Foundations (2).txt
+  00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v3.txt
+        <- [mangled_starter] 000 - Early Foundations (3).txt
+  00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v4.txt
+        <- [mangled_starter] 000 - Early Foundations (4).txt
+  00 - Starter (Manual, Pre-Blueprint)/Early Game Titanium Smelter - v5.txt
+        <- [mangled_starter] 038 - Early Game Titanium Smelter (5).txt
+  00 - Starter (Manual, Pre-Blueprint)/Graphene Starter - v2.txt
+        <- [mangled_starter] 052 - Graphene Starter (2).txt
+  00 - Starter (Manual, Pre-Blueprint)/Interstellar Logistics Part 1 and Part 2.txt
+        <- [mangled_starter] 023 - Interstellar Logistics Part 1 and Part 2.txt
+  00 - Starter (Manual, Pre-Blueprint)/Make Battery and Charge Starter & Gas Extractor Upgrade.txt
+        <- [mangled_starter] 049 - Make Battery and Charge Starter & Gas Extractor Upgrade.txt
+  00 - Starter (Manual, Pre-Blueprint)/Manual Titanium Mine - Take a bunch of Hydrogen with you.txt
+        <- [mangled_starter] 012 - Manual Titanium Mine - Take a bunch of Hydrogen with you.txt
+  00 - Starter (Manual, Pre-Blueprint)/Mid Game Blue Science - v2.txt
+        <- [mangled_starter] 030 - Mid Game Blue Science (2).txt
+  00 - Starter (Manual, Pre-Blueprint)/Organic Crystal Mid Game x 24 - v1.txt
+        <- [mangled_starter] 045 - Organic Crystal Mid Game x 24 (1).txt
+  00 - Starter (Manual, Pre-Blueprint)/Organic Crystal Mid Game x 24.txt
+        <- [mangled_starter] 045 - Organic Crystal Mid Game x 24.txt
+  00 - Starter (Manual, Pre-Blueprint)/Sorters Mk3 360-min - v1.txt
+        <- [mangled_starter] 027 - Sorters Mk3 360-min (1).txt
+  00 - Starter (Manual, Pre-Blueprint)/Sorters Mk3 360-min.txt
+        <- [mangled_starter] 027 - Sorters Mk3 360-min.txt
+  00 - Starter (Manual, Pre-Blueprint)/Starter 10 Energetic Graphene.txt
+        <- [mangled_starter] 002 - Starter 10 Energetic Graphene.txt
+  00 - Starter (Manual, Pre-Blueprint)/Starter Oil - v2.txt
+        <- [mangled_starter] 001 - Starter Oil (2).txt
+  00 - Starter (Manual, Pre-Blueprint)/Starter Oil - v3.txt
+        <- [mangled_starter] 001 - Starter Oil (3).txt
+  00 - Starter (Manual, Pre-Blueprint)/Wind Turbine for Planet - v1.txt
+        <- [mangled_starter] 011 - Wind Turbine for Planet (1).txt
+  00 - Starter (Manual, Pre-Blueprint)/X Ray Cracking Starter - v1.txt
+        <- [mangled_starter] 009 - X Ray Cracking Starter (1).txt
+  00 - Starter (Manual, Pre-Blueprint)/X Ray Cracking Starter - v2.txt
+        <- [mangled_starter] 009 - X Ray Cracking Starter (2).txt
+  01 - Power/12 Chargers.txt
+        <- [zip] 12 Chargers.txt
+  01 - Power/216MW Hydrogen Power.txt
+        <- [zip] 216MW Hydrogen Power.txt
+  01 - Power/Planet Scale/Polar Hub (Exchanger+Sun).txt
+        <- [zip] Polar Hub (Exchanger+Sun).txt
+  01 - Power/Planet Scale/Polar Hub w Exchangers.txt
+        <- [zip] Polar Hub w Exchangers.txt
+  01 - Power/Planet Scale/Power + Solar 2.txt
+        <- [zip] Power + Solar 2.txt
+  01 - Power/Planet Scale/Power + Solar.txt
+        <- [zip] Power + Solar.txt
+  01 - Power/Planet Scale/Solar + Signal Tower.txt
+        <- [zip] Solar + Signal Tower.txt
+  01 - Power/Self-Balanced Exchanger.txt
+        <- [zip] Self-Balanced Exchanger.txt
+  02 - Smelters/Early/Smelter - Copper 48 per sec.txt
+        <- [zip] Smelter - Copper 48 per sec.txt
+  02 - Smelters/Early/Smelter - Crystal Silicon 12 per sec.txt
+        <- [zip] Smelter - Crystal Silicon 12 per sec.txt
+  02 - Smelters/Early/Smelter - Diamond (Coal) 12 per sec.txt
+        <- [zip] Smelter - Diamond (Coal) 12 per sec.txt
+  02 - Smelters/Early/Smelter - Glass 24 per sec.txt
+        <- [zip] Smelter - Glass 24 per sec.txt
+  02 - Smelters/Early/Smelter - Graphite 24 per sec.txt
+        <- [zip] Smelter - Graphite 24 per sec.txt
+  02 - Smelters/Early/Smelter - Iron 48 per sec.txt
+        <- [zip] Smelter - Iron 48 per sec.txt
+  02 - Smelters/Early/Smelter - Magnet 32 per sec.txt
+        <- [zip] Smelter - Magnet 32 per sec.txt
+  02 - Smelters/Early/Smelter - Silicon 24 per sec.txt
+        <- [zip] Smelter - Silicon 24 per sec.txt
+  02 - Smelters/Early/Smelter - Steel 8 per sec.txt
+        <- [zip] Smelter - Steel 8 per sec.txt
+  02 - Smelters/Early/Smelter - Stone Brick 48 per sec.txt
+        <- [zip] Smelter - Stone Brick 48 per sec.txt
+  02 - Smelters/Early/Smelter - Titanium 24 per sec.txt
+        <- [zip] Smelter - Titanium 24 per sec.txt
+  02 - Smelters/Late (Plane Smelter)/Smelter - Silicon 120 per sec.txt
+        <- [zip] Smelter - Silicon 120 per sec.txt
+  02 - Smelters/Late (Plane Smelter)/Smelter - Steel 40 per sec.txt
+        <- [zip] Smelter - Steel 40 per sec.txt
+  02 - Smelters/Late (Plane Smelter)/Smelter - Stone Brick 240 per sec.txt
+        <- [zip] Smelter - Stone Brick 240 per sec.txt
+  02 - Smelters/Mid/Copper 120 per sec.txt
+        <- [zip] Copper 120 per sec.txt
+  02 - Smelters/Mid/Crystal Silicon (Fractal) 120 per sec.txt
+        <- [zip] Crystal Silicon (Fractal) 120 per sec.txt
+  02 - Smelters/Mid/Crystal Silicon 30 per sec.txt
+        <- [zip] Crystal Silicon 30 per sec.txt
+  02 - Smelters/Mid/Diamond (Coal) 30 per sec.txt
+        <- [zip] Diamond (Coal) 30 per sec.txt
+  02 - Smelters/Mid/Diamonds (Kimberlite) 160 per sec.txt
+        <- [zip] Diamonds (Kimberlite) 160 per sec.txt
+  02 - Smelters/Mid/Glass 60 per sec.txt
+        <- [zip] Glass 60 per sec.txt
+  02 - Smelters/Mid/Graphite 120 per sec.txt
+        <- [zip] Graphite 120 per sec.txt
+  02 - Smelters/Mid/Iron 120 per sec.txt
+        <- [zip] Iron 120 per sec.txt
+  02 - Smelters/Mid/Magnet 80 per sec.txt
+        <- [zip] Magnet 80 per sec.txt
+  02 - Smelters/Mid/Silicon 60 per sec.txt
+        <- [zip] Silicon 60 per sec.txt
+  02 - Smelters/Mid/Steel 20 per sec.txt
+        <- [zip] Steel 20 per sec.txt
+  02 - Smelters/Mid/Stone Brick 120 per sec.txt
+        <- [zip] Stone Brick 120 per sec.txt
+  02 - Smelters/Mid/Titanium 60 per sec.txt
+        <- [zip] Titanium 60 per sec.txt
+  03 - Science (Matrices)/Gravity (Green)/Gravity Matrix (GREEN) (Final) 5 per sec.txt
+        <- [zip] Gravity Matrix (GREEN) (Final) 5 per sec.txt
+  03 - Science (Matrices)/Gravity (Green)/Gravity Matrix (GREEN) (Initial) 4 per sec.txt
+        <- [zip] Gravity Matrix (GREEN) (Initial) 4 per sec.txt
+  03 - Science (Matrices)/Information (Purple)/Information Matrix (PURPLE) (Final) 5 per sec.txt
+        <- [zip] Information Matrix (PURPLE) (Final) 5 per sec.txt
+  03 - Science (Matrices)/Information (Purple)/Information Matrix (PURPLE) (Initial) 5 per sec.txt
+        <- [zip] Information Matrix (PURPLE) (Initial) 5 per sec.txt
+  03 - Science (Matrices)/Planet Scale/All Science 30.txt
+        <- [zip] All Science 30.txt
+  03 - Science (Matrices)/Planet Scale/Science Unit 67500 per sec.txt
+        <- [zip] Science Unit 67500 per sec.txt
+  03 - Science (Matrices)/Planetary/Antimatter 30.txt
+        <- [zip] Antimatter 30.txt
+  03 - Science (Matrices)/Planetary/Blue Science 30.txt
+        <- [zip] Blue Science 30.txt
+  03 - Science (Matrices)/Planetary/Casimir Crystal 16.8.txt
+        <- [zip] Casimir Crystal 16.8.txt
+  03 - Science (Matrices)/Planetary/Electromagnetic Turbine 18.75.txt
+        <- [zip] Electromagnetic Turbine 18.75.txt
+  03 - Science (Matrices)/Planetary/Green Lenses 12.5.txt
+        <- [zip] Green Lenses 12.5.txt
+  03 - Science (Matrices)/Planetary/Green Science 30.txt
+        <- [zip] Green Science 30.txt
+  03 - Science (Matrices)/Planetary/Matrix Labs 37.5.txt
+        <- [zip] Matrix Labs 37.5.txt
+  03 - Science (Matrices)/Planetary/Particle Broadband  24.6.txt
+        <- [zip] Particle Broadband  24.6.txt
+  03 - Science (Matrices)/Planetary/Particle Container 16.9.txt
+        <- [zip] Particle Container 16.9.txt
+  03 - Science (Matrices)/Planetary/Plane Filter 10.txt
+        <- [zip] Plane Filter 10.txt
+  03 - Science (Matrices)/Planetary/Plasma Refining 32.5.txt
+        <- [zip] Plasma Refining 32.5.txt
+  03 - Science (Matrices)/Planetary/Plastic 20.8.txt
+        <- [zip] Plastic 20.8.txt
+  03 - Science (Matrices)/Planetary/Processor 18.8.txt
+        <- [zip] Processor 18.8.txt
+  03 - Science (Matrices)/Planetary/Purple Science 30.txt
+        <- [zip] Purple Science 30.txt
+  03 - Science (Matrices)/Planetary/Quantum Chip 12.5.txt
+        <- [zip] Quantum Chip 12.5.txt
+  03 - Science (Matrices)/Planetary/Red Science 30.txt
+        <- [zip] Red Science 30.txt
+  03 - Science (Matrices)/Planetary/Strange Matter 5.txt
+        <- [zip] Strange Matter 5.txt
+  03 - Science (Matrices)/Planetary/Titanium Crystal 24.txt
+        <- [zip] Titanium Crystal 24.txt
+  03 - Science (Matrices)/Planetary/Titanium Glass 33.txt
+        <- [zip] Titanium Glass 33.txt
+  03 - Science (Matrices)/Planetary/White Science 37.5.txt
+        <- [zip] White Science 37.5.txt
+  03 - Science (Matrices)/Planetary/Yellow Science 30.txt
+        <- [zip] Yellow Science 30.txt
+  03 - Science (Matrices)/Polar Lab/Polar Science (1 of 4).txt
+        <- [zip] Polar Science (1 of 4).txt
+  03 - Science (Matrices)/Polar Lab/Polar Science (2 of 4).txt
+        <- [zip] Polar Science (2 of 4).txt
+  03 - Science (Matrices)/Polar Lab/Polar Science (3 of 4).txt
+        <- [zip] Polar Science (3 of 4).txt
+  03 - Science (Matrices)/Polar Lab/Polar Science (4 of 4).txt
+        <- [zip] Polar Science (4 of 4).txt
+  03 - Science (Matrices)/Polar Lab/Polar Science Complete.txt
+        <- [zip] Polar Science Complete.txt
+  03 - Science (Matrices)/Structure (Yellow)/Structure Matrix (YELLOW) (Final) 5 per sec.txt
+        <- [zip] Structure Matrix (YELLOW) (Final) 5 per sec.txt
+  03 - Science (Matrices)/Structure (Yellow)/Structure Matrix (YELLOW) (Initial) 5 per sec.txt
+        <- [zip] Structure Matrix (YELLOW) (Initial) 5 per sec.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 1 of 8.txt
+        <- [zip] Red Science 1 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 2 of 8.txt
+        <- [zip] Red Science 2 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 3 of 8.txt
+        <- [zip] Red Science 3 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 4 of 8.txt
+        <- [zip] Red Science 4 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 5 of 8.txt
+        <- [zip] Red Science 5 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 6 of 8.txt
+        <- [zip] Red Science 6 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 7 of 8.txt
+        <- [zip] Red Science 7 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 8 of 8.txt
+        <- [zip] Red Science 8 of 8.txt
+  03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science Complete.txt
+        <- [zip] Red Science Complete.txt
+  03 - Science (Matrices)/_Old Designs/Gravity (Green)/Green Science + Proliferator.txt
+        <- [zip] Green Science + Proliferator.txt
+  03 - Science (Matrices)/_Old Designs/Gravity (Green)/Green Science 2 per sec.txt
+        <- [zip] Green Science 2 per sec.txt
+  03 - Science (Matrices)/_Old Designs/Information (Purple)/Purple Science (Proliferated).txt
+        <- [zip] Purple Science (Proliferated).txt
+  03 - Science (Matrices)/_Old Designs/Information (Purple)/Purple Science + sub components.txt
+        <- [zip] Purple Science + sub components.txt
+  03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science + Proliferator.txt
+        <- [zip] Yellow Science + Proliferator.txt
+  03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science 1 of 3.txt
+        <- [zip] Yellow Science 1 of 3.txt
+  03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science 2 of 3.txt
+        <- [zip] Yellow Science 2 of 3.txt
+  03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science 3 of 3.txt
+        <- [zip] Yellow Science 3 of 3.txt
+  04 - Logistics & Intermediate/Fractionator/Fractionator 28.8.txt
+        <- [zip] Fractionator 28.8.txt
+  04 - Logistics & Intermediate/Fractionator/Fractionator 43.2 per sec.txt
+        <- [zip] Fractionator 43.2 per sec.txt
+  04 - Logistics & Intermediate/Fractionator/Fractionator.txt
+        <- [zip] Fractionator.txt
+  04 - Logistics & Intermediate/Fractionator/Refractionator 48.txt
+        <- [zip] Refractionator 48.txt
+  04 - Logistics & Intermediate/Fractionator/Refractionator 57.6.txt
+        <- [zip] Refractionator 57.6.txt
+  04 - Logistics & Intermediate/ILS/Casimir Crystal 26.txt
+        <- [zip] Casimir Crystal 26.txt
+  04 - Logistics & Intermediate/ILS/Electric Motor 24.txt
+        <- [zip] Electric Motor 24.txt
+  04 - Logistics & Intermediate/ILS/Electromagnetic Turbine 12.5.txt
+        <- [zip] Electromagnetic Turbine 12.5.txt
+  04 - Logistics & Intermediate/ILS/Quantum Chip + Proliferator.txt
+        <- [zip] Quantum Chip + Proliferator.txt
+  04 - Logistics & Intermediate/ILS/Super Magnetic Ring 30.txt
+        <- [zip] Super Magnetic Ring 30.txt
+  04 - Logistics & Intermediate/ILS/Titanium Alloy 60.txt
+        <- [zip] Titanium Alloy 60.txt
+  04 - Logistics & Intermediate/ILS/Titanium Glass 54.txt
+        <- [zip] Titanium Glass 54.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Carbon Nanotubes 14.4 per sec.txt
+        <- [zip] Carbon Nanotubes 14.4 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Carbon Nanotubes 20 per sec.txt
+        <- [zip] Carbon Nanotubes 20 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Deuteron Fuel 9.6 per sec.txt
+        <- [zip] Deuteron Fuel 9.6 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Electric Motor 32.5 per sec.txt
+        <- [zip] Electric Motor 32.5 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Electromagnetic Turbine 3 per sec.txt
+        <- [zip] Electromagnetic Turbine 3 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Electromagnetic Turbine 4 per sec.txt
+        <- [zip] Electromagnetic Turbine 4 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Frame Material 9.6 per sec.txt
+        <- [zip] Frame Material 9.6 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Generic 2 Item 48 Assembler Build.txt
+        <- [zip] Generic 2 Item 48 Assembler Build.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Generic 3 Item 48 Assembler Build.txt
+        <- [zip] Generic 3 Item 48 Assembler Build.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Graphene (Fire Ice) 48 per sed.txt
+        <- [zip] Graphene (Fire Ice) 48 per sed.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Graphene 40 per sec.txt
+        <- [zip] Graphene 40 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Graphene 8 per sec.txt
+        <- [zip] Graphene 8 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Green Lenses 9.6 per sec.txt
+        <- [zip] Green Lenses 9.6 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Hydrogen Fuel 8 per sec.txt
+        <- [zip] Hydrogen Fuel 8 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Magnetic Coil 48 per sec.txt
+        <- [zip] Magnetic Coil 48 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Magnetic Coil 80 per sec.txt
+        <- [zip] Magnetic Coil 80 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Particle Broadband 7.2 per sec.txt
+        <- [zip] Particle Broadband 7.2 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Particle Container 14.4 per sec.txt
+        <- [zip] Particle Container 14.4 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Plastic 4.8 per sec.txt
+        <- [zip] Plastic 4.8 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Starter Turbines 1.5 per sec.txt
+        <- [zip] Starter Turbines 1.5 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Strange Matter 4.8 per sec.txt
+        <- [zip] Strange Matter 4.8 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Sulfuric Acid 10 per sec.txt
+        <- [zip] Sulfuric Acid 10 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Super-Magnetic Ring 19.2 per sec.txt
+        <- [zip] Super-Magnetic Ring 19.2 per sec.txt
+  04 - Logistics & Intermediate/PLS (Early-Mid)/Titanium Alloy 7.2 per sec.txt
+        <- [zip] Titanium Alloy 7.2 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Antimatter Fuel 2 per sec.txt
+        <- [zip] Antimatter Fuel 2 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Carbon Nanotube (Spiniform) 50 per sec.txt
+        <- [zip] Carbon Nanotube (Spiniform) 50 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Carbon Nanotubes 40 per sec.txt
+        <- [zip] Carbon Nanotubes 40 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Deuteron Fuel 10 per sec.txt
+        <- [zip] Deuteron Fuel 10 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Electromagnetic Turbine 15 per sec.txt
+        <- [zip] Electromagnetic Turbine 15 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Electromagnetic Turbine 9.4 per sec.txt
+        <- [zip] Electromagnetic Turbine 9.4 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Foundation 18 per sec.txt
+        <- [zip] Foundation 18 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Graphene 80 per sec.txt
+        <- [zip] Graphene 80 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Graviton Lense 3.125 per sec.txt
+        <- [zip] Graviton Lense 3.125 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Particle Container 28 per sec.txt
+        <- [zip] Particle Container 28 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Processor 18.75 per sec.txt
+        <- [zip] Processor 18.75 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Proliferator MK3 18.75 per sec.txt
+        <- [zip] Proliferator MK3 18.75 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Quantum Chips 2.5 per sec.txt
+        <- [zip] Quantum Chips 2.5 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Small Carrier Rocket 1.875 per sec.txt
+        <- [zip] Small Carrier Rocket 1.875 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Super Magnetic Ring 37.5 per sec.txt
+        <- [zip] Super Magnetic Ring 37.5 per sec.txt
+  04 - Logistics & Intermediate/PLS (Late)/Titanium Alloy 35 per sec.txt
+        <- [zip] Titanium Alloy 35 per sec.txt
+  04 - Logistics & Intermediate/Processor/Processor 18.75 per sec.txt
+        <- [zip] Processor 18.75 per sec.txt
+  04 - Logistics & Intermediate/Processor/Processor 3 per sec (1 of 2).txt
+        <- [zip] Processor 3 per sec (1 of 2).txt
+  04 - Logistics & Intermediate/Processor/Processor 3 per sec (2 of 2).txt
+        <- [zip] Processor 3 per sec (2 of 2).txt
+  04 - Logistics & Intermediate/Processor/Processor 8.6 per sec.txt
+        <- [zip] Processor 8.6 per sec.txt
+  05 - HUB & Mall/Early HUB/#01 Circuits + Coils.txt
+        <- [zip] #01 Circuits + Coils.txt
+  05 - HUB & Mall/Early HUB/#02 Smelters.txt
+        <- [zip] #02 Smelters.txt
+  05 - HUB & Mall/Early HUB/#03 Storage.txt
+        <- [zip] #03 Storage.txt
+  05 - HUB & Mall/Early HUB/#04 Gears.txt
+        <- [zip] #04 Gears.txt
+  05 - HUB & Mall/Early HUB/#05 Belt+Sorter+Assembler.txt
+        <- [zip] #05 Belt+Sorter+Assembler.txt
+  05 - HUB & Mall/Early HUB/#06 Miner + Smelter + Tesla.txt
+        <- [zip] #06 Miner + Smelter + Tesla.txt
+  05 - HUB & Mall/Early HUB/#07 Storage + Wind + Splitter.txt
+        <- [zip] #07 Storage + Wind + Splitter.txt
+  05 - HUB & Mall/Early HUB/#08 Power + Engine + Pump.txt
+        <- [zip] #08 Power + Engine + Pump.txt
+  05 - HUB & Mall/Early HUB/#09 Monitor + Lab + Tank.txt
+        <- [zip] #09 Monitor + Lab + Tank.txt
+  05 - HUB & Mall/Early HUB/#10 Steel Smelting.txt
+        <- [zip] #10 Steel Smelting.txt
+  05 - HUB & Mall/Early HUB/#11 Chemicals.txt
+        <- [zip] #11 Chemicals.txt
+  05 - HUB & Mall/Early HUB/#12 Logistics Drone Upgrade.txt
+        <- [zip] #12 Logistics Drone Upgrade.txt
+  05 - HUB & Mall/Early HUB/#3.1 Storage.txt
+        <- [zip] #3.1 Storage.txt
+  05 - HUB & Mall/Early HUB/#4.1 Gears.txt
+        <- [zip] #4.1 Gears.txt
+  05 - HUB & Mall/Early HUB/Starter Oil.txt
+        <- [zip] Starter Oil.txt
+  05 - HUB & Mall/Make-Everything/Logistics HUB.txt
+        <- [zip] Logistics HUB.txt
+  05 - HUB & Mall/Make-Everything/New Early HUB (Upgraded with ILS).txt
+        <- [zip] New Early HUB (Upgraded with ILS).txt
+  05 - HUB & Mall/Make-Everything/New Make Everything HUB.txt
+        <- [zip] New Make Everything HUB.txt
+  05 - HUB & Mall/Make-Everything/Request Everything To Here.txt
+        <- [zip] Request Everything To Here.txt
+  05 - HUB & Mall/Planet Scale/Central HUB.txt
+        <- [zip] Central HUB.txt
+  05 - HUB & Mall/Planet Scale/Cross Dock Hub.txt
+        <- [zip] Cross Dock Hub.txt
+  05 - HUB & Mall/Planet Scale/Mid Hub + ILS.txt
+        <- [zip] Mid Hub + ILS.txt
+  05 - HUB & Mall/Polar HUB/1. Polar HUB (Dark Fog).txt
+        <- [zip] 1. Polar HUB (Dark Fog).txt
+  05 - HUB & Mall/Polar HUB/2. Polar HUB - Outer Towers.txt
+        <- [zip] 2. Polar HUB - Outer Towers.txt
+  05 - HUB & Mall/Polar HUB/3a. Polar HUB - Power (Fusion).txt
+        <- [zip] 3a. Polar HUB - Power (Fusion).txt
+  05 - HUB & Mall/Polar HUB/3b. Polar HUB - Power (6 Star).txt
+        <- [zip] 3b. Polar HUB - Power (6 Star).txt
+  05 - HUB & Mall/Polar HUB/3c. Polar HUB - Power (24 Star).txt
+        <- [zip] 3c. Polar HUB - Power (24 Star).txt
+  05 - HUB & Mall/Polar HUB/4. Polar Missile Ring.txt
+        <- [zip] 4. Polar Missile Ring.txt
+  05 - HUB & Mall/Polar HUB/5. Polar HUB (Complete).txt
+        <- [zip] 5. Polar HUB (Complete).txt
+  05 - HUB & Mall/Polar HUB/New Polar HUB (Dark Fog) - Logistics Bots.txt
+        <- [zip] New Polar HUB (Dark Fog) - Logistics Bots.txt
+  05 - HUB & Mall/Polar HUB/New Polar HUB - Logistics Bots.txt
+        <- [zip] New Polar HUB - Logistics Bots.txt
+  05 - HUB & Mall/Polar HUB/Polar HUB (Dark Fog materials).txt
+        <- [zip] Polar HUB (Dark Fog materials).txt
+  06 - Proliferator/MK3 Proliferator.txt
+        <- [zip] MK3 Proliferator.txt
+  06 - Proliferator/Proliferator MK2.txt
+        <- [zip] Proliferator MK2.txt
+  06 - Proliferator/Proliferator MK3 18.75 per sec.txt
+        <- [zip] Proliferator MK3 18.75 per sec.txt
+  06 - Proliferator/Self Proliferator.txt
+        <- [zip] Self Proliferator.txt
+  06 - Proliferator/Self-Proliferator x2.txt
+        <- [zip] Self-Proliferator x2.txt
+  07 - Dyson Sphere/Rockets/Circuit 36.txt
+        <- [zip] Circuit 36.txt
+  07 - Dyson Sphere/Rockets/DS Components 16.8.txt
+        <- [zip] DS Components 16.8.txt
+  07 - Dyson Sphere/Rockets/Deuteron Fuel 20.txt
+        <- [zip] Deuteron Fuel 20.txt
+  07 - Dyson Sphere/Rockets/Frame Material 26.25.txt
+        <- [zip] Frame Material 26.25.txt
+  07 - Dyson Sphere/Rockets/Graphene 32.txt
+        <- [zip] Graphene 32.txt
+  07 - Dyson Sphere/Rockets/Photon Combiner 32.5.txt
+        <- [zip] Photon Combiner 32.5.txt
+  07 - Dyson Sphere/Rockets/Processor 21.txt
+        <- [zip] Processor 21.txt
+  07 - Dyson Sphere/Rockets/Small Carrier Rockets 20.txt
+        <- [zip] Small Carrier Rockets 20.txt
+  07 - Dyson Sphere/Rockets/Solar Sail 78.75.txt
+        <- [zip] Solar Sail 78.75.txt
+  07 - Dyson Sphere/Solar Sails/Solar Sails 32 per sec.txt
+        <- [zip] Solar Sails 32 per sec.txt
+  07 - Dyson Sphere/Solar Sails/Solar Sails 37.5 per sec (Glass).txt
+        <- [zip] Solar Sails 37.5 per sec (Glass).txt
+  07 - Dyson Sphere/Solar Sails/Solar Sails 37.5 per sec (Optical).txt
+        <- [zip] Solar Sails 37.5 per sec (Optical).txt
+  07 - Dyson Sphere/Sphere Builder/Critical Photon 60.txt
+        <- [zip] Critical Photon 60.txt
+  07 - Dyson Sphere/Sphere Builder/Dyson Sphere Builder (South Pole).txt
+        <- [zip] Dyson Sphere Builder (South Pole).txt
+  07 - Dyson Sphere/Sphere Builder/Extra Solar Launcher (North Pole).txt
+        <- [zip] Extra Solar Launcher (North Pole).txt
+  07 - Dyson Sphere/Sphere Builder/Fast DS Builder.txt
+        <- [zip] Fast DS Builder.txt
+  07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 1.txt
+        <- [zip] Ray Receiver (South) - Circle 1.txt
+  07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 2.txt
+        <- [zip] Ray Receiver (South) - Circle 2.txt
+  07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 3.txt
+        <- [zip] Ray Receiver (South) - Circle 3.txt
+  07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 4.txt
+        <- [zip] Ray Receiver (South) - Circle 4.txt
+  07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) 10 GW.txt
+        <- [zip] Ray Receiver (South) 10 GW.txt
+  07 - Dyson Sphere/Sphere Builder/Ray Receiver 4 Rings.txt
+        <- [zip] Ray Receiver 4 Rings.txt
+  07 - Dyson Sphere/Sphere Builder/Rocket Launcher 16.txt
+        <- [zip] Rocket Launcher 16.txt
+  08 - Antimatter & Endgame Fuel/Annihilation Constraint Sphere 3.75.txt
+        <- [zip] Annihilation Constraint Sphere 3.75.txt
+  08 - Antimatter & Endgame Fuel/Antimatter 30.txt
+        <- [zip] Antimatter 30.txt
+  08 - Antimatter & Endgame Fuel/Antimatter Fuel 6.25.txt
+        <- [zip] Antimatter Fuel 6.25.txt
+  08 - Antimatter & Endgame Fuel/Antimatter.txt
+        <- [zip] Antimatter.txt
+  09 - Misc & Utility/Planet Scale/Galactic Cross Docking Planet.txt
+        <- [zip] Galactic Cross Docking Planet.txt
+  09 - Misc & Utility/Planet Scale/New Blueprint 001.txt
+        <- [zip] New Blueprint 001.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/All Science 37.5.txt
+        <- [zip] All Science 37.5.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Blue Science 30.txt
+        <- [zip] Blue Science 30.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Green Science 10.txt
+        <- [zip] Green Science 10.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Purple Science 10.txt
+        <- [zip] Purple Science 10.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Red Science 30.txt
+        <- [zip] Red Science 30.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/White Science 37.5.txt
+        <- [zip] White Science 37.5.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Yellow Science 30.txt
+        <- [zip] Yellow Science 30.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog HUB/HUB Module (Mid game).txt
+        <- [zip] HUB Module (Mid game).txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog HUB/Hub Segment Complete.txt
+        <- [zip] Hub Segment Complete.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog HUB/Starter HUB Module.txt
+        <- [zip] Starter HUB Module.txt
+  _Dark Fog Only (not buildable - DF off)/Dark Fog HUB/Starter HUB Storage.txt
+        <- [zip] Starter HUB Storage.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/BAB (Filtered for Level 9).txt
+        <- [zip] BAB (Filtered for Level 9).txt
+  _Dark Fog Only (not buildable - DF off)/Death World/BAB + 2 Assemblers.txt
+        <- [zip] BAB + 2 Assemblers.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Early Game Ammo Factory.txt
+        <- [zip] Early Game Ammo Factory.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Explosive Unit 10 per sec.txt
+        <- [zip] Explosive Unit 10 per sec.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Landfall Fortress.txt
+        <- [zip] Landfall Fortress.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Landfill Fortress (Equator).txt
+        <- [zip] Landfill Fortress (Equator).txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Laser Farm.txt
+        <- [zip] Laser Farm.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/MIssiles MK2 12.5 per sec.txt
+        <- [zip] MIssiles MK2 12.5 per sec.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Micro HUB.txt
+        <- [zip] Micro HUB.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Missile Factory 2.4 per sec.txt
+        <- [zip] Missile Factory 2.4 per sec.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Planet Defogger.txt
+        <- [zip] Planet Defogger.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Polar Dark Fog Farm.txt
+        <- [zip] Polar Dark Fog Farm.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Polar Defogger.txt
+        <- [zip] Polar Defogger.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Polar Farm.txt
+        <- [zip] Polar Farm.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Precision Drone + BAB.txt
+        <- [zip] Precision Drone + BAB.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Smallest Possible Missile Factory.txt
+        <- [zip] Smallest Possible Missile Factory.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Starter Blue Science.txt
+        <- [zip] Starter Blue Science.txt
+  _Dark Fog Only (not buildable - DF off)/Death World/Starter Missile Factory (Complete).txt
+        <- [zip] Starter Missile Factory (Complete).txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Deuteron Fuel 20 (ILS).txt
+        <- [zip] Deuteron Fuel 20 (ILS).txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Processor 37.5 (ILS).txt
+        <- [zip] Processor 37.5 (ILS).txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Processor 37.5.txt
+        <- [zip] Processor 37.5.txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Quantum Chips 5 (ILS).txt
+        <- [zip] Quantum Chips 5 (ILS).txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Rockets 3.75 (ILS).txt
+        <- [zip] Rockets 3.75 (ILS).txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Rockets 3.75.txt
+        <- [zip] Rockets 3.75.txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Solar Sails 75 (ILS).txt
+        <- [zip] Solar Sails 75 (ILS).txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Solar Sails 75.txt
+        <- [zip] Solar Sails 75.txt
+  _Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Titanium Alloy 120 (ILS).txt
+        <- [zip] Titanium Alloy 120 (ILS).txt
+  _Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 0+.txt
+        <- [zip] Dark Fog Loot Sorter Level 0+.txt
+  _Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 12+.txt
+        <- [zip] Dark Fog Loot Sorter Level 12+.txt
+  _Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 3+.txt
+        <- [zip] Dark Fog Loot Sorter Level 3+.txt
+  _Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 6+.txt
+        <- [zip] Dark Fog Loot Sorter Level 6+.txt
+  _Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 9+.txt
+        <- [zip] Dark Fog Loot Sorter Level 9+.txt
+  _Dark Fog Only (not buildable - DF off)/Misc/Blue Science 30.txt
+        <- [zip] Blue Science 30.txt
+  _Dark Fog Only (not buildable - DF off)/Misc/Quantum Chips 5.txt
+        <- [zip] Quantum Chips 5.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Copper 120.txt
+        <- [zip] Copper 120.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/FORGE WORLD.txt
+        <- [zip] FORGE WORLD.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Forge Planet (Half Sphere).txt
+        <- [zip] Forge Planet (Half Sphere).txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Glass 60.txt
+        <- [zip] Glass 60.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Graphite 60.txt
+        <- [zip] Graphite 60.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Iron 120.txt
+        <- [zip] Iron 120.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Magnet 80.txt
+        <- [zip] Magnet 80.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Silicon 60.txt
+        <- [zip] Silicon 60.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Steel 20.txt
+        <- [zip] Steel 20.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Stone Brick 120.txt
+        <- [zip] Stone Brick 120.txt
+  _Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Titanium 60.txt
+        <- [zip] Titanium 60.txt
+  _Dark Fog Only (not buildable - DF off)/Solar Sails/Solar Sails 75 (Grating Crystal).txt
+        <- [zip] Solar Sails 75 (Grating Crystal).txt

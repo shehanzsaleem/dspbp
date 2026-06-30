@@ -1,0 +1,14 @@
+RC=1
+STDERR:
+Error: 
+ ╺━━━━━━━━━━━━━━━━━━━━┅ Backtrace ┅━━━━━━━━━━━━━━━━━━━━╸
+
+ 0: [1m[1mError: assertion failed: `param_count <= 32768` at 0x37c0[22m
+           [1mWhile parsing field 'param' in Building[22m[22m
+     at src\data\building.rs:182
+ 1: [1mWhile parsing field 'buildings' in BlueprintData[22m
+     at src\data\blueprint.rs:65
+
+ ╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸
+
+

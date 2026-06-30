@@ -1,0 +1,45 @@
+=== ZIP CATEGORIES ===
+  [3] (root)
+  [4] Anti Matter
+  [7] Dark Fog End Game Science
+  [4] Dark Fog HUB
+  [5] Dark Fog Loot Sorter
+  [18] Death World
+  [11] Dyson Sphere Builder
+  [5] Fractionator
+  [9] Intermediate Products - Endgame
+  [7] Intermediate Products - ILS
+  [24] Intermediate Products - PLS (Early-Mid Game)
+  [16] Intermediate Products - PLS (Late game)
+  [15] New Early HUB
+  [4] New Make Everything HUB
+  [9] Old Science Designs (still work)/Science - Energy Matrix/Starter RED Science
+  [2] Old Science Designs (still work)/Science - Gravity Matrix
+  [2] Old Science Designs (still work)/Science - Information Mattrix
+  [4] Old Science Designs (still work)/Science - Structure Matrix
+  [10] Planet Scale Blueprints
+  [21] Planetary Science
+  [10] Polar HUB
+  [5] Polar Science Lab
+  [2] Power
+  [4] Processor
+  [5] Proliferator
+  [9] Rockets 20 per sec
+  [2] Science - Gravity Matrix (GREEN)
+  [2] Science - Information Matrix (PURPLE)
+  [2] Science - Structure Matrix (YELLOW)
+  [11] Smelters - Early Game
+  [11] Smelters - End Game
+  [3] Smelters - Late Game
+  [13] Smelters - Mid Game
+  [4] Solar Sails
+
+=== MANGLED-ONLY uniques ===
+  1-20/000 - Early Foundations (2).txt
+  1-20/000 - Early Foundations (3).txt
+  1-20/000 - Early Foundations (4).txt
+
+=== ZIP ROOT FILES ===
+  12 Chargers
+  Blue Science 30
+  Quantum Chips 5

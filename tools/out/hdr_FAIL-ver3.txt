@@ -1,0 +1,3 @@
+FAIL-ver3
+  fields=12 gameversion=0.8.19.7662 datahdr_version=0 rawbytes=59366
+  header=['0', '21', '2205', '2202', '0', '0', '0', '0', '637626764843498980', '0.8.19.7662', 'Power%20%2B%20Solar']

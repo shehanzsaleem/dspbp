@@ -1,0 +1,1452 @@
+[
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\12 Chargers.txt",
+    "new": "01 - Power/12 Chargers.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Anti Matter\\Annihilation Constraint Sphere 3.75.txt",
+    "new": "08 - Antimatter & Endgame Fuel/Annihilation Constraint Sphere 3.75.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Anti Matter\\Antimatter 30.txt",
+    "new": "08 - Antimatter & Endgame Fuel/Antimatter 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Anti Matter\\Antimatter Fuel 6.25.txt",
+    "new": "08 - Antimatter & Endgame Fuel/Antimatter Fuel 6.25.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Anti Matter\\Antimatter.txt",
+    "new": "08 - Antimatter & Endgame Fuel/Antimatter.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Blue Science 30.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Misc/Blue Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog End Game Science\\All Science 37.5.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/All Science 37.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog End Game Science\\Blue Science 30.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Blue Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog End Game Science\\Green Science 10.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Green Science 10.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog End Game Science\\Purple Science 10.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Purple Science 10.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog End Game Science\\Red Science 30.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Red Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog End Game Science\\White Science 37.5.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/White Science 37.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog End Game Science\\Yellow Science 30.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog End Game Science/Yellow Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog HUB\\HUB Module (Mid game).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog HUB/HUB Module (Mid game).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog HUB\\Hub Segment Complete.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog HUB/Hub Segment Complete.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog HUB\\Starter HUB Module.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog HUB/Starter HUB Module.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog HUB\\Starter HUB Storage.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Dark Fog HUB/Starter HUB Storage.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog Loot Sorter\\Dark Fog Loot Sorter Level 0+.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 0+.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog Loot Sorter\\Dark Fog Loot Sorter Level 12+.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 12+.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog Loot Sorter\\Dark Fog Loot Sorter Level 3+.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 3+.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog Loot Sorter\\Dark Fog Loot Sorter Level 6+.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 6+.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dark Fog Loot Sorter\\Dark Fog Loot Sorter Level 9+.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Loot Sorter/Dark Fog Loot Sorter Level 9+.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\BAB (Filtered for Level 9).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/BAB (Filtered for Level 9).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\BAB + 2 Assemblers.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/BAB + 2 Assemblers.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Early Game Ammo Factory.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Early Game Ammo Factory.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Explosive Unit 10 per sec.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Explosive Unit 10 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Landfall Fortress.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Landfall Fortress.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Landfill Fortress (Equator).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Landfill Fortress (Equator).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Laser Farm.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Laser Farm.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Micro HUB.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Micro HUB.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Missile Factory 2.4 per sec.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Missile Factory 2.4 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\MIssiles MK2 12.5 per sec.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/MIssiles MK2 12.5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Planet Defogger.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Planet Defogger.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Polar Dark Fog Farm.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Polar Dark Fog Farm.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Polar Defogger.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Polar Defogger.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Polar Farm.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Polar Farm.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Precision Drone + BAB.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Precision Drone + BAB.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Smallest Possible Missile Factory.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Smallest Possible Missile Factory.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Starter Blue Science.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Starter Blue Science.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Death World\\Starter Missile Factory (Complete).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Death World/Starter Missile Factory (Complete).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Critical Photon 60.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Critical Photon 60.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Dyson Sphere Builder (South Pole).txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Dyson Sphere Builder (South Pole).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Extra Solar Launcher (North Pole).txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Extra Solar Launcher (North Pole).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Fast DS Builder.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Fast DS Builder.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Ray Receiver (South) - Circle 1.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 1.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Ray Receiver (South) - Circle 2.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 2.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Ray Receiver (South) - Circle 3.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 3.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Ray Receiver (South) - Circle 4.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) - Circle 4.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Ray Receiver (South) 10 GW.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Ray Receiver (South) 10 GW.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Ray Receiver 4 Rings.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Ray Receiver 4 Rings.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Dyson Sphere Builder\\Rocket Launcher 16.txt",
+    "new": "07 - Dyson Sphere/Sphere Builder/Rocket Launcher 16.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Fractionator\\Fractionator 28.8.txt",
+    "new": "04 - Logistics & Intermediate/Fractionator/Fractionator 28.8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Fractionator\\Fractionator 43.2 per sec.txt",
+    "new": "04 - Logistics & Intermediate/Fractionator/Fractionator 43.2 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Fractionator\\Fractionator.txt",
+    "new": "04 - Logistics & Intermediate/Fractionator/Fractionator.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Fractionator\\Refractionator 48.txt",
+    "new": "04 - Logistics & Intermediate/Fractionator/Refractionator 48.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Fractionator\\Refractionator 57.6.txt",
+    "new": "04 - Logistics & Intermediate/Fractionator/Refractionator 57.6.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Deuteron Fuel 20 (ILS).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Deuteron Fuel 20 (ILS).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Processor 37.5 (ILS).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Processor 37.5 (ILS).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Processor 37.5.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Processor 37.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Quantum Chips 5 (ILS).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Quantum Chips 5 (ILS).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Rockets 3.75 (ILS).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Rockets 3.75 (ILS).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Rockets 3.75.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Rockets 3.75.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Solar Sails 75 (ILS).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Solar Sails 75 (ILS).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Solar Sails 75.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Solar Sails 75.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - Endgame\\Titanium Alloy 120 (ILS).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Intermediate (Re-composing)/Titanium Alloy 120 (ILS).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - ILS\\Casimir Crystal 26.txt",
+    "new": "04 - Logistics & Intermediate/ILS/Casimir Crystal 26.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - ILS\\Electric Motor 24.txt",
+    "new": "04 - Logistics & Intermediate/ILS/Electric Motor 24.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - ILS\\Electromagnetic Turbine 12.5.txt",
+    "new": "04 - Logistics & Intermediate/ILS/Electromagnetic Turbine 12.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - ILS\\Quantum Chip + Proliferator.txt",
+    "new": "04 - Logistics & Intermediate/ILS/Quantum Chip + Proliferator.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - ILS\\Super Magnetic Ring 30.txt",
+    "new": "04 - Logistics & Intermediate/ILS/Super Magnetic Ring 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - ILS\\Titanium Alloy 60.txt",
+    "new": "04 - Logistics & Intermediate/ILS/Titanium Alloy 60.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - ILS\\Titanium Glass 54.txt",
+    "new": "04 - Logistics & Intermediate/ILS/Titanium Glass 54.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Carbon Nanotubes 14.4 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Carbon Nanotubes 14.4 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Carbon Nanotubes 20 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Carbon Nanotubes 20 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Deuteron Fuel 9.6 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Deuteron Fuel 9.6 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Electric Motor 32.5 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Electric Motor 32.5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Electromagnetic Turbine 3 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Electromagnetic Turbine 3 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Electromagnetic Turbine 4 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Electromagnetic Turbine 4 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Frame Material 9.6 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Frame Material 9.6 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Generic 2 Item 48 Assembler Build.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Generic 2 Item 48 Assembler Build.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Generic 3 Item 48 Assembler Build.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Generic 3 Item 48 Assembler Build.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Graphene (Fire Ice) 48 per sed.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Graphene (Fire Ice) 48 per sed.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Graphene 40 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Graphene 40 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Graphene 8 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Graphene 8 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Green Lenses 9.6 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Green Lenses 9.6 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Hydrogen Fuel 8 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Hydrogen Fuel 8 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Magnetic Coil 48 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Magnetic Coil 48 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Magnetic Coil 80 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Magnetic Coil 80 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Particle Broadband 7.2 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Particle Broadband 7.2 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Particle Container 14.4 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Particle Container 14.4 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Plastic 4.8 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Plastic 4.8 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Starter Turbines 1.5 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Starter Turbines 1.5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Strange Matter 4.8 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Strange Matter 4.8 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Sulfuric Acid 10 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Sulfuric Acid 10 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Super-Magnetic Ring 19.2 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Super-Magnetic Ring 19.2 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Early-Mid Game)\\Titanium Alloy 7.2 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Early-Mid)/Titanium Alloy 7.2 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Antimatter Fuel 2 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Antimatter Fuel 2 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Carbon Nanotube (Spiniform) 50 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Carbon Nanotube (Spiniform) 50 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Carbon Nanotubes 40 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Carbon Nanotubes 40 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Deuteron Fuel 10 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Deuteron Fuel 10 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Electromagnetic Turbine 15 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Electromagnetic Turbine 15 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Electromagnetic Turbine 9.4 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Electromagnetic Turbine 9.4 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Foundation 18 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Foundation 18 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Graphene 80 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Graphene 80 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Graviton Lense 3.125 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Graviton Lense 3.125 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Particle Container 28 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Particle Container 28 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Processor 18.75 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Processor 18.75 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Proliferator MK3 18.75 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Proliferator MK3 18.75 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Quantum Chips 2.5 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Quantum Chips 2.5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Small Carrier Rocket 1.875 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Small Carrier Rocket 1.875 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Super Magnetic Ring 37.5 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Super Magnetic Ring 37.5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Intermediate Products - PLS (Late game)\\Titanium Alloy 35 per sec.txt",
+    "new": "04 - Logistics & Intermediate/PLS (Late)/Titanium Alloy 35 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#01 Circuits + Coils.txt",
+    "new": "05 - HUB & Mall/Early HUB/#01 Circuits + Coils.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#02 Smelters.txt",
+    "new": "05 - HUB & Mall/Early HUB/#02 Smelters.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#03 Storage.txt",
+    "new": "05 - HUB & Mall/Early HUB/#03 Storage.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#04 Gears.txt",
+    "new": "05 - HUB & Mall/Early HUB/#04 Gears.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#05 Belt+Sorter+Assembler.txt",
+    "new": "05 - HUB & Mall/Early HUB/#05 Belt+Sorter+Assembler.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#06 Miner + Smelter + Tesla.txt",
+    "new": "05 - HUB & Mall/Early HUB/#06 Miner + Smelter + Tesla.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#07 Storage + Wind + Splitter.txt",
+    "new": "05 - HUB & Mall/Early HUB/#07 Storage + Wind + Splitter.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#08 Power + Engine + Pump.txt",
+    "new": "05 - HUB & Mall/Early HUB/#08 Power + Engine + Pump.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#09 Monitor + Lab + Tank.txt",
+    "new": "05 - HUB & Mall/Early HUB/#09 Monitor + Lab + Tank.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#10 Steel Smelting.txt",
+    "new": "05 - HUB & Mall/Early HUB/#10 Steel Smelting.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#11 Chemicals.txt",
+    "new": "05 - HUB & Mall/Early HUB/#11 Chemicals.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#12 Logistics Drone Upgrade.txt",
+    "new": "05 - HUB & Mall/Early HUB/#12 Logistics Drone Upgrade.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#3.1 Storage.txt",
+    "new": "05 - HUB & Mall/Early HUB/#3.1 Storage.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\#4.1 Gears.txt",
+    "new": "05 - HUB & Mall/Early HUB/#4.1 Gears.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Early HUB\\Starter Oil.txt",
+    "new": "05 - HUB & Mall/Early HUB/Starter Oil.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Make Everything HUB\\Logistics HUB.txt",
+    "new": "05 - HUB & Mall/Make-Everything/Logistics HUB.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Make Everything HUB\\New Early HUB (Upgraded with ILS).txt",
+    "new": "05 - HUB & Mall/Make-Everything/New Early HUB (Upgraded with ILS).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Make Everything HUB\\New Make Everything HUB.txt",
+    "new": "05 - HUB & Mall/Make-Everything/New Make Everything HUB.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\New Make Everything HUB\\Request Everything To Here.txt",
+    "new": "05 - HUB & Mall/Make-Everything/Request Everything To Here.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 1 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 1 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 2 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 2 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 3 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 3 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 4 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 4 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 5 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 5 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 6 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 6 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 7 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 7 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science 8 of 8.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science 8 of 8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Energy Matrix\\Starter RED Science\\Red Science Complete.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Energy (Red)/Red Science Complete.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Gravity Matrix\\Green Science + Proliferator.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Gravity (Green)/Green Science + Proliferator.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Gravity Matrix\\Green Science 2 per sec.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Gravity (Green)/Green Science 2 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Information Mattrix\\Purple Science (Proliferated).txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Information (Purple)/Purple Science (Proliferated).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Information Mattrix\\Purple Science + sub components.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Information (Purple)/Purple Science + sub components.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Structure Matrix\\Yellow Science + Proliferator.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science + Proliferator.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Structure Matrix\\Yellow Science 1 of 3.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science 1 of 3.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Structure Matrix\\Yellow Science 2 of 3.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science 2 of 3.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Old Science Designs (still work)\\Science - Structure Matrix\\Yellow Science 3 of 3.txt",
+    "new": "03 - Science (Matrices)/_Old Designs/Structure (Yellow)/Yellow Science 3 of 3.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\All Science 30.txt",
+    "new": "03 - Science (Matrices)/Planet Scale/All Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Central HUB.txt",
+    "new": "05 - HUB & Mall/Planet Scale/Central HUB.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Cross Dock Hub.txt",
+    "new": "05 - HUB & Mall/Planet Scale/Cross Dock Hub.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Galactic Cross Docking Planet.txt",
+    "new": "09 - Misc & Utility/Planet Scale/Galactic Cross Docking Planet.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Mid Hub + ILS.txt",
+    "new": "05 - HUB & Mall/Planet Scale/Mid Hub + ILS.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\New Blueprint 001.txt",
+    "new": "09 - Misc & Utility/Planet Scale/New Blueprint 001.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Polar Hub (Exchanger+Sun).txt",
+    "new": "01 - Power/Planet Scale/Polar Hub (Exchanger+Sun).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Polar Hub w Exchangers.txt",
+    "new": "01 - Power/Planet Scale/Polar Hub w Exchangers.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Power + Solar 2.txt",
+    "new": "01 - Power/Planet Scale/Power + Solar 2.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Power + Solar.txt",
+    "new": "01 - Power/Planet Scale/Power + Solar.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Science Unit 67500 per sec.txt",
+    "new": "03 - Science (Matrices)/Planet Scale/Science Unit 67500 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planet Scale Blueprints\\Solar + Signal Tower.txt",
+    "new": "01 - Power/Planet Scale/Solar + Signal Tower.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Antimatter 30.txt",
+    "new": "03 - Science (Matrices)/Planetary/Antimatter 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Blue Science 30.txt",
+    "new": "03 - Science (Matrices)/Planetary/Blue Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Casimir Crystal 16.8.txt",
+    "new": "03 - Science (Matrices)/Planetary/Casimir Crystal 16.8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Electromagnetic Turbine 18.75.txt",
+    "new": "03 - Science (Matrices)/Planetary/Electromagnetic Turbine 18.75.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Green Lenses 12.5.txt",
+    "new": "03 - Science (Matrices)/Planetary/Green Lenses 12.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Green Science 30.txt",
+    "new": "03 - Science (Matrices)/Planetary/Green Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Matrix Labs 37.5.txt",
+    "new": "03 - Science (Matrices)/Planetary/Matrix Labs 37.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Particle Broadband  24.6.txt",
+    "new": "03 - Science (Matrices)/Planetary/Particle Broadband  24.6.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Particle Container 16.9.txt",
+    "new": "03 - Science (Matrices)/Planetary/Particle Container 16.9.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Plane Filter 10.txt",
+    "new": "03 - Science (Matrices)/Planetary/Plane Filter 10.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Plasma Refining 32.5.txt",
+    "new": "03 - Science (Matrices)/Planetary/Plasma Refining 32.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Plastic 20.8.txt",
+    "new": "03 - Science (Matrices)/Planetary/Plastic 20.8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Processor 18.8.txt",
+    "new": "03 - Science (Matrices)/Planetary/Processor 18.8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Purple Science 30.txt",
+    "new": "03 - Science (Matrices)/Planetary/Purple Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Quantum Chip 12.5.txt",
+    "new": "03 - Science (Matrices)/Planetary/Quantum Chip 12.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Red Science 30.txt",
+    "new": "03 - Science (Matrices)/Planetary/Red Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Strange Matter 5.txt",
+    "new": "03 - Science (Matrices)/Planetary/Strange Matter 5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Titanium Crystal 24.txt",
+    "new": "03 - Science (Matrices)/Planetary/Titanium Crystal 24.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Titanium Glass 33.txt",
+    "new": "03 - Science (Matrices)/Planetary/Titanium Glass 33.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\White Science 37.5.txt",
+    "new": "03 - Science (Matrices)/Planetary/White Science 37.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Planetary Science\\Yellow Science 30.txt",
+    "new": "03 - Science (Matrices)/Planetary/Yellow Science 30.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\1. Polar HUB (Dark Fog).txt",
+    "new": "05 - HUB & Mall/Polar HUB/1. Polar HUB (Dark Fog).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\2. Polar HUB - Outer Towers.txt",
+    "new": "05 - HUB & Mall/Polar HUB/2. Polar HUB - Outer Towers.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\3a. Polar HUB - Power (Fusion).txt",
+    "new": "05 - HUB & Mall/Polar HUB/3a. Polar HUB - Power (Fusion).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\3b. Polar HUB - Power (6 Star).txt",
+    "new": "05 - HUB & Mall/Polar HUB/3b. Polar HUB - Power (6 Star).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\3c. Polar HUB - Power (24 Star).txt",
+    "new": "05 - HUB & Mall/Polar HUB/3c. Polar HUB - Power (24 Star).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\4. Polar Missile Ring.txt",
+    "new": "05 - HUB & Mall/Polar HUB/4. Polar Missile Ring.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\5. Polar HUB (Complete).txt",
+    "new": "05 - HUB & Mall/Polar HUB/5. Polar HUB (Complete).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\New Polar HUB (Dark Fog) - Logistics Bots.txt",
+    "new": "05 - HUB & Mall/Polar HUB/New Polar HUB (Dark Fog) - Logistics Bots.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\New Polar HUB - Logistics Bots.txt",
+    "new": "05 - HUB & Mall/Polar HUB/New Polar HUB - Logistics Bots.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar HUB\\Polar HUB (Dark Fog materials).txt",
+    "new": "05 - HUB & Mall/Polar HUB/Polar HUB (Dark Fog materials).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar Science Lab\\Polar Science (1 of 4).txt",
+    "new": "03 - Science (Matrices)/Polar Lab/Polar Science (1 of 4).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar Science Lab\\Polar Science (2 of 4).txt",
+    "new": "03 - Science (Matrices)/Polar Lab/Polar Science (2 of 4).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar Science Lab\\Polar Science (3 of 4).txt",
+    "new": "03 - Science (Matrices)/Polar Lab/Polar Science (3 of 4).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar Science Lab\\Polar Science (4 of 4).txt",
+    "new": "03 - Science (Matrices)/Polar Lab/Polar Science (4 of 4).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Polar Science Lab\\Polar Science Complete.txt",
+    "new": "03 - Science (Matrices)/Polar Lab/Polar Science Complete.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Power\\216MW Hydrogen Power.txt",
+    "new": "01 - Power/216MW Hydrogen Power.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Power\\Self-Balanced Exchanger.txt",
+    "new": "01 - Power/Self-Balanced Exchanger.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Processor\\Processor 18.75 per sec.txt",
+    "new": "04 - Logistics & Intermediate/Processor/Processor 18.75 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Processor\\Processor 3 per sec (1 of 2).txt",
+    "new": "04 - Logistics & Intermediate/Processor/Processor 3 per sec (1 of 2).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Processor\\Processor 3 per sec (2 of 2).txt",
+    "new": "04 - Logistics & Intermediate/Processor/Processor 3 per sec (2 of 2).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Processor\\Processor 8.6 per sec.txt",
+    "new": "04 - Logistics & Intermediate/Processor/Processor 8.6 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Proliferator\\MK3 Proliferator.txt",
+    "new": "06 - Proliferator/MK3 Proliferator.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Proliferator\\Proliferator MK2.txt",
+    "new": "06 - Proliferator/Proliferator MK2.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Proliferator\\Proliferator MK3 18.75 per sec.txt",
+    "new": "06 - Proliferator/Proliferator MK3 18.75 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Proliferator\\Self Proliferator.txt",
+    "new": "06 - Proliferator/Self Proliferator.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Proliferator\\Self-Proliferator x2.txt",
+    "new": "06 - Proliferator/Self-Proliferator x2.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Quantum Chips 5.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Misc/Quantum Chips 5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Circuit 36.txt",
+    "new": "07 - Dyson Sphere/Rockets/Circuit 36.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Deuteron Fuel 20.txt",
+    "new": "07 - Dyson Sphere/Rockets/Deuteron Fuel 20.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\DS Components 16.8.txt",
+    "new": "07 - Dyson Sphere/Rockets/DS Components 16.8.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Frame Material 26.25.txt",
+    "new": "07 - Dyson Sphere/Rockets/Frame Material 26.25.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Graphene 32.txt",
+    "new": "07 - Dyson Sphere/Rockets/Graphene 32.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Photon Combiner 32.5.txt",
+    "new": "07 - Dyson Sphere/Rockets/Photon Combiner 32.5.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Processor 21.txt",
+    "new": "07 - Dyson Sphere/Rockets/Processor 21.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Small Carrier Rockets 20.txt",
+    "new": "07 - Dyson Sphere/Rockets/Small Carrier Rockets 20.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Rockets 20 per sec\\Solar Sail 78.75.txt",
+    "new": "07 - Dyson Sphere/Rockets/Solar Sail 78.75.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Science - Gravity Matrix (GREEN)\\Gravity Matrix (GREEN) (Final) 5 per sec.txt",
+    "new": "03 - Science (Matrices)/Gravity (Green)/Gravity Matrix (GREEN) (Final) 5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Science - Gravity Matrix (GREEN)\\Gravity Matrix (GREEN) (Initial) 4 per sec.txt",
+    "new": "03 - Science (Matrices)/Gravity (Green)/Gravity Matrix (GREEN) (Initial) 4 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Science - Information Matrix (PURPLE)\\Information Matrix (PURPLE) (Final) 5 per sec.txt",
+    "new": "03 - Science (Matrices)/Information (Purple)/Information Matrix (PURPLE) (Final) 5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Science - Information Matrix (PURPLE)\\Information Matrix (PURPLE) (Initial) 5 per sec.txt",
+    "new": "03 - Science (Matrices)/Information (Purple)/Information Matrix (PURPLE) (Initial) 5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Science - Structure Matrix (YELLOW)\\Structure Matrix (YELLOW) (Final) 5 per sec.txt",
+    "new": "03 - Science (Matrices)/Structure (Yellow)/Structure Matrix (YELLOW) (Final) 5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Science - Structure Matrix (YELLOW)\\Structure Matrix (YELLOW) (Initial) 5 per sec.txt",
+    "new": "03 - Science (Matrices)/Structure (Yellow)/Structure Matrix (YELLOW) (Initial) 5 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Copper 48 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Copper 48 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Crystal Silicon 12 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Crystal Silicon 12 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Diamond (Coal) 12 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Diamond (Coal) 12 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Glass 24 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Glass 24 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Graphite 24 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Graphite 24 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Iron 48 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Iron 48 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Magnet 32 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Magnet 32 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Silicon 24 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Silicon 24 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Steel 8 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Steel 8 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Stone Brick 48 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Stone Brick 48 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Early Game\\Smelter - Titanium 24 per sec.txt",
+    "new": "02 - Smelters/Early/Smelter - Titanium 24 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Copper 120.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Copper 120.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Forge Planet (Half Sphere).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Forge Planet (Half Sphere).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\FORGE WORLD.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/FORGE WORLD.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Glass 60.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Glass 60.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Graphite 60.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Graphite 60.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Iron 120.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Iron 120.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Magnet 80.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Magnet 80.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Silicon 60.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Silicon 60.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Steel 20.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Steel 20.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Stone Brick 120.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Stone Brick 120.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - End Game\\Titanium 60.txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Smelters (Negentropy)/Titanium 60.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Late Game\\Smelter - Silicon 120 per sec.txt",
+    "new": "02 - Smelters/Late (Plane Smelter)/Smelter - Silicon 120 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Late Game\\Smelter - Steel 40 per sec.txt",
+    "new": "02 - Smelters/Late (Plane Smelter)/Smelter - Steel 40 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Late Game\\Smelter - Stone Brick 240 per sec.txt",
+    "new": "02 - Smelters/Late (Plane Smelter)/Smelter - Stone Brick 240 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Copper 120 per sec.txt",
+    "new": "02 - Smelters/Mid/Copper 120 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Crystal Silicon (Fractal) 120 per sec.txt",
+    "new": "02 - Smelters/Mid/Crystal Silicon (Fractal) 120 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Crystal Silicon 30 per sec.txt",
+    "new": "02 - Smelters/Mid/Crystal Silicon 30 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Diamond (Coal) 30 per sec.txt",
+    "new": "02 - Smelters/Mid/Diamond (Coal) 30 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Diamonds (Kimberlite) 160 per sec.txt",
+    "new": "02 - Smelters/Mid/Diamonds (Kimberlite) 160 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Glass 60 per sec.txt",
+    "new": "02 - Smelters/Mid/Glass 60 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Graphite 120 per sec.txt",
+    "new": "02 - Smelters/Mid/Graphite 120 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Iron 120 per sec.txt",
+    "new": "02 - Smelters/Mid/Iron 120 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Magnet 80 per sec.txt",
+    "new": "02 - Smelters/Mid/Magnet 80 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Silicon 60 per sec.txt",
+    "new": "02 - Smelters/Mid/Silicon 60 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Steel 20 per sec.txt",
+    "new": "02 - Smelters/Mid/Steel 20 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Stone Brick 120 per sec.txt",
+    "new": "02 - Smelters/Mid/Stone Brick 120 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Smelters - Mid Game\\Titanium 60 per sec.txt",
+    "new": "02 - Smelters/Mid/Titanium 60 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Solar Sails\\Solar Sails 32 per sec.txt",
+    "new": "07 - Dyson Sphere/Solar Sails/Solar Sails 32 per sec.txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Solar Sails\\Solar Sails 37.5 per sec (Glass).txt",
+    "new": "07 - Dyson Sphere/Solar Sails/Solar Sails 37.5 per sec (Glass).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Solar Sails\\Solar Sails 37.5 per sec (Optical).txt",
+    "new": "07 - Dyson Sphere/Solar Sails/Solar Sails 37.5 per sec (Optical).txt",
+    "src": "zip"
+  },
+  {
+    "old": "C:\\Users\\sheha\\AppData\\Local\\Temp\\claude\\d--Github-dspbp\\5975901b-f1d7-4fff-92fe-be248f02e78e\\scratchpad\\stage\\Blueprint\\Solar Sails\\Solar Sails 75 (Grating Crystal).txt",
+    "new": "_Dark Fog Only (not buildable - DF off)/Solar Sails/Solar Sails 75 (Grating Crystal).txt",
+    "src": "zip"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\000 - Early Foundations (1).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v1.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\000 - Early Foundations (2).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v2.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\000 - Early Foundations (3).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v3.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\000 - Early Foundations (4).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Early Foundations - v4.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\001 - Starter Oil (2).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Starter Oil - v2.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\001 - Starter Oil (3).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Starter Oil - v3.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\002 - Starter 10 Energetic Graphene.txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Starter 10 Energetic Graphene.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\004 - 24 Thermal Power Plants (Coal and Refined Oil).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/24 Thermal Power Plants (Coal and Refined Oil).txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\007 - 24 Refineries Blueprint (1).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/24 Refineries Blueprint - v1.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\007 - 24 Refineries Blueprint (4).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/24 Refineries Blueprint - v4.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\009 - X Ray Cracking Starter (1).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/X Ray Cracking Starter - v1.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\009 - X Ray Cracking Starter (2).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/X Ray Cracking Starter - v2.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\011 - Wind Turbine for Planet (1).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Wind Turbine for Planet - v1.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\012 - Manual Titanium Mine - Take a bunch of Hydrogen with you.txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Manual Titanium Mine - Take a bunch of Hydrogen with you.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\015 - 2 - Interstellar Logistics Stations (3).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/2 - Interstellar Logistics Stations - v3.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\1-20\\015 - 2 - Interstellar Logistics Stations (4).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/2 - Interstellar Logistics Stations - v4.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\023 - Interstellar Logistics Part 1 and Part 2.txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Interstellar Logistics Part 1 and Part 2.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\027 - Sorters Mk3 360-min (1).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Sorters Mk3 360-min - v1.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\027 - Sorters Mk3 360-min.txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Sorters Mk3 360-min.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\030 - Mid Game Blue Science (2).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Mid Game Blue Science - v2.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\21-40\\038 - Early Game Titanium Smelter (5).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Early Game Titanium Smelter - v5.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\045 - Organic Crystal Mid Game x 24 (1).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Organic Crystal Mid Game x 24 - v1.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\045 - Organic Crystal Mid Game x 24.txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Organic Crystal Mid Game x 24.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\049 - Make Battery and Charge Starter & Gas Extractor Upgrade.txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Make Battery and Charge Starter & Gas Extractor Upgrade.txt",
+    "src": "mangled_starter"
+  },
+  {
+    "old": "G:\\OneDrive\\Documents\\Dyson Sphere Program\\Blueprint\\41-59\\052 - Graphene Starter (2).txt",
+    "new": "00 - Starter (Manual, Pre-Blueprint)/Graphene Starter - v2.txt",
+    "src": "mangled_starter"
+  }
+]

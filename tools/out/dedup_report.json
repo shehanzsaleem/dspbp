@@ -1,0 +1,89 @@
+{
+  "zip_txt_total": 266,
+  "zip_unique_hashes": 265,
+  "zip_internal_dup_groups": {
+    "12fdcaea8f1fc74454371798af987443922ec1e303f87eeafb5be2ee256b7bc2": [
+      "Quantum Chips 5.txt",
+      "Intermediate Products - Endgame\\Quantum Chips 5.txt"
+    ]
+  },
+  "mangled_txt_total": 265,
+  "mangled_only_unique_groups": {
+    "665a26cdc1e135b51adc3c5558324662199cd88a2f0a74d9eba39fb59c09b960": [
+      "1-20\\000 - Early Foundations (1).txt"
+    ],
+    "07d16d9eb0089cc03910250ab6f7ba6e80f4b8a75a2e205bd14ac733e2e47cec": [
+      "1-20\\000 - Early Foundations (2).txt"
+    ],
+    "3ef33654c8f1b8e9913700af6d373db1cccd3dada7467112bde1de68ae0fc89f": [
+      "1-20\\000 - Early Foundations (3).txt"
+    ],
+    "786c33ba89cf4cd0d7be5935a8e2101408334f9aabdd5e1fb2f0ba50a0127c6f": [
+      "1-20\\000 - Early Foundations (4).txt"
+    ],
+    "73f3348fcf9d696e2bcc97c194255013815eb2a0676f2a6840e07e3cefaeaa2a": [
+      "1-20\\001 - Starter Oil (2).txt"
+    ],
+    "ff250a24ca74de2350f5ec504364ff9b8cd4ebce816a2c4b1fa87f11bc829cbe": [
+      "1-20\\001 - Starter Oil (3).txt"
+    ],
+    "50213b9392d5c50b0062836f5298b4260ca0ba810ba897973f51e7df34bde677": [
+      "1-20\\002 - Starter 10 Energetic Graphene.txt"
+    ],
+    "fd1529d05fa1c5ea0dbf551db5e7d21f0b735159449b11e1522f09bc57de2581": [
+      "1-20\\004 - 24 Thermal Power Plants (Coal and Refined Oil).txt"
+    ],
+    "5dfc96547360474ef8cd4f1cf10ae2ede6119fcc0b29ccb15220833e81271364": [
+      "1-20\\007 - 24 Refineries Blueprint (1).txt"
+    ],
+    "adf03cd410f41a3d4b4833e6a5009670245982213324fd123b89db233c261881": [
+      "1-20\\007 - 24 Refineries Blueprint (4).txt"
+    ],
+    "e1e70039a0f5aad1ecda07ac86491690c94d5303ee0dc10bfca01470cbacc028": [
+      "1-20\\009 - X Ray Cracking Starter (1).txt"
+    ],
+    "fbad06ad5a8010c73d358cc68276623e67368ca6b259373539e27dad38dcf560": [
+      "1-20\\009 - X Ray Cracking Starter (2).txt"
+    ],
+    "a4eaba8439c24cd9acde5ef6cd1afdef88482f75e4f6bd03ef09b3d50e70523a": [
+      "1-20\\011 - Wind Turbine for Planet (1).txt"
+    ],
+    "182085514cc6f25a27f7ab4e4afa3c47dbcacc2c1fa77ff5603b5ecbeaaa3032": [
+      "1-20\\012 - Manual Titanium Mine - Take a bunch of Hydrogen with you.txt"
+    ],
+    "733c356dbe9f8fd0166b64ce69aab92148ec89a880c658a6e4238847d064056c": [
+      "1-20\\015 - 2 - Interstellar Logistics Stations (3).txt"
+    ],
+    "56fbcac9499cec2487142f87c88a74fef0152ccc320ecaa42276eb2cbf854f79": [
+      "1-20\\015 - 2 - Interstellar Logistics Stations (4).txt"
+    ],
+    "ed1c7f642842508e3e28154449b0fda802ac448c6802cea7e84d515614bee2ec": [
+      "21-40\\023 - Interstellar Logistics Part 1 and Part 2.txt"
+    ],
+    "14a14063bc107d250f69ce0debfcf25542b1cf0a19e719f18ca59e8720ae5657": [
+      "21-40\\027 - Sorters Mk3 360-min (1).txt"
+    ],
+    "00124e6ff970866f35b5f992ee02f6158e022f715fdc8732d877cae68ffb075b": [
+      "21-40\\027 - Sorters Mk3 360-min.txt"
+    ],
+    "3281e2a680e5bde285e9d87d168fabca0fdc6cc5c1d8c64ec070289dcbb65f33": [
+      "21-40\\030 - Mid Game Blue Science (2).txt"
+    ],
+    "6cf994c1edb2bd7660a5568fc8408a17889316b59b0bb7146c2112c3c02cdac3": [
+      "21-40\\038 - Early Game Titanium Smelter (5).txt"
+    ],
+    "ab403e6cebda70802be9bbb215f56b6988bb2bb102d4b02c94ca3f6374e0e42e": [
+      "41-59\\045 - Organic Crystal Mid Game x 24 (1).txt"
+    ],
+    "ee3c5c4c725d6e77a33a80de0c5202e7c3a1dc754718b83c5877d2161e924236": [
+      "41-59\\045 - Organic Crystal Mid Game x 24.txt"
+    ],
+    "7bb356c2e1899fd9552004bfe85242bf0301784979f3c0ed18ac5f613a86c092": [
+      "41-59\\049 - Make Battery and Charge Starter & Gas Extractor Upgrade.txt"
+    ],
+    "c45477a9e12e3069b4427113dc7c136ef21dc1b53496035f5a2c0b564f8774b2": [
+      "41-59\\052 - Graphene Starter (2).txt"
+    ]
+  },
+  "mangled_only_unique_count": 25
+}
