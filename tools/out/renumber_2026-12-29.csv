@@ -1,0 +1,233 @@
+old,new
+001 - #01 Circuits + Coils.txt,003 - #01 Circuits + Coils.txt
+002 - #02 Smelters.txt,004 - #02 Smelters.txt
+003 - #03 Storage.txt,005 - #03 Storage.txt
+004 - #3.1 Storage.txt,006 - #3.1 Storage (optional).txt
+005 - #04 Gears.txt,007 - #04 Gears.txt
+006 - #4.1 Gears.txt,008 - #4.1 Gears (optional).txt
+007 - #05 Belt+Sorter+Assembler.txt,010 - #05 Belt+Sorter+Assembler.txt
+008 - #06 Miner + Smelter + Tesla.txt,011 - #06 Miner + Smelter + Tesla.txt
+009 - #07 Storage + Wind + Splitter.txt,012 - #07 Storage + Wind + Splitter.txt
+010 - #08 Power + Engine + Pump.txt,013 - #08 Power + Engine + Pump.txt
+011 - #09 Monitor + Lab + Tank.txt,014 - #09 Monitor + Lab + Tank.txt
+012 - #10 Steel Smelting.txt,015 - #10 Steel Smelting.txt
+013 - #11 Chemicals.txt,016 - #11 Chemicals.txt
+014 - #12 Logistics Drone Upgrade.txt,017 - #12 Logistics Drone Upgrade.txt
+015 - Starter Oil.txt,018 - Starter Oil.txt
+016 - Early Foundations - v1.txt,019 - Early Foundations - v1.txt
+017 - Early Foundations - v2.txt,020 - Early Foundations - v2.txt
+018 - Early Foundations - v3.txt,021 - Early Foundations - v3.txt
+019 - Early Foundations - v4.txt,022 - Early Foundations - v4.txt
+020 - Starter Oil - v2.txt,023 - Starter Oil - v2.txt
+021 - Starter Oil - v3.txt,024 - 24 Refineries Blueprint.txt
+022 - Wind Turbine for Planet - v1.txt,025 - Wind Turbine for Planet - v1.txt
+023 - 24 Thermal Power Plants (Coal and Refined Oil).txt,026 - 24 Thermal Power Plants (Coal and Refined Oil).txt
+024 - Power + Solar.txt,027 - Power + Solar.txt
+025 - Power + Solar 2.txt,028 - Power + Solar 2.txt
+026 - Solar + Signal Tower.txt,029 - Solar + Signal Tower.txt
+027 - 24 Refineries Blueprint - v1.txt,030 - Circuit Board 360 per sec (needs Dark Fog assembler).txt
+028 - 24 Refineries Blueprint - v4.txt,031 - Mk3 Belts ILS.txt
+029 - Starter 10 Energetic Graphene.txt,032 - Starter 10 Energetic Graphene.txt
+030 - X Ray Cracking Starter - v1.txt,033 - X Ray Cracking Starter - v1.txt
+031 - X Ray Cracking Starter - v2.txt,034 - X Ray Cracking Starter - v2.txt
+032 - Make Battery and Charge Starter & Gas Extractor Upgrade.txt,035 - Make Battery and Charge Starter & Gas Extractor Upgrade.txt
+033 - Manual Titanium Mine - Take a bunch of Hydrogen with you.txt,036 - Starter Yellow Science (hand-carry Titanium).txt
+034 - Sorters Mk3 360-min.txt,037 - Mk3 Belts from Raw 90-min.txt
+035 - Sorters Mk3 360-min - v1.txt,038 - Sorters Mk3 360-min.txt
+036 - Logistics HUB.txt,039 - Logistics HUB.txt
+037 - New Early HUB (Upgraded with ILS).txt,040 - New Early HUB (Upgraded with ILS).txt
+038 - New Make Everything HUB.txt,041 - New Make Everything HUB.txt
+039 - Request Everything To Here.txt,042 - Request Everything To Here.txt
+040 - Iron 120 per sec.txt,043 - Iron 120 per sec.txt
+041 - Smelter - Iron 48 per sec.txt,044 - Smelter - Iron 48 per sec.txt
+042 - Copper 120 per sec.txt,045 - Copper 120 per sec.txt
+043 - Smelter - Copper 48 per sec.txt,046 - Smelter - Copper 48 per sec.txt
+044 - Smelter - Stone Brick 240 per sec.txt,047 - Smelter - Stone Brick 240 per sec.txt
+045 - Smelter - Stone Brick 48 per sec.txt,048 - Smelter - Stone Brick 48 per sec.txt
+046 - Stone Brick 120 per sec.txt,049 - Stone Brick 120 per sec.txt
+047 - Magnet 80 per sec.txt,050 - Magnet 80 per sec.txt
+048 - Magnetic Coil 48 per sec.txt,051 - Magnetic Coil 48 per sec.txt
+049 - Magnetic Coil 80 per sec.txt,052 - Magnetic Coil 80 per sec.txt
+050 - Smelter - Magnet 32 per sec.txt,053 - Smelter - Magnet 32 per sec.txt
+051 - Graphite 120 per sec.txt,054 - Graphite 120 per sec.txt
+052 - Smelter - Graphite 24 per sec.txt,055 - Smelter - Graphite 24 per sec.txt
+053 - Glass 60 per sec.txt,056 - Glass 60 per sec.txt
+054 - Smelter - Glass 24 per sec.txt,057 - Smelter - Glass 24 per sec.txt
+055 - Crystal Silicon (Fractal) 120 per sec.txt,058 - Crystal Silicon (Fractal) 120 per sec.txt
+056 - Crystal Silicon 30 per sec.txt,059 - Crystal Silicon 30 per sec.txt
+057 - Silicon 60 per sec.txt,060 - Silicon 60 per sec.txt
+058 - Smelter - Crystal Silicon 12 per sec.txt,061 - Smelter - Crystal Silicon 12 per sec.txt
+059 - Smelter - Silicon 120 per sec.txt,062 - Smelter - Silicon 120 per sec.txt
+060 - Smelter - Silicon 24 per sec.txt,063 - Smelter - Silicon 24 per sec.txt
+061 - Smelter - Steel 40 per sec.txt,064 - Smelter - Steel 40 per sec.txt
+062 - Smelter - Steel 8 per sec.txt,065 - Smelter - Steel 8 per sec.txt
+063 - Steel 20 per sec.txt,066 - Steel 20 per sec.txt
+064 - Smelter - Titanium 24 per sec.txt,067 - Smelter - Titanium 24 per sec.txt
+065 - Titanium 60 per sec.txt,068 - Titanium 60 per sec.txt
+066 - Diamond (Coal) 30 per sec.txt,069 - Diamond (Coal) 30 per sec.txt
+067 - Diamonds (Kimberlite) 160 per sec.txt,070 - Diamonds (Kimberlite) 160 per sec.txt
+068 - Smelter - Diamond (Coal) 12 per sec.txt,071 - Smelter - Diamond (Coal) 12 per sec.txt
+069 - Early Game Titanium Smelter - v5.txt,072 - General Smelter (set recipe yourself).txt
+070 - Circuit 36.txt,073 - Circuit 36.txt
+071 - Blue Science 30.txt,074 - Blue Science 30.txt
+072 - Mid Game Blue Science - v2.txt,075 - Mid Game Blue Science - v2.txt
+073 - Electric Motor 24.txt,076 - Electric Motor 24.txt
+074 - Electric Motor 32.5 per sec.txt,077 - Electric Motor 32.5 per sec.txt
+075 - Electromagnetic Turbine 12.5.txt,078 - Electromagnetic Turbine 12.5.txt
+076 - Electromagnetic Turbine 15 per sec.txt,079 - Electromagnetic Turbine 15 per sec.txt
+077 - Electromagnetic Turbine 18.75.txt,080 - Electromagnetic Turbine 18.75.txt
+078 - Electromagnetic Turbine 3 per sec.txt,081 - Electromagnetic Turbine 3 per sec.txt
+079 - Electromagnetic Turbine 4 per sec.txt,082 - Electromagnetic Turbine 4 per sec.txt
+080 - Electromagnetic Turbine 9.4 per sec.txt,083 - Electromagnetic Turbine 9.4 per sec.txt
+081 - Super Magnetic Ring 30.txt,084 - Super Magnetic Ring 30.txt
+082 - Super Magnetic Ring 37.5 per sec.txt,085 - Super Magnetic Ring 37.5 per sec.txt
+083 - Super-Magnetic Ring 19.2 per sec.txt,086 - Super-Magnetic Ring 19.2 per sec.txt
+084 - Plasma Refining 32.5.txt,087 - Plasma Refining 32.5.txt
+085 - Plastic 20.8.txt,088 - Plastic 20.8.txt
+086 - Plastic 4.8 per sec.txt,089 - Plastic 4.8 per sec.txt
+087 - Sulfuric Acid 10 per sec.txt,090 - Sulfuric Acid 10 per sec.txt
+088 - Graphene (Fire Ice) 48 per sed.txt,091 - Graphene (Fire Ice) 48 per sed.txt
+089 - Graphene 32.txt,092 - Graphene 32.txt
+090 - Graphene 40 per sec.txt,093 - Graphene 40 per sec.txt
+091 - Graphene 8 per sec.txt,094 - Graphene 8 per sec.txt
+092 - Graphene 80 per sec.txt,095 - Graphene 80 per sec.txt
+093 - Graphene Starter - v2.txt,096 - Graphene Starter - v2.txt
+094 - Red Science 1 of 8.txt,097 - Red Science 1 of 8.txt
+095 - Red Science 2 of 8.txt,098 - Red Science 2 of 8.txt
+096 - Red Science 3 of 8.txt,099 - Red Science 3 of 8.txt
+097 - Red Science 30.txt,106 - Red Science 30.txt
+098 - Red Science 4 of 8.txt,100 - Red Science 4 of 8.txt
+099 - Red Science 5 of 8.txt,101 - Red Science 5 of 8.txt
+100 - Red Science 6 of 8.txt,102 - Red Science 6 of 8.txt
+101 - Red Science 7 of 8.txt,103 - Red Science 7 of 8.txt
+102 - Red Science 8 of 8.txt,104 - Red Science 8 of 8.txt
+103 - Red Science Complete.txt,105 - Red Science Complete.txt
+104 - 216MW Hydrogen Power.txt,107 - 216MW Hydrogen Power.txt
+105 - Hydrogen Fuel 8 per sec.txt,108 - Hydrogen Fuel 8 per sec.txt
+106 - Fractionator.txt,109 - Fractionator.txt
+107 - Fractionator 28.8.txt,110 - Fractionator 28.8.txt
+108 - Fractionator 43.2 per sec.txt,111 - Fractionator 43.2 per sec.txt
+109 - Refractionator 48.txt,112 - Refractionator 48.txt
+110 - Refractionator 57.6.txt,113 - Refractionator 57.6.txt
+111 - Titanium Alloy 35 per sec.txt,114 - Titanium Alloy 35 per sec.txt
+112 - Titanium Alloy 60.txt,115 - Titanium Alloy 60.txt
+113 - Titanium Alloy 7.2 per sec.txt,116 - Titanium Alloy 7.2 per sec.txt
+114 - Titanium Crystal 24.txt,117 - Titanium Crystal 24.txt
+115 - Titanium Glass 33.txt,118 - Titanium Glass 33.txt
+116 - Titanium Glass 54.txt,119 - Titanium Glass 54.txt
+117 - Frame Material 26.25.txt,120 - Frame Material 26.25.txt
+118 - Frame Material 9.6 per sec.txt,121 - Frame Material 9.6 per sec.txt
+119 - Organic Crystal Mid Game x 24.txt,122 - Organic Crystal Mid Game x 24.txt
+120 - Organic Crystal Mid Game x 24 - v1.txt,123 - Organic Crystal Mid Game x 24 - v1.txt
+121 - Structure Matrix (YELLOW) (Final) 5 per sec.txt,124 - Structure Matrix (YELLOW) (Final) 5 per sec.txt
+122 - Structure Matrix (YELLOW) (Initial) 5 per sec.txt,125 - Structure Matrix (YELLOW) (Initial) 5 per sec.txt
+123 - Yellow Science + Proliferator.txt,126 - Yellow Science + Proliferator.txt
+124 - Yellow Science 1 of 3.txt,127 - Yellow Science 1 of 3.txt
+125 - Yellow Science 2 of 3.txt,128 - Yellow Science 2 of 3.txt
+126 - Yellow Science 3 of 3.txt,129 - Yellow Science 3 of 3.txt
+127 - Yellow Science 30.txt,130 - Yellow Science 30.txt
+128 - 2 - Interstellar Logistics Stations - v3.txt,132 - Interstellar Station Part 2.txt
+129 - 2 - Interstellar Logistics Stations - v4.txt,133 - Jumpstart Interstellar Logistics Station.txt
+130 - Interstellar Logistics Part 1 and Part 2.txt,131 - Interstellar Station Part 1.txt
+131 - Mid Hub + ILS.txt,134 - Mid Hub + ILS.txt
+132 - Generic 2 Item 48 Assembler Build.txt,135 - Generic 2 Item 48 Assembler Build.txt
+133 - Generic 3 Item 48 Assembler Build.txt,136 - Generic 3 Item 48 Assembler Build.txt
+134 - Starter Turbines 1.5 per sec.txt,137 - Starter Turbines 1.5 per sec.txt
+135 - Matrix Labs 37.5.txt,138 - Matrix Labs 37.5.txt
+136 - Processor 18.75 per sec.txt,139 - Processor 18.75 per sec.txt
+137 - Processor 18.75 per sec.txt,140 - Processor 18.75 per sec.txt
+138 - Processor 18.8.txt,141 - Processor 18.8.txt
+139 - Processor 21.txt,142 - Processor 21.txt
+140 - Processor 3 per sec (1 of 2).txt,143 - Processor 3 per sec (1 of 2).txt
+141 - Processor 3 per sec (2 of 2).txt,144 - Processor 3 per sec (2 of 2).txt
+142 - Processor 8.6 per sec.txt,145 - Processor 8.6 per sec.txt
+143 - Particle Broadband  24.6.txt,146 - Particle Broadband  24.6.txt
+144 - Particle Broadband 7.2 per sec.txt,147 - Particle Broadband 7.2 per sec.txt
+145 - Particle Container 14.4 per sec.txt,148 - Particle Container 14.4 per sec.txt
+146 - Particle Container 16.9.txt,149 - Particle Container 16.9.txt
+147 - Particle Container 28 per sec.txt,150 - Particle Container 28 per sec.txt
+148 - Carbon Nanotube (Spiniform) 50 per sec.txt,151 - Carbon Nanotube (Spiniform) 50 per sec.txt
+149 - Carbon Nanotubes 14.4 per sec.txt,152 - Carbon Nanotubes 14.4 per sec.txt
+150 - Carbon Nanotubes 20 per sec.txt,153 - Carbon Nanotubes 20 per sec.txt
+151 - Carbon Nanotubes 40 per sec.txt,154 - Carbon Nanotubes 40 per sec.txt
+152 - Casimir Crystal 16.8.txt,155 - Casimir Crystal 16.8.txt
+153 - Casimir Crystal 26.txt,156 - Casimir Crystal 26.txt
+154 - Information Matrix (PURPLE) (Final) 5 per sec.txt,157 - Information Matrix (PURPLE) (Final) 5 per sec.txt
+155 - Information Matrix (PURPLE) (Initial) 5 per sec.txt,158 - Information Matrix (PURPLE) (Initial) 5 per sec.txt
+156 - Purple Science (Proliferated).txt,159 - Purple Science (Proliferated).txt
+157 - Purple Science + sub components.txt,160 - Purple Science + sub components.txt
+158 - Purple Science 30.txt,161 - Purple Science 30.txt
+159 - Green Science + Proliferator.txt,162 - Green Science + Proliferator.txt
+160 - MK3 Proliferator.txt,163 - MK3 Proliferator.txt
+161 - Proliferator MK2.txt,164 - Proliferator MK2.txt
+162 - Proliferator MK3 18.75 per sec.txt,165 - Proliferator MK3 18.75 per sec.txt
+163 - Proliferator MK3 18.75 per sec.txt,166 - Proliferator MK3 18.75 per sec.txt
+164 - Quantum Chip + Proliferator.txt,167 - Quantum Chip + Proliferator.txt
+165 - Self Proliferator.txt,168 - Self Proliferator.txt
+166 - Self-Proliferator x2.txt,169 - Self-Proliferator x2.txt
+167 - Graviton Lense 3.125 per sec.txt,170 - Graviton Lense 3.125 per sec.txt
+168 - Green Lenses 12.5.txt,171 - Green Lenses 12.5.txt
+169 - Green Lenses 9.6 per sec.txt,172 - Green Lenses 9.6 per sec.txt
+170 - Quantum Chip 12.5.txt,173 - Quantum Chip 12.5.txt
+171 - Quantum Chips 2.5 per sec.txt,174 - Quantum Chips 2.5 per sec.txt
+172 - Strange Matter 4.8 per sec.txt,175 - Strange Matter 4.8 per sec.txt
+173 - Strange Matter 5.txt,176 - Strange Matter 5.txt
+174 - Gravity Matrix (GREEN) (Final) 5 per sec.txt,177 - Gravity Matrix (GREEN) (Final) 5 per sec.txt
+175 - Gravity Matrix (GREEN) (Initial) 4 per sec.txt,178 - Gravity Matrix (GREEN) (Initial) 4 per sec.txt
+176 - Green Science 2 per sec.txt,179 - Green Science 2 per sec.txt
+177 - Green Science 30.txt,180 - Green Science 30.txt
+178 - Plane Filter 10.txt,181 - Plane Filter 10.txt
+179 - Extra Solar Launcher (North Pole).txt,182 - Extra Solar Launcher (North Pole).txt
+180 - Fast DS Builder.txt,183 - Fast DS Builder.txt
+181 - Solar Sail 78.75.txt,184 - Solar Sail 78.75.txt
+182 - Solar Sails 32 per sec.txt,185 - Solar Sails 32 per sec.txt
+183 - Solar Sails 37.5 per sec (Glass).txt,186 - Solar Sails 37.5 per sec (Glass).txt
+184 - Solar Sails 37.5 per sec (Optical).txt,187 - Solar Sails 37.5 per sec (Optical).txt
+185 - Photon Combiner 32.5.txt,188 - Photon Combiner 32.5.txt
+186 - Ray Receiver (South) - Circle 1.txt,189 - Ray Receiver (South) - Circle 1.txt
+187 - Ray Receiver (South) - Circle 2.txt,190 - Ray Receiver (South) - Circle 2.txt
+188 - Ray Receiver (South) - Circle 3.txt,191 - Ray Receiver (South) - Circle 3.txt
+189 - Ray Receiver (South) - Circle 4.txt,192 - Ray Receiver (South) - Circle 4.txt
+190 - Ray Receiver (South) 10 GW.txt,193 - Ray Receiver (South) 10 GW.txt
+191 - Ray Receiver 4 Rings.txt,194 - Ray Receiver 4 Rings.txt
+192 - Rocket Launcher 16.txt,195 - Rocket Launcher 16.txt
+193 - Small Carrier Rocket 1.875 per sec.txt,196 - Small Carrier Rocket 1.875 per sec.txt
+194 - Small Carrier Rockets 20.txt,197 - Small Carrier Rockets 20.txt
+195 - Critical Photon 60.txt,198 - Critical Photon 60.txt
+196 - DS Components 16.8.txt,199 - DS Components 16.8.txt
+197 - Dyson Sphere Builder (South Pole).txt,200 - Dyson Sphere Builder (South Pole).txt
+198 - Foundation 18 per sec.txt,201 - Foundation 18 per sec.txt
+199 - Annihilation Constraint Sphere 3.75.txt,202 - Annihilation Constraint Sphere 3.75.txt
+200 - Antimatter.txt,203 - Antimatter.txt
+201 - Antimatter 30.txt,204 - Antimatter 30.txt
+202 - Antimatter 30.txt,205 - Antimatter 30.txt
+203 - Antimatter Fuel 2 per sec.txt,206 - Antimatter Fuel 2 per sec.txt
+204 - Antimatter Fuel 6.25.txt,207 - Antimatter Fuel 6.25.txt
+205 - Deuteron Fuel 10 per sec.txt,208 - Deuteron Fuel 10 per sec.txt
+206 - Deuteron Fuel 20.txt,209 - Deuteron Fuel 20.txt
+207 - Deuteron Fuel 9.6 per sec.txt,210 - Deuteron Fuel 9.6 per sec.txt
+208 - All Science 30.txt,211 - All Science 30.txt
+209 - Science Unit 67500 per sec.txt,212 - Science Unit 67500 per sec.txt
+210 - White Science 37.5.txt,213 - White Science 37.5.txt
+211 - 1. Polar HUB (Dark Fog).txt,214 - 1. Polar HUB (Dark Fog).txt
+212 - 2. Polar HUB - Outer Towers.txt,215 - 2. Polar HUB - Outer Towers.txt
+213 - 3a. Polar HUB - Power (Fusion).txt,216 - 3a. Polar HUB - Power (Fusion).txt
+214 - 3b. Polar HUB - Power (6 Star).txt,217 - 3b. Polar HUB - Power (6 Star).txt
+215 - 3c. Polar HUB - Power (24 Star).txt,218 - 3c. Polar HUB - Power (24 Star).txt
+216 - 5. Polar HUB (Complete).txt,219 - 5. Polar HUB (Complete).txt
+217 - New Polar HUB (Dark Fog) - Logistics Bots.txt,220 - New Polar HUB (Dark Fog) - Logistics Bots.txt
+218 - New Polar HUB - Logistics Bots.txt,221 - New Polar HUB - Logistics Bots.txt
+219 - Polar HUB (Dark Fog materials).txt,222 - Polar HUB (Dark Fog materials).txt
+220 - Polar Hub (Exchanger+Sun).txt,223 - Polar Hub (Exchanger+Sun).txt
+221 - Polar Hub w Exchangers.txt,224 - Polar Hub w Exchangers.txt
+222 - Polar Science (1 of 4).txt,225 - Polar Science (1 of 4).txt
+223 - Polar Science (2 of 4).txt,226 - Polar Science (2 of 4).txt
+224 - Polar Science (3 of 4).txt,227 - Polar Science (3 of 4).txt
+225 - Polar Science (4 of 4).txt,228 - Polar Science (4 of 4).txt
+226 - Polar Science Complete.txt,229 - Polar Science Complete.txt
+227 - Central HUB.txt,230 - Central HUB.txt
+228 - Cross Dock Hub.txt,231 - Cross Dock Hub.txt
+229 - Galactic Cross Docking Planet.txt,232 - Galactic Cross Docking Planet.txt
+230 - 12 Chargers.txt,233 - 12 Chargers.txt
+231 - Self-Balanced Exchanger.txt,234 - Self-Balanced Exchanger.txt
+232 - New Blueprint 001.txt,235 - Solar + Signal Tower (small).txt

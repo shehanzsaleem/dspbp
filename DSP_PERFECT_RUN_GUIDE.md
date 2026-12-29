@@ -17,6 +17,98 @@
 
 ---
 
+## THE ROUTE — what to build, in order
+
+Follow this from top to bottom. `INSTALL_ORDER.md` lists the whole library; this picks one path through it.
+Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150, Lv2 = 300, Lv3 = 900).
+
+### 1. Starter base (Mass Construction Lv1)
+
+| Step | Blueprint | Size | Why |
+|---|---|---|---|
+| 1 | `001 - Starter Conveyor Belts` | 40 | Belts are the first thing you run out of. Needs iron ore only. |
+| 2 | `002 - Starter Blue Science` | 71 | 60 cubes/min straight into research. Needs iron and copper ore only. |
+| 3 | `003 - #01 Circuits + Coils` | 148 | First block of the starter hub. |
+| 4 | `004 - #02 Smelters` | 130 | |
+| 5 | `005 - #03 Storage` | 140 | |
+| 6 | `007 - #04 Gears` | 120 | |
+| 7 | `009 - Basic Wind Power x150` | 150 | About 45 MW at 100% wind. |
+| 8 | `010 - #05 Belt+Sorter+Assembler` | 113 | |
+| 9 | `011 - #06 Miner + Smelter + Tesla` | 118 | |
+| 10 | `012 - #07 Storage + Wind + Splitter` | 114 | |
+| 11 | `013 - #08 Power + Engine + Pump` | 121 | |
+| 12 | `014 - #09 Monitor + Lab + Tank` | 96 | |
+
+- **Power is tight early.** Step 1 needs about 1.9 MW and step 2 about 5.2 MW, or roughly 7 and 18 turbines at 300 kW each.
+  With less power they still run, only slower.
+- **Collect turbines before step 7.** A turbine costs 6 iron ingots, 1 gear and 3 magnetic coils, so 150 of them
+  take about 900 iron, 150 gears and 450 coils. The hub's circuits, coils and gears feed this. Place the block near the
+  equator, on land, and join it to the base with a Tesla Tower.
+- **Optional:** `006 - #3.1 Storage (optional)` and `008 - #4.1 Gears (optional)`.
+- **Later:** `015 - #10 Steel Smelting` uses Mk.II belts and Mk.III sorters. `016 - #11 Chemicals` (298) and
+  `017 - #12 Logistics Drone Upgrade` (247) also use Mk.II assemblers, and need Mass Construction Lv2.
+
+### 2. Oil and red science (Lv1, then Lv3)
+
+1. `018 - Starter Oil` (107).
+2. `032 - Starter 10 Energetic Graphene` (95): graphite from coal.
+3. Red science in eight pieces that each fit Lv1: `097 - Red Science 1 of 8` through `104 - Red Science 8 of 8`.
+   `105 - Red Science Complete` is the one-stamp version (867, needs Lv3).
+4. `026 - 24 Thermal Power Plants (Coal and Refined Oil)` (98).
+5. **Unlock the 900 limit (Lv3).** Most of what follows needs it.
+6. `024 - 24 Refineries Blueprint` (627), then remove the starter oil.
+7. `034 - X Ray Cracking Starter - v2` (336).
+
+### 3. Titanium, yellow science and interstellar logistics
+
+1. Carry titanium home by hand; bring plenty of hydrogen for the trip.
+2. `036 - Starter Yellow Science (hand-carry Titanium)` (736).
+3. Spend the first 80 yellow cubes on Titanium Alloy and the next 120 on Interstellar Logistics.
+4. `131 - Interstellar Station Part 1` (593), then `132 - Interstellar Station Part 2` (591). Together they make your first
+   stations and vessels. `133 - Jumpstart Interstellar Logistics Station` (1185, needs the level
+   after Lv3) is a single-stamp alternative.
+5. Budget about 1000 titanium ingots: 320 for two stations, 480 for four vessels, the rest for science.
+6. Link titanium and silicon imports. **From here everything can be fed by stations.**
+
+### 4. Mid game
+
+1. `037 - Mk3 Belts from Raw 90-min` (768), later `031 - Mk3 Belts ILS` (414).
+2. `038 - Sorters Mk3 360-min` (990, needs the level after Lv3).
+3. `075 - Mid Game Blue Science - v2` (153).
+4. `072 - General Smelter (set recipe yourself)` (464), once per ingot.
+5. `122 - Organic Crystal Mid Game x 24` (543).
+6. `035 - Make Battery and Charge Starter & Gas Extractor Upgrade` (392), then about 40 gas extractors.
+7. `096 - Graphene Starter - v2` (427) and `107 - 216MW Hydrogen Power` (353).
+
+### 5. One set per science colour
+
+These come in two versions. **Initial** uses Mk.II assemblers, so build it first. **Final** uses Mk.III.
+
+| Colour | First | Upgrade |
+|---|---|---|
+| Yellow | `125 - Structure Matrix (YELLOW) (Initial) 5 per sec` | `124 - Structure Matrix (YELLOW) (Final) 5 per sec` |
+| Purple | `158 - Information Matrix (PURPLE) (Initial) 5 per sec` | `157 - Information Matrix (PURPLE) (Final) 5 per sec` |
+| Green | `178 - Gravity Matrix (GREEN) (Initial) 4 per sec` | `177 - Gravity Matrix (GREEN) (Final) 5 per sec` |
+
+Start proliferator with `168 - Self Proliferator` (68) and `164 - Proliferator MK2` (900) alongside purple.
+
+### 6. Dyson sphere, antimatter and white science
+
+1. Swarm: `185 - Solar Sails 32 per sec`, launched by `182 - Extra Solar Launcher (North Pole)`.
+2. Shell: `196 - Small Carrier Rocket 1.875 per sec` into `195 - Rocket Launcher 16`.
+3. Photons: `194 - Ray Receiver 4 Rings`, then `203 - Antimatter`.
+4. White: `213 - White Science 37.5`.
+
+### Still to sort out
+
+- Steps 5 and 6 are chosen from what each blueprint contains. They have not been checked against a real playthrough.
+- `023 - Starter Oil - v2` is an exact copy of `018 - Starter Oil`.
+- `030 - Circuit Board 360 per sec (needs Dark Fog assembler)` cannot be built in this run.
+- `214 - 1. Polar HUB (Dark Fog)`, `219 - 5. Polar HUB (Complete)` and `222 - Polar HUB (Dark Fog materials)` include
+  combat buildings. `221 - New Polar HUB - Logistics Bots` does not.
+
+---
+
 ## SECTION 1 — The Blueprint Boundary (exact unlock point)
 
 **The feature:** Blueprint copy/paste + drone/mecha mass-placement is gated behind the technology **Mass Construction (Lv1)**. Until it is researched you place everything by hand; once researched, every structure you have a blueprint for can be dragged-placed and built by construction drones.
@@ -40,18 +132,15 @@
 
 > Convention: "[N×M]" = N rows of M machines. Belt tiers: Mk.I (6/s), Mk.II (12/s), Mk.III (30/s). Smelter: Arc early, **Plane Smelter** (3× faster) mid/late, **Negentropy** end. Assembler: Mk.I/II/III, later **Re-composing Assembler Mk.IV** (Dark-Fog loot tech).
 
-### PHASE 0 — Manual bootstrap (MANUAL, no blueprints yet)
-**Goal:** Land, secure power, get blue science automated, unlock Mass Construction.
-- **Research order:** Electromagnetic Matrix prereqs → Basic Assembler → Automatic Metallurgy → Electromagnetism → **Electromagnetic Matrix** → **Mass Construction Lv1**.
-- **Build (hand-placed):** wind turbines → first coal/thermal power; iron + copper smelting; Magnetic Coil + Circuit Board → Electromagnetic Matrix in matrix labs. A starter blue line of ~iron [1×6] / copper [1×3] / coil + circuit feeders / 6–10 labs is enough to bootstrap.
-- **Dark Fog:** OFF — no defense needed. Focus 100% on getting blue science automated as fast as possible.
-- **Transition trigger:** Mass Construction Lv1 researched → **blueprints from here on.**
+### PHASE 0 — Manual bootstrap (before blueprints unlock)
+**Goal:** get blue science running and unlock Mass Construction Lv1.
+- **Research order:** Basic Assembler → Automatic Metallurgy → Electromagnetism → **Electromagnetic Matrix** → **Mass Construction Lv1**.
+- **Build:** wind turbines and miners, then a hand-placed copy of the belt and blue science starters from the route.
+- If Metadata already unlocked Mass Construction, stamp them instead.
 
-### PHASE 1 — Blue science scale-up + early mall (BLUEPRINTS BEGIN)
-**Goal:** Stamp a proper blue-matrix factory and a make-everything mall.
-- **Research order:** Mass Construction Lv2 (300 cap) → Logistics System (belts/sorters Mk.II, splitters) → Storage/Logistics Distributor (drones for mecha resupply) → Steel smelting → start of **Energy Matrix (red)** prereqs.
-- **Build:** starter blue-science block; early-game smelter blueprint (Arc [2×12]); mall / make-everything HUB producing belts, sorters, assemblers, smelters, labs, power poles, turrets+ammo.
-- **Throughput target:** Blue ~60–120/min sustained.
+### PHASE 1 — Starter base
+**Goal:** the starter hub, then 150 wind turbines. Follow part 1 of the route.
+- **Research order:** Mass Construction Lv2 → Logistics System → Steel smelting → **Energy Matrix (red)** prerequisites.
 
 ### PHASE 2 — Oil & Red (Energy) science
 **Goal:** First chemical chain; red matrix online.
@@ -97,7 +186,7 @@
 |---|---|---|---|
 | 1 | Starter science (blue block) | 1 | First thing stamped post-unlock |
 | 2 | Smelter — early (Arc [2×12]) | 1 | Iron/copper/steel |
-| 3 | Make-everything HUB / mall | 1 | Buildings, belts, sorters, turrets+ammo |
+| 3 | Make-everything HUB / mall | 1 | Buildings, belts, sorters |
 | 4 | Red-science block + oil refining | 2 | Plasma-refine → cracking → plastics |
 | 5 | Power — thermal/hydrogen, then exchanger | 2→6 | Exchanger/accumulator once swarm power is surplus |
 | 6 | Smelter — mid (more Arc modules) | 2–3 | Scale steel/titanium |
@@ -140,7 +229,7 @@
 - Universe Matrix (white) = 1× each of the other 5 matrices + 1 Antimatter per craft.
 - Universe Matrix tech: Tier 15, 720k hashes, 2000× each of the 5 lower matrices, prereq Dirac Inversion Mechanism.
 
-**Mass Construction caps:** Lv1 ≈ 150, Lv2 = 300 structures/blueprint (then Lv3–5 higher).
+**Mass Construction caps:** Lv1 = 150, Lv2 = 300, Lv3 = 900 structures per blueprint, then higher.
 
 **Reference megabase scale (Nilaus-style perfect-ratio):** Ti-Alloy 2× ILS @ [3×18] Plane Smelters; Dyson components 2× ILS @ [4×16] assemblers; frame mats 72/s → 4× ILS @ [4×18]; rockets 12/s → [4×12]; antimatter [2×8] particle colliders per ILS; distribution via 16× ILS polar hubs.
 
