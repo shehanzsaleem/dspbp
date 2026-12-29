@@ -53,6 +53,12 @@ Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150
 - **Later:** `017 - #10 Steel Smelting` uses Mk.II belts and Mk.III sorters. `018 - #11 Chemicals` (298) and
   `019 - #12 Logistics Drone Upgrade` (247) also use Mk.II assemblers, and need Mass Construction Lv2.
 
+#### Run times
+
+| Date logged | Milestone | Actual | Target |
+|---|---|---|---|
+| 2026-12-29 | Start through `014 - #07 Storage + Wind + Splitter` (basic starter base, up to splitters) | 1 h 25 min | 30 min |
+
 ### 2. Oil and red science (Lv1, then Lv3)
 
 1. `020 - Starter Oil` (107).
