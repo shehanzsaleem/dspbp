@@ -194,6 +194,36 @@ def wind():
     return p
 
 
+def foundations():
+    """60 per min. 3 iron, 3 steel and 3 brick smelters exactly feed 1 craft per sec."""
+    p = Plan()
+    p.belt(0, 9, 0, "IronOre")
+    p.belt(2, 12, 4, "IronIngot")
+    p.belt(5, 19, 8, "Steel")
+    p.belt(2, 20, 12, "StoneBrick")
+    p.belt(0, 9, 16, "Stone")
+    for x in (2, 5, 8):
+        iron = p.machine(SMELTER, x, 2, "IronIngot")
+        p.sorter((x, 0), (iron, 7))
+        p.sorter((iron, 1), (x, 4))
+        steel = p.machine(SMELTER, x + 3, 6, "Steel")
+        p.sorter((x + 3, 4), (steel, 7))
+        p.sorter((steel, 1), (x + 3, 8))
+        brick = p.machine(SMELTER, x, 14, "StoneBrick")
+        p.sorter((x, 16), (brick, 1))
+        p.sorter((brick, 7), (x, 12))
+    box = p.depot(14, 10, 26)
+    for x, side, into in ((10, 4, 10), (18, 10, 4)):
+        make = p.machine(ASM, x, 10, "Foundation")
+        p.sorter((x, 8), (make, 7))
+        p.sorter((x - 1, 12), (make, 0))
+        p.sorter((x + 1, 12), (make, 2))
+        p.sorter((make, side), (box, into))
+    for x, y in ((11, 2), (2, 6), (15, 6), (2, 10), (12, 14)):
+        p.tower(x, y)
+    return p
+
+
 def check(path):
     """Re-read the written file with the independent decoder and verify it."""
     bp = bp_format.load(path)
@@ -244,6 +274,7 @@ if __name__ == "__main__":
     out = Path(sys.argv[1])
     a, b = out / "001 - Starter Conveyor Belts.txt", out / "002 - Starter Blue Science.txt"
     w = out / "009 - Basic Wind Power x150.txt"
+    g = out / "010 - Starter Foundations.txt"
     belts().save(a, "Starter Conveyor Belts",
                  "Iron ore in (2.25 per sec), conveyor belts out: 135 per min into the chest, which stops at 1200. "
                  "Needs about 1.9 MW.", ["ConveyorBeltMKI"])
@@ -253,5 +284,8 @@ if __name__ == "__main__":
     wind().save(w, "Basic Wind Power x150",
                 "150 wind turbines, 10 apart, linked to each other. About 45 MW at 100% wind. "
                 "Place it near the equator and join it to your base with a Tesla Tower.", ["WindTurbine"])
-    for f in (a, b, w):
+    foundations().save(g, "Starter Foundations",
+                       "Iron ore 3 per sec and stone 3 per sec in. Makes 60 foundations per min into the chest, "
+                       "which stops at 4 stacks. Needs about 4.3 MW.", ["Foundation"])
+    for f in (a, b, w, g):
         check(f)

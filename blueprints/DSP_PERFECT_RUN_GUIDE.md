@@ -33,52 +33,57 @@ Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150
 | 5 | `005 - #03 Storage` | 140 | |
 | 6 | `007 - #04 Gears` | 120 | |
 | 7 | `009 - Basic Wind Power x150` | 150 | About 45 MW at 100% wind. |
-| 8 | `010 - #05 Belt+Sorter+Assembler` | 113 | |
-| 9 | `011 - #06 Miner + Smelter + Tesla` | 118 | |
-| 10 | `012 - #07 Storage + Wind + Splitter` | 114 | |
-| 11 | `013 - #08 Power + Engine + Pump` | 121 | |
-| 12 | `014 - #09 Monitor + Lab + Tank` | 96 | |
+| 8 | `010 - Starter Foundations` | 108 | 60 foundations/min. Needs iron ore and stone only, and about 4.3 MW. |
+| 9 | `011 - Spare Foundations Patch` | tiles only | 20 × 18 cells. Repeat it over water or uneven ground before building there. |
+| 10 | `012 - #05 Belt+Sorter+Assembler` | 113 | |
+| 11 | `013 - #06 Miner + Smelter + Tesla` | 118 | |
+| 12 | `014 - #07 Storage + Wind + Splitter` | 114 | |
+| 13 | `015 - #08 Power + Engine + Pump` | 121 | |
+| 14 | `016 - #09 Monitor + Lab + Tank` | 96 | |
 
+- **Before step 8**, research Steel Smelting and whatever unlocks foundations.
+- **Foundation patches:** turn on "Foundations fill depressions only" to use fewer. The larger patch is
+  `022 - Foundations Patch (larger)`. `021 - Early Foundations - v1` (214) makes 120/min, but needs Lv2 and Spray Coaters.
 - **Power is tight early.** Step 1 needs about 1.9 MW and step 2 about 5.2 MW, or roughly 7 and 18 turbines at 300 kW each.
   With less power they still run, only slower.
 - **Collect turbines before step 7.** A turbine costs 6 iron ingots, 1 gear and 3 magnetic coils, so 150 of them
   take about 900 iron, 150 gears and 450 coils. The hub's circuits, coils and gears feed this. Place the block near the
   equator, on land, and join it to the base with a Tesla Tower.
 - **Optional:** `006 - #3.1 Storage (optional)` and `008 - #4.1 Gears (optional)`.
-- **Later:** `015 - #10 Steel Smelting` uses Mk.II belts and Mk.III sorters. `016 - #11 Chemicals` (298) and
-  `017 - #12 Logistics Drone Upgrade` (247) also use Mk.II assemblers, and need Mass Construction Lv2.
+- **Later:** `017 - #10 Steel Smelting` uses Mk.II belts and Mk.III sorters. `018 - #11 Chemicals` (298) and
+  `019 - #12 Logistics Drone Upgrade` (247) also use Mk.II assemblers, and need Mass Construction Lv2.
 
 ### 2. Oil and red science (Lv1, then Lv3)
 
-1. `018 - Starter Oil` (107).
-2. `032 - Starter 10 Energetic Graphene` (95): graphite from coal.
-3. Red science in eight pieces that each fit Lv1: `097 - Red Science 1 of 8` through `104 - Red Science 8 of 8`.
-   `105 - Red Science Complete` is the one-stamp version (867, needs Lv3).
-4. `026 - 24 Thermal Power Plants (Coal and Refined Oil)` (98).
+1. `020 - Starter Oil` (107).
+2. `033 - Starter 10 Energetic Graphene` (95): graphite from coal.
+3. Red science in eight pieces that each fit Lv1: `098 - Red Science 1 of 8` through `105 - Red Science 8 of 8`.
+   `106 - Red Science Complete` is the one-stamp version (867, needs Lv3).
+4. `027 - 24 Thermal Power Plants (Coal and Refined Oil)` (98).
 5. **Unlock the 900 limit (Lv3).** Most of what follows needs it.
-6. `024 - 24 Refineries Blueprint` (627), then remove the starter oil.
-7. `034 - X Ray Cracking Starter - v2` (336).
+6. `025 - 24 Refineries Blueprint` (627), then remove the starter oil.
+7. `035 - X Ray Cracking Starter - v2` (336).
 
 ### 3. Titanium, yellow science and interstellar logistics
 
 1. Carry titanium home by hand; bring plenty of hydrogen for the trip.
-2. `036 - Starter Yellow Science (hand-carry Titanium)` (736).
+2. `037 - Starter Yellow Science (hand-carry Titanium)` (736).
 3. Spend the first 80 yellow cubes on Titanium Alloy and the next 120 on Interstellar Logistics.
-4. `131 - Interstellar Station Part 1` (593), then `132 - Interstellar Station Part 2` (591). Together they make your first
-   stations and vessels. `133 - Jumpstart Interstellar Logistics Station` (1185, needs the level
+4. `132 - Interstellar Station Part 1` (593), then `133 - Interstellar Station Part 2` (591). Together they make your first
+   stations and vessels. `134 - Jumpstart Interstellar Logistics Station` (1185, needs the level
    after Lv3) is a single-stamp alternative.
 5. Budget about 1000 titanium ingots: 320 for two stations, 480 for four vessels, the rest for science.
 6. Link titanium and silicon imports. **From here everything can be fed by stations.**
 
 ### 4. Mid game
 
-1. `037 - Mk3 Belts from Raw 90-min` (768), later `031 - Mk3 Belts ILS` (414).
-2. `038 - Sorters Mk3 360-min` (990, needs the level after Lv3).
-3. `075 - Mid Game Blue Science - v2` (153).
-4. `072 - General Smelter (set recipe yourself)` (464), once per ingot.
-5. `122 - Organic Crystal Mid Game x 24` (543).
-6. `035 - Make Battery and Charge Starter & Gas Extractor Upgrade` (392), then about 40 gas extractors.
-7. `096 - Graphene Starter - v2` (427) and `107 - 216MW Hydrogen Power` (353).
+1. `038 - Mk3 Belts from Raw 90-min` (768), later `032 - Mk3 Belts ILS` (414).
+2. `039 - Sorters Mk3 360-min` (990, needs the level after Lv3).
+3. `076 - Mid Game Blue Science - v2` (153).
+4. `073 - General Smelter (set recipe yourself)` (464), once per ingot.
+5. `123 - Organic Crystal Mid Game x 24` (543).
+6. `036 - Make Battery and Charge Starter & Gas Extractor Upgrade` (392), then about 40 gas extractors.
+7. `097 - Graphene Starter - v2` (427) and `108 - 216MW Hydrogen Power` (353).
 
 ### 5. One set per science colour
 
@@ -86,26 +91,26 @@ These come in two versions. **Initial** uses Mk.II assemblers, so build it first
 
 | Colour | First | Upgrade |
 |---|---|---|
-| Yellow | `125 - Structure Matrix (YELLOW) (Initial) 5 per sec` | `124 - Structure Matrix (YELLOW) (Final) 5 per sec` |
-| Purple | `158 - Information Matrix (PURPLE) (Initial) 5 per sec` | `157 - Information Matrix (PURPLE) (Final) 5 per sec` |
-| Green | `178 - Gravity Matrix (GREEN) (Initial) 4 per sec` | `177 - Gravity Matrix (GREEN) (Final) 5 per sec` |
+| Yellow | `126 - Structure Matrix (YELLOW) (Initial) 5 per sec` | `125 - Structure Matrix (YELLOW) (Final) 5 per sec` |
+| Purple | `159 - Information Matrix (PURPLE) (Initial) 5 per sec` | `158 - Information Matrix (PURPLE) (Final) 5 per sec` |
+| Green | `179 - Gravity Matrix (GREEN) (Initial) 4 per sec` | `178 - Gravity Matrix (GREEN) (Final) 5 per sec` |
 
-Start proliferator with `168 - Self Proliferator` (68) and `164 - Proliferator MK2` (900) alongside purple.
+Start proliferator with `169 - Self Proliferator` (68) and `165 - Proliferator MK2` (900) alongside purple.
 
 ### 6. Dyson sphere, antimatter and white science
 
-1. Swarm: `185 - Solar Sails 32 per sec`, launched by `182 - Extra Solar Launcher (North Pole)`.
-2. Shell: `196 - Small Carrier Rocket 1.875 per sec` into `195 - Rocket Launcher 16`.
-3. Photons: `194 - Ray Receiver 4 Rings`, then `203 - Antimatter`.
-4. White: `213 - White Science 37.5`.
+1. Swarm: `186 - Solar Sails 32 per sec`, launched by `183 - Extra Solar Launcher (North Pole)`.
+2. Shell: `197 - Small Carrier Rocket 1.875 per sec` into `196 - Rocket Launcher 16`.
+3. Photons: `195 - Ray Receiver 4 Rings`, then `204 - Antimatter`.
+4. White: `214 - White Science 37.5`.
 
 ### Still to sort out
 
 - Steps 5 and 6 are chosen from what each blueprint contains. They have not been checked against a real playthrough.
-- `023 - Starter Oil - v2` is an exact copy of `018 - Starter Oil`.
-- `030 - Circuit Board 360 per sec (needs Dark Fog assembler)` cannot be built in this run.
-- `214 - 1. Polar HUB (Dark Fog)`, `219 - 5. Polar HUB (Complete)` and `222 - Polar HUB (Dark Fog materials)` include
-  combat buildings. `221 - New Polar HUB - Logistics Bots` does not.
+- `024 - Starter Oil - v2` is an exact copy of `020 - Starter Oil`.
+- `031 - Circuit Board 360 per sec (needs Dark Fog assembler)` cannot be built in this run.
+- `215 - 1. Polar HUB (Dark Fog)`, `220 - 5. Polar HUB (Complete)` and `223 - Polar HUB (Dark Fog materials)` include
+  combat buildings. `222 - New Polar HUB - Logistics Bots` does not.
 
 ---
 
