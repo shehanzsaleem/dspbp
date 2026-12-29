@@ -38,6 +38,7 @@ MIN_GAP = {frozenset(k): v for k, v in {
     (DEPOT, BELT): 2, (DEPOT, DEPOT): 4, (DEPOT, TESLA): 2, (DEPOT, LAB): 5,
     (LAB, BELT): 3, (LAB, LAB): 5, (LAB, TESLA): 3, (TESLA, BELT): 1, (TESLA, TESLA): 1, (WIND, WIND): 10}.items()}
 TESLA_REACH = 7.35  # cells; the farthest sorter powered by a tower in "#02 Smelters"
+SORTER_GAP = 0.7    # cells; closer than this and the game reports a collision
 TESLA_LINK = 11     # cells; tower spacing used in "#02 Smelters"
 
 
@@ -172,8 +173,9 @@ def science():
     p.sorter((mag1, 1), (coil, 8))
     p.sorter((mag2, 0), (coil, 6))
     for m, x in ((circuit, 3), (coil, 13)):  # two each: 3-long sorters only move 0.5 per sec
-        p.sorter((x - 1, 10), (m, 0))
-        p.sorter((x + 1, 10), (m, 2))
+        far = -1 if m is circuit else 1  # keep clear of the corner next to the labs
+        p.sorter((x, 10), (m, 1))
+        p.sorter((x + far, 10), (m, 1 + far))
     p.sorter((circuit, 3), (make, 4))
     p.sorter((circuit, 4), (make, 5))
     p.sorter((coil, 11), (make, 10))
@@ -198,17 +200,17 @@ def foundations():
     """60 per min. 3 iron, 3 steel and 3 brick smelters exactly feed 1 craft per sec."""
     p = Plan()
     p.belt(0, 9, 0, "IronOre")
-    p.belt(2, 12, 4, "IronIngot")
-    p.belt(5, 19, 8, "Steel")
+    p.belt(2, 13, 4, "IronIngot")
+    p.belt(6, 19, 8, "Steel")
     p.belt(2, 20, 12, "StoneBrick")
     p.belt(0, 9, 16, "Stone")
     for x in (2, 5, 8):
         iron = p.machine(SMELTER, x, 2, "IronIngot")
         p.sorter((x, 0), (iron, 7))
         p.sorter((iron, 1), (x, 4))
-        steel = p.machine(SMELTER, x + 3, 6, "Steel")
-        p.sorter((x + 3, 4), (steel, 7))
-        p.sorter((steel, 1), (x + 3, 8))
+        steel = p.machine(SMELTER, x + 4, 6, "Steel")  # not above the iron smelter: sorters would collide
+        p.sorter((x + 4, 4), (steel, 7))
+        p.sorter((steel, 1), (x + 4, 8))
         brick = p.machine(SMELTER, x, 14, "StoneBrick")
         p.sorter((x, 16), (brick, 1))
         p.sorter((brick, 7), (x, 12))
@@ -222,6 +224,22 @@ def foundations():
     for x, y in ((11, 2), (2, 6), (15, 6), (2, 10), (12, 14)):
         p.tower(x, y)
     return p
+
+
+def sorter_gap(a, b):
+    """Shortest distance between two sorters, seen from above."""
+    def side(p, q, r):
+        return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+
+    def to_line(p, q, r):
+        dx, dy = r[0] - q[0], r[1] - q[1]
+        k = max(0, min(1, ((p[0] - q[0]) * dx + (p[1] - q[1]) * dy) / (dx * dx + dy * dy)))
+        return math.dist(p, (q[0] + k * dx, q[1] + k * dy))
+
+    a1, a2, b1, b2 = (a["x"], a["y"]), (a["x2"], a["y2"]), (b["x"], b["y"]), (b["x2"], b["y2"])
+    if side(a1, a2, b1) * side(a1, a2, b2) < 0 and side(b1, b2, a1) * side(b1, b2, a2) < 0:
+        return 0
+    return min(to_line(a1, b1, b2), to_line(a2, b1, b2), to_line(b1, a1, a2), to_line(b2, a1, a2))
 
 
 def check(path):
@@ -239,6 +257,9 @@ def check(path):
             gap = max(abs(a["x"] - b["x"]), abs(a["y"] - b["y"]))
             if gap < MIN_GAP[frozenset((a["item"], b["item"]))]:
                 bad.append(("too close", a["index"], b["index"], gap))
+    sorters = [b for b in bs if b["item"] == SORTER]
+    bad += [("sorters collide", a["index"], b["index"]) for i, a in enumerate(sorters) for b in sorters[i + 1:]
+            if sorter_gap(a, b) < SORTER_GAP]
     used = collections.Counter()
     for s in (b for b in bs if b["item"] == SORTER):
         for idx, slot, x, y in ((s["inp"], s["input_from_slot"], s["x"], s["y"]),

@@ -86,7 +86,8 @@ input object, with slots 14, 15, 15, 14.
 | Depot | 2 | 3 | 3 | 4 | 2 | 5 |
 | Lab | 3 | 6 | 5 | 5 | 3 | 5 |
 
-Wind turbines: 10. Tesla Towers here power sorters up to about 7.35 cells away and link at up to 11 cells.
+Wind turbines: 10. Sorters: at least 0.7 cells apart along their whole length. Two on the same belt tile, one
+dropping off and one picking up, are reported as a collision in the game. Tesla Towers here power sorters up to about 7.35 cells away and link at up to 11 cells.
 
 ## Scripts
 
