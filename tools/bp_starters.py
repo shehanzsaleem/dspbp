@@ -33,7 +33,9 @@ SLOTS = {ASM: _clockwise(0.88, 0.87), SMELTER: _clockwise(0.84, 0.79), DEPOT: _c
          LAB: [(0.86, 1.83), (0, 1.83), (-0.86, 1.83), (-2.05, 0.8), (-2.05, 0), (-2.05, -0.8),
                (-0.8, -1.83), (0, -1.83), (0.8, -1.83), (2.05, -0.8), (2.05, 0), (2.05, 0.8)],
          # Only for the one direction used here: refinery at yaw 180, thermal plant at yaw 270.
-         REFINERY: {6: (0.8, 2.86), 7: (0, 2.86), 8: (-0.8, 2.86)},
+         # A refinery has no slots on its fourth side (south here).
+         REFINERY: {0: (-0.9, 0.8), 1: (-0.9, 0), 2: (-0.9, -0.8), 3: (0.9, -0.8), 4: (0.9, 0), 5: (0.9, 0.8),
+                    6: (0.8, 2.86), 7: (0, 2.86), 8: (-0.8, 2.86)},
          PLANT: {0: (-0.73, -1.69), 1: (0, -1.69), 2: (0.71, -1.69), 3: (0, 0.69), 4: (-0.73, 0.69)}}
 # Closest centre-to-centre spacing seen in the library (larger of dx, dy). Smelter-lab is
 # taken from assembler-lab, because smelters are the smaller of the two.
@@ -48,7 +50,7 @@ MIN_GAP = {frozenset(k): v for k, v in {
     (TANK, SMELTER): 5, (TANK, LAB): 5}.items()}
 TESLA_REACH = 7.35  # cells; the farthest sorter powered by a tower in "#02 Smelters"
 SORTER_GAP = 0.7    # cells; closer than this and the game reports a collision
-TESLA_LINK = 11     # cells; tower spacing used in "#02 Smelters"
+TESLA_LINK = 13     # cells; tower spacing used in "Interstellar Station Part 1"
 
 
 class Plan:
@@ -408,6 +410,73 @@ def sorters_mk3():
     return p
 
 
+def red_xray():
+    """270 red cubes per min from one full Mk.I belt of crude oil and one of coal. Three equal rows of 90.
+
+    Per row and second: 2 crude -> 1 hydrogen + 2 refined oil (4 refineries); 2 refined oil -> 2 hydrogen + 2
+    graphite net (8 X-ray cracking); 2 coal -> 1 graphite (2 smelters); 9 labs use 3 hydrogen + 3 graphite.
+    Nothing is left over. Each plasma refinery hands its oil straight to the cracker on either side.
+    Neighbouring crackers hand each other hydrogen. Without that the labs drain the belt, no cracker can
+    start, the plasma refineries fill with oil and the row stops for good.
+    The third lab stack gets only coal graphite and sits last on the hydrogen belt, so cracker graphite
+    never backs up while its labs wait for hydrogen.
+    """
+    p = Plan()
+    rows = (0, 12, 24)
+    p.path((-3, 6), (-3, rows[-1] + 8), label="CrudeOil")
+    p.path((63, 6), (63, rows[-1] + 9), label="Coal")
+    p.path((64, 12), (64, rows[-1] + 15), label="EnergyMatrix")
+    for r in rows:
+        lab_y = r + 8
+        p.belt(2, 52, r + 4, "EnergeticGraphite")
+        p.belt(1, 57, r + 5, "Hydrogen")
+        p.path((-2, r + 8), (-2, r + 6), (36, r + 6), label="CrudeOil")
+        p.path((44, r + 11), (62, r + 11), (62, r + 14), label="EnergyMatrix")
+        for y in (r + 7, r + 8):  # sorters tap the trunk, so no splitters
+            p.sorter((-3, y), (-2, y))
+        previous = None
+        for x in (5, 15, 25, 35):
+            left, plasma, right = [p.machine(REFINERY, x + d, r, recipe) for d, recipe in (
+                (-3, "XrayCracking"), (0, "PlasmaRefining"), (3, "XrayCracking"))]
+            for m in (left, plasma, right):
+                m["yaw"] = m["yaw2"] = 180.0
+            p.sorter((x - 1, r + 6), (plasma, 8))
+            p.sorter((x + 1, r + 6), (plasma, 6))
+            p.sorter((plasma, 7), (x, r + 5), "Hydrogen")
+            p.sorter((plasma, 1), (left, 4), "RefinedOil")
+            p.sorter((plasma, 4), (right, 1), "RefinedOil")
+            if previous:
+                p.sorter((previous, 4), (left, 1), "Hydrogen")
+                p.sorter((left, 2), (previous, 3), "Hydrogen")
+            else:  # nothing upstream: started by its neighbour, then runs on its own hydrogen
+                p.sorter((plasma, 0), (left, 5), "Hydrogen")
+            for m in (left, right):
+                mx, first = m["local_offset_x"], m is left and not previous
+                p.sorter((mx + (1 if first else -1), r + 5), (m, 6 if first else 8))
+                p.sorter((m, 8 if first else 6), (mx + (-1 if first else 1), r + 5), "Hydrogen")
+                p.sorter((m, 7), (mx, r + 4), "EnergeticGraphite")
+            previous = right
+        for x in (45, 51, 56):
+            m = p.labs(x, lab_y, 3, True, "EnergyMatrix")
+            p.sorter((x, r + 5), (m, 7))
+            p.sorter((m, 1), (x, r + 11))
+            if x < 56:
+                p.sorter((x - 1, r + 4), (m, 6))
+                p.sorter((x + 1, r + 4), (m, 8))
+        for dy, out, into in ((1, 9, 10), (-2, 11, 9)):
+            coke = p.machine(SMELTER, 61, lab_y + dy, "EnergeticGraphite")
+            p.sorter((63, lab_y + dy), (coke, 4))
+            p.sorter((coke, out), (m, into))
+        for y in (r + 12, r + 13, r + 14):  # over the coal belt to the shared cube belt
+            p.sorter((62, y), (64, y))
+        for x, y in ((0, r + 2), (10, r + 2), (20, r + 2), (30, r + 2), (40, r + 2), (48, lab_y), (59, lab_y + 2)):
+            p.tower(x, y)
+    for b in p.b:  # the lowest column must be x = 0
+        b["header"]["local_offset_x"] += 3
+        b["header"]["local_offset_x2"] += 3
+    return p
+
+
 def sorter_gap(a, b):
     """Shortest distance between two sorters, seen from above."""
     def side(p, q, r):
@@ -469,7 +538,7 @@ def check(path):
     print(f"\n{path.name}: {len(bs)} structures, {bp['width']}x{bp['height']}, problems: {bad or 'none'}")
     for (i, r), n in collections.Counter((b["item"], b["recipe"]) for b in bs).most_common():
         print(f"  {n:3} {bp_format.name(i)} {c.RECIPE_ID_TO_NAME.get(r, '')}")
-    if bp["width"] < 60:
+    if bp["width"] < 80:
         print(bp_format.ascii_map(bp))
     if bad:
         raise SystemExit(1)
@@ -508,5 +577,10 @@ if __name__ == "__main__":
                        "Iron ore 4.5 per sec and copper ore 0.9 per sec in. Makes 30 Mk.III sorters per min into the left "
                        "box. The right box is optional: put old Mk.I sorters in it and they are upgraded too. "
                        "Needs about 5 MW.", ["SorterMKIII"])
-    for f in (a, b, w, g, q, e, k):
+    x = out / "026 - Red Science 270 per min (X-ray + Coal).txt"
+    red_xray().save(x, "Red Science 270 per min (X-ray + Coal)",
+                    "Crude oil 6 per sec (left) and coal 6 per sec (right) in, one full Mk.I belt each. Makes 270 red "
+                    "cubes per min with nothing left over. Research X-ray Cracking first. Needs about 54 MW.",
+                    ["EnergyMatrix"])
+    for f in (a, b, w, g, q, e, k, x):
         check(f)
