@@ -43,7 +43,7 @@ Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150
 
 - **Before step 8**, research Steel Smelting and whatever unlocks foundations.
 - **Foundation patches:** turn on "Foundations fill depressions only" to use fewer. The larger patch is
-  `024 - Foundations Patch (larger)`.
+  `025 - Foundations Patch (larger)`.
 - **Power is tight early.** Step 1 needs about 1.9 MW and step 2 about 5.2 MW, or roughly 7 and 18 turbines at 300 kW each.
   With less power they still run, only slower.
 - **Collect turbines before step 7.** A turbine costs 6 iron ingots, 1 gear and 3 magnetic coils, so 150 of them
@@ -97,15 +97,10 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
    - **Watch the tank.** It holds 10,000, about 28 minutes of oil if nothing is burned and 1 to 2 hours on its own grid.
      Before it fills, put more load on that grid (the polar labs, for example) or add a tank.
    - With the starter's 60/min, blue totals 240/min. A third stamp would bring red to 270/min, enough for all 12 labs.
-3. `023 - Sorter Mk3 Factory from Ore 30 per min` (211, needs Lv2): stands alone, all Mk.I machines, about 5 MW.
-   - **Research first:** the techs for Mk.II sorters, Mk.III sorters and electromagnetic turbines.
-   - **Feed it** 4.5 iron ore/s and 0.9 copper ore/s. It makes its own motors, turbines, gears, coils and circuits.
-   - **Boxes:** the left one collects Mk.III sorters. The right one is optional: put old Mk.I sorters in it after upgrading
-     and they become Mk.III.
-4. `035 - Starter 10 Energetic Graphene` (95) and `029 - 24 Thermal Power Plants (Coal and Refined Oil)` (98) are optional.
-5. **Unlock the 900 limit (Lv3):** 500 blue + 500 red. Most of what follows needs it.
-6. **Research X-ray Cracking** (400 blue + 400 red) while the 90/min factory is still running.
-7. `026 - Red Science 270 per min (X-ray + Coal)` (896, needs Lv3). Replaces one red 90/min stamp and makes three times the red
+3. **Unlock the 900 limit (Lv3):** 500 blue + 500 red. Research it as soon as red science runs. One red 90/min stamp is
+   enough: it makes 500 red in about 6 minutes.
+4. **Research X-ray Cracking** (400 blue + 400 red) while the 90/min factory is still running.
+5. `023 - Red Science 270 per min (X-ray + Coal)` (896, needs Lv3). Replaces one red 90/min stamp and makes three times the red
    from the same feed: **6 crude/s on the left, 6 coal/s on the right**, one full Mk.I belt each.
    - **No by-products**, so no tank to watch and nothing to burn.
    - **Power: about 54 MW**, and unlike the 90/min version it makes none itself. That is about 180 wind turbines at 100% wind.
@@ -115,6 +110,12 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
      second stamp.
    - `101 - Red Science 1 of 8` to `108 - Red Science 8 of 8`, or `109 - Red Science Complete` (867, 120/min), are older
      alternatives that need no coal.
+6. `024 - Sorter Mk3 Factory from Ore 30 per min` (211, needs Lv2): stands alone, all Mk.I machines, about 5 MW.
+   - **Research first:** the techs for Mk.II sorters, Mk.III sorters and electromagnetic turbines.
+   - **Feed it** 4.5 iron ore/s and 0.9 copper ore/s. It makes its own motors, turbines, gears, coils and circuits.
+   - **Boxes:** the left one collects Mk.III sorters. The right one is optional: put old Mk.I sorters in it after upgrading
+     and they become Mk.III.
+7. `035 - Starter 10 Energetic Graphene` (95) and `029 - 24 Thermal Power Plants (Coal and Refined Oil)` (98) are optional.
 8. `027 - 24 Refineries Blueprint` (627), then remove the starter oil.
 9. `037 - X Ray Cracking Starter - v2` (336).
 

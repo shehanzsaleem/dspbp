@@ -572,12 +572,12 @@ if __name__ == "__main__":
                "Crude oil 6 per sec and coal 6 per sec in (one full Mk.I belt each). Makes 90 red cubes per min. "
                "Place twice for 180. Refined oil is burned for power, about 19 MW made and used; the tank takes "
                "the rest. Empty or add tanks before it fills, or the refineries stop.", ["EnergyMatrix"])
-    k = out / "023 - Sorter Mk3 Factory from Ore 30 per min.txt"
+    k = out / "024 - Sorter Mk3 Factory from Ore 30 per min.txt"
     sorters_mk3().save(k, "Sorter Mk3 Factory from Ore 30 per min",
                        "Iron ore 4.5 per sec and copper ore 0.9 per sec in. Makes 30 Mk.III sorters per min into the left "
                        "box. The right box is optional: put old Mk.I sorters in it and they are upgraded too. "
                        "Needs about 5 MW.", ["SorterMKIII"])
-    x = out / "026 - Red Science 270 per min (X-ray + Coal).txt"
+    x = out / "023 - Red Science 270 per min (X-ray + Coal).txt"
     red_xray().save(x, "Red Science 270 per min (X-ray + Coal)",
                     "Crude oil 6 per sec (left) and coal 6 per sec (right) in, one full Mk.I belt each. Makes 270 red "
                     "cubes per min with nothing left over. Research X-ray Cracking first. Needs about 54 MW.",
