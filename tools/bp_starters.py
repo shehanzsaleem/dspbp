@@ -356,40 +356,24 @@ def red():
 
 
 def sorters_mk3():
-    """About 22 Mk.III sorters per min. Continues the hub bus from "#09 Monitor + Lab + Tank".
+    """Two assemblers below the Mk.I sorter box of "#05": Mk.I -> Mk.II -> Mk.III, up to 30 per min.
 
-    Same rows as the hub: iron y=2, circuits y=7, coils y=8. Gears are made here, because the hub's gear row
-    ends in #09. The first box takes hand-fed Mk.I sorters too. The motor assembler on the right sets the pace.
+    The top box is that existing box, included so the first sorter has something to attach to. Motors arrive by
+    belt from the motor box of "#08". Nothing in the hub makes turbines, so their box is filled by hand.
     """
     p = Plan()
-    p.belt(0, 34, 2, "IronIngot")  # starts one tile early: #09's iron row is one shorter than the others
-    p.belt(1, 9, 7, "CircuitBoard")
-    p.belt(1, 34, 8, "MagneticCoil")
-    p.belt(2, 33, 9, "Gear")
-    names = ("Gear", "SorterMKI", "ElectricMotor", "SorterMKII", "SorterMKIII", "ElectromagneticTurbine", "ElectricMotor")
-    gear, mk1, motor1, mk2, mk3, turbine, motor2 = [p.machine(ASM, 3 + 5 * i, 5, r) for i, r in enumerate(names)]
-    for m in (gear, mk1, motor1, motor2):
-        p.sorter((m["local_offset_x"], 2), (m, 7))
-    p.sorter((gear, 0), (2, 9))
-    p.sorter((gear, 2), (4, 9))
-    p.sorter((8, 7), (mk1, 1))
-    for m in (motor1, motor2):
-        p.sorter((m["local_offset_x"] - 1, 9), (m, 0))
-    for m in (motor1, turbine, motor2):
-        p.sorter((m["local_offset_x"], 8), (m, 1))
-    box1 = p.depot(8, 0, 28)   # the assembler stops at 2 of 30 slots, so the rest is free for hand-fed sorters
-    box3 = p.depot(23, 0, 20)  # 10 of 30 slots = 2000 sorters
-    p.sorter((mk1, 6), (box1, 2))
-    p.path((10, 0), (11, 0), (11, 1), (18, 1), label="SorterMKI")
-    p.sorter((box1, 4), (10, 0))
-    p.sorter((18, 1), (mk2, 7))
-    p.sorter((motor1, 4), (mk2, 10))
+    mk1 = p.depot(2, 8, 28)
+    mk2 = p.machine(ASM, 2, 4, "SorterMKII")
+    mk3 = p.machine(ASM, 6, 4, "SorterMKIII")
+    done = p.depot(10, 4, 0)
+    turbines = p.depot(6, 0, 0)
+    p.path((12, 2), (2, 2), label="ElectricMotor")
+    p.sorter((mk1, 7), (mk2, 1))
+    p.sorter((2, 2), (mk2, 7))
     p.sorter((mk2, 4), (mk3, 10))
-    p.sorter((turbine, 10), (mk3, 4))
-    p.sorter((motor2, 10), (turbine, 4))
-    p.sorter((mk3, 7), (box3, 1))
-    for x, y in ((5, 5), (10, 5), (19, 0), (29, 0), (35, 5)):
-        p.tower(x, y)
+    p.sorter((turbines, 1), (mk3, 7))
+    p.sorter((mk3, 4), (done, 10))
+    p.tower(4, 6)
     return p
 
 
@@ -488,10 +472,10 @@ if __name__ == "__main__":
                "Crude oil 6 per sec and coal 6 per sec in (one full Mk.I belt each). Makes 90 red cubes per min. "
                "Place twice for 180. Refined oil is burned for power, about 19 MW made and used; the tank takes "
                "the rest. Empty or add tanks before it fills, or the refineries stop.", ["EnergyMatrix"])
-    k = out / "023 - Sorter Mk3 Upgrade (add after #09).txt"
-    sorters_mk3().save(k, "Sorter Mk3 Upgrade (add after #09)",
-                       "Joins the iron, circuit and coil belts at the end of #09. Makes about 22 Mk.III sorters per min, "
-                       "up to 2000 in the right box. Put old Mk.I sorters in the left box to upgrade them too. "
-                       "Needs about 2.5 MW.", ["SorterMKIII"])
+    k = out / "023 - Sorter Mk3 Add-on (under #05 sorter box).txt"
+    sorters_mk3().save(k, "Sorter Mk3 Add-on (under #05 sorter box)",
+                       "Two assemblers: Mk.I to Mk.II to Mk.III. The top box is the sorter box you already have in #05. "
+                       "Run a belt from the motor box in #08 to the motor belt. Fill the bottom box with electromagnetic "
+                       "turbines by hand. Finished Mk.III sorters go to the right box.", ["SorterMKIII"])
     for f in (a, b, w, g, q, e, k):
         check(f)
