@@ -58,7 +58,7 @@ Grid: x runs east, y runs north, one unit is one cell. The equator is 1000 cells
 grid does not change, is 161 cells north to south. A blueprint taller than that needs several areas.
 
 **No object** is 4294967295 (-1). **Belts:** each tile's output object is the next tile, output-to slot 1; the last tile
-has no output and slot 0. Eastbound yaw is 90. Two parameters `(item ID, 0)` put an icon on a tile.
+has no output and slot 0. Eastbound yaw is 90; corners keep slot 1 and take the halfway yaw (east to north = 45). Two parameters `(item ID, 0)` put an icon on a tile.
 
 **Sorters** run from (x, y) on the input object to (x2, y2) on the output object. The slot is -1 for a belt. The single
 parameter is the length, 1 to 3 cells. Mk.I moves 1.5 items/s divided by its length.
@@ -92,5 +92,5 @@ dropping off and one picking up, are reported as a collision in the game. Tesla 
 ## Scripts
 
 - `python tools/bp_format.py [file]`: check the whole library, or show one file with a map.
-- `python tools/bp_starters.py OUTPUT_DIR`: generate the hand-designed starters (belts, blue science, wind, foundations) and check them.
+- `python tools/bp_starters.py OUTPUT_DIR`: generate the hand-designed starters (belts, blue science, wind, foundations, polar blue feed) and check them.
 - `python tools/bp_install_order.py`: rebuild `INSTALL_ORDER.md` and correct the numbers in the guide.

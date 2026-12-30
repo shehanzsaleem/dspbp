@@ -92,6 +92,28 @@ class Plan:
             self.b[-1]["param"] = {"Belt": param}
             self.nodes[x, y] = h
 
+    def path(self, *corners, label=None):
+        """Belt through the given corners, in flow order. Straight eastbound runs can use belt()."""
+        tiles = [corners[0]]
+        for x2, y2 in corners[1:]:
+            x, y = tiles[-1]
+            assert (x == x2) != (y == y2), (x, y, x2, y2)
+            sx, sy = (x2 > x) - (x2 < x), (y2 > y) - (y2 < y)
+            tiles += [(x + sx * i, y + sy * i) for i in range(1, abs(x2 - x) + abs(y2 - y) + 1)]
+        for i, (x, y) in enumerate(tiles):
+            # Yaw follows the flow; on a corner it is halfway between the two directions.
+            (xa, ya), (xb, yb) = tiles[max(i - 1, 0)], tiles[min(i + 1, len(tiles) - 1)]
+            yaw = math.degrees(math.atan2(xb - xa, yb - ya)) % 360
+            last = i == len(tiles) - 1
+            h = self._add(BELT, x, y, yaw=yaw, yaw2=yaw, input_to_slot=1, output_to_slot=0 if last else 1,
+                          output_object_index=NONE if last else len(self.b) + 1)
+            param = None
+            if label and i == 0:
+                param = dict(label=c.ITEM_NAME_TO_ID[label], count=0)
+                h["parameter_count"] = 2
+            self.b[-1]["param"] = {"Belt": param}
+            self.nodes[x, y] = h
+
     def sorter(self, src, dst):
         """src/dst: (machine, slot) or the (x, y) of a belt tile."""
         ends = []
@@ -226,6 +248,47 @@ def foundations():
     return p
 
 
+def polar_blue():
+    """180 blue cubes per min onto a belt: 9 labs. With the 3 in science() that feeds 12 research labs.
+
+    Per second: 6 iron ore (a full Mk.I belt) and 3 copper ore; 3 iron, 3 magnets and 3 copper ingots;
+    3 circuits and 3 coils (two assemblers each, all running flat out).
+    """
+    p = Plan()
+    p.belt(4, 31, 0, "IronOre")
+    p.belt(0, 7, 12, "CopperOre")
+    p.belt(1, 32, 8, "CopperIngot")
+    p.belt(7, 16, 4, "IronIngot")
+    p.belt(19, 33, 4, "Magnet")
+    for x in (7, 10, 13, 19, 22, 25, 28, 31):  # iron first: it takes 3 ore per sec, magnets get the rest
+        m = p.machine(SMELTER, x, 2, "IronIngot" if x < 16 else "Magnet")
+        p.sorter((x, 0), (m, 7))
+        p.sorter((m, 1), (x, 4))
+    for x in (1, 4, 7):
+        m = p.machine(SMELTER, x, 10, "CopperIngot")
+        p.sorter((x, 12), (m, 1))
+        p.sorter((m, 7), (x, 8))
+    p.path((10, 9), (17, 9), (17, 11), (35, 11), label="CircuitBoard")
+    p.path((33, 9), (19, 9), (19, 10), (35, 10), label="MagneticCoil")
+    p.belt(22, 36, 17, "ElectromagneticMatrix")
+    for x, recipe in ((11, "CircuitBoard"), (15, "CircuitBoard"), (26, "MagneticCoil"), (32, "MagneticCoil")):
+        m = p.machine(ASM, x, 6, recipe)
+        p.sorter((x, 4), (m, 7))
+        p.sorter((x + 1, 4), (m, 6))
+        p.sorter((x, 8), (m, 1))
+        p.sorter((m, 0), (x - 1, 9))  # two outputs: 2-long sorters only move 0.75 per sec
+        p.sorter((m, 2), (x + 1, 9))
+    for x in (22, 28, 34):
+        m = p.labs(x, 14, 3, True)
+        p.sorter((x, 11), (m, 7))
+        p.sorter((x - 1, 10), (m, 6))
+        p.sorter((x + 1, 10), (m, 8))
+        p.sorter((m, 1), (x, 17))
+    for x, y in ((5, 6), (13, 6), (20, 6), (29, 6), (25, 14), (31, 14)):
+        p.tower(x, y)
+    return p
+
+
 def sorter_gap(a, b):
     """Shortest distance between two sorters, seen from above."""
     def side(p, q, r):
@@ -257,6 +320,8 @@ def check(path):
             gap = max(abs(a["x"] - b["x"]), abs(a["y"] - b["y"]))
             if gap < MIN_GAP[frozenset((a["item"], b["item"]))]:
                 bad.append(("too close", a["index"], b["index"], gap))
+    tiles = collections.Counter((round(b["x"]), round(b["y"])) for b in bs if b["item"] == BELT)
+    bad += [("belts overlap", k) for k, n in tiles.items() if n > 1]
     sorters = [b for b in bs if b["item"] == SORTER]
     bad += [("sorters collide", a["index"], b["index"]) for i, a in enumerate(sorters) for b in sorters[i + 1:]
             if sorter_gap(a, b) < SORTER_GAP]
@@ -308,5 +373,10 @@ if __name__ == "__main__":
     foundations().save(g, "Starter Foundations",
                        "Iron ore 3 per sec and stone 3 per sec in. Makes 60 foundations per min into the chest, "
                        "which stops at 4 stacks. Needs about 4.3 MW.", ["Foundation"])
-    for f in (a, b, w, g):
+    q = out / "020 - Polar Blue Science Feed 180 per min.txt"
+    polar_blue().save(q, "Polar Blue Science Feed 180 per min",
+                      "Iron ore 6 per sec (a full Mk.I belt) and copper ore 3 per sec in. Puts 180 blue cubes per min "
+                      "on a belt for the polar labs. Together with the 60 per min starter this feeds 12 research labs. "
+                      "Needs about 10 MW.", ["ElectromagneticMatrix"])
+    for f in (a, b, w, g, q):
         check(f)
