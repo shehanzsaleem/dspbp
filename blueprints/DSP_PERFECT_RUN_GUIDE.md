@@ -55,6 +55,7 @@ Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150
 | Date logged | Milestone | Actual | Target |
 |---|---|---|---|
 | 2026-12-29 | Start through `014 - #07 Storage + Wind + Splitter` (basic starter base, up to splitters) | 1 h 25 min | 30 min |
+| 2026-12-30 | First red science | 3 h | Much earlier (exact target not set) |
 
 ### 2. Steel, chemicals and polar science (Lv2)
 
