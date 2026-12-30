@@ -100,8 +100,9 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
 3. **Unlock the 900 limit (Lv3):** 500 blue + 500 red. Research it as soon as red science runs. One red 90/min stamp is
    enough: it makes 500 red in about 6 minutes.
 4. **Research X-ray Cracking** (400 blue + 400 red) while the 90/min factory is still running.
-5. `023 - Red Science 270 per min (X-ray + Coal)` (896, needs Lv3). Replaces one red 90/min stamp and makes three times the red
+5. `023 - Red Science 270 per min (X-ray + Coal)` (897, needs Lv3). Replaces one red 90/min stamp and makes three times the red
    from the same feed: **6 crude/s on the left, 6 coal/s on the right**, one full Mk.I belt each.
+   - **Refineries are 4 cells apart**, so it also fits away from the equator, where cells are narrower.
    - **No by-products**, so no tank to watch and nothing to burn.
    - **Power: about 54 MW**, and unlike the 90/min version it makes none itself. That is about 180 wind turbines at 100% wind.
      `029 - 24 Thermal Power Plants (Coal and Refined Oil)` gives about 52 MW at full load.

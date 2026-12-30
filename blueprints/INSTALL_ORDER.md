@@ -38,7 +38,7 @@ alternatives. For what to actually build next, follow the route in `DSP_PERFECT_
 ## Red science, foundation patches, oil and power
 
 - **022** Red Science 90 per min (place twice): 290 structures
-- **023** Red Science 270 per min (X-ray + Coal): 896 structures
+- **023** Red Science 270 per min (X-ray + Coal): 897 structures
 - **024** Sorter Mk3 Factory from Ore 30 per min: 211 structures
 - **025** Foundations Patch (larger): foundations only
 - **026** Early Foundations - v3: foundations only

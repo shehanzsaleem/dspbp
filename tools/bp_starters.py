@@ -44,7 +44,7 @@ MIN_GAP = {frozenset(k): v for k, v in {
     (SMELTER, BELT): 2, (SMELTER, SMELTER): 3, (SMELTER, TESLA): 2, (SMELTER, DEPOT): 3, (SMELTER, LAB): 5,
     (DEPOT, BELT): 2, (DEPOT, DEPOT): 4, (DEPOT, TESLA): 2, (DEPOT, LAB): 5,
     (LAB, BELT): 3, (LAB, LAB): 5, (LAB, TESLA): 3, (TESLA, BELT): 1, (TESLA, TESLA): 1, (WIND, WIND): 10,
-    (REFINERY, REFINERY): 3, (REFINERY, BELT): 3, (REFINERY, TESLA): 2, (REFINERY, LAB): 7, (REFINERY, SMELTER): 5,
+    (REFINERY, REFINERY): 3, (REFINERY, BELT): 3, (REFINERY, TESLA): 2, (REFINERY, LAB): 6, (REFINERY, SMELTER): 5,
     (REFINERY, PLANT): 7, (REFINERY, TANK): 6, (PLANT, PLANT): 4, (PLANT, BELT): 3, (PLANT, TESLA): 4,
     (PLANT, SMELTER): 6, (PLANT, LAB): 7, (PLANT, TANK): 7, (TANK, BELT): 1.1, (TANK, TESLA): 3,
     (TANK, SMELTER): 5, (TANK, LAB): 5}.items()}
@@ -418,30 +418,32 @@ def red_xray():
     Nothing is left over. Each plasma refinery hands its oil straight to the cracker on either side.
     Neighbouring crackers hand each other hydrogen. Without that the labs drain the belt, no cracker can
     start, the plasma refineries fill with oil and the row stops for good.
-    The third lab stack gets only coal graphite and sits last on the hydrogen belt, so cracker graphite
-    never backs up while its labs wait for hydrogen.
+    The third lab stack gets only coal graphite and must be last to hydrogen. Otherwise it takes hydrogen
+    from the other two, cracker graphite backs up and crackers stop for good.
     """
     p = Plan()
-    rows = (0, 12, 24)
-    p.path((-3, 6), (-3, rows[-1] + 8), label="CrudeOil")
-    p.path((63, 6), (63, rows[-1] + 9), label="Coal")
-    p.path((64, 12), (64, rows[-1] + 15), label="EnergyMatrix")
+    rows = (0, 10, 20)
+    p.path((-3, 4), (-3, rows[-1] + 4), (41, rows[-1] + 4), label="CrudeOil")  # the last row is the trunk's end
+    p.path((71, 0), (71, rows[-1] + 3), label="Coal")
+    p.path((52, -1), (67, -1), (67, rows[-1]), label="EnergyMatrix")  # starts as the first row's cube belt
     for r in rows:
-        lab_y = r + 8
-        p.belt(2, 52, r + 4, "EnergeticGraphite")
-        p.belt(1, 57, r + 5, "Hydrogen")
-        p.path((-2, r + 8), (-2, r + 6), (36, r + 6), label="CrudeOil")
-        p.path((44, r + 11), (62, r + 11), (62, r + 14), label="EnergyMatrix")
-        for y in (r + 7, r + 8):  # sorters tap the trunk, so no splitters
-            p.sorter((-3, y), (-2, y))
+        lab_y = r + 2  # below the belts: one short, fast hydrogen sorter per stack, so none slips past
+        p.path((1, r + 5), (61, r + 5), (61, r + 1), label="Hydrogen")
+        p.belt(2, 59, r + 6, "EnergeticGraphite")
+        if r != rows[-1]:
+            p.path((-2, r + 6), (-2, r + 4), (41, r + 4), label="CrudeOil")
+            for y in (r + 5, r + 6):  # sorters tap the trunk, so no splitters
+                p.sorter((-3, y), (-2, y))
+        if r:
+            p.path((52, r - 1), (66, r - 1), label="EnergyMatrix")  # joins the trunk from the left
+            p.nodes[66, r - 1].update(output_object_index=p.nodes[67, r - 1]["index"], output_to_slot=2)
         previous = None
-        for x in (5, 15, 25, 35):
+        for x in (6, 18, 30, 42):  # refineries 4 apart: 3 is too tight away from the equator
             left, plasma, right = [p.machine(REFINERY, x + d, r, recipe) for d, recipe in (
-                (-3, "XrayCracking"), (0, "PlasmaRefining"), (3, "XrayCracking"))]
+                (-4, "XrayCracking"), (0, "PlasmaRefining"), (4, "XrayCracking"))]
             for m in (left, plasma, right):
                 m["yaw"] = m["yaw2"] = 180.0
-            p.sorter((x - 1, r + 6), (plasma, 8))
-            p.sorter((x + 1, r + 6), (plasma, 6))
+            p.sorter((x - 1, r + 4), (plasma, 8))
             p.sorter((plasma, 7), (x, r + 5), "Hydrogen")
             p.sorter((plasma, 1), (left, 4), "RefinedOil")
             p.sorter((plasma, 4), (right, 1), "RefinedOil")
@@ -454,24 +456,28 @@ def red_xray():
                 mx, first = m["local_offset_x"], m is left and not previous
                 p.sorter((mx + (1 if first else -1), r + 5), (m, 6 if first else 8))
                 p.sorter((m, 8 if first else 6), (mx + (-1 if first else 1), r + 5), "Hydrogen")
-                p.sorter((m, 7), (mx, r + 4), "EnergeticGraphite")
+                p.sorter((m, 7), (mx, r + 6), "EnergeticGraphite")
             previous = right
-        for x in (45, 51, 56):
+        for x in (52, 58, 64):
             m = p.labs(x, lab_y, 3, True, "EnergyMatrix")
-            p.sorter((x, r + 5), (m, 7))
-            p.sorter((m, 1), (x, r + 11))
-            if x < 56:
-                p.sorter((x - 1, r + 4), (m, 6))
-                p.sorter((x + 1, r + 4), (m, 8))
+            stack2 = m if x == 58 else None if x == 52 else stack2
+            p.sorter((m, 7), (x, r - 1))
+            if x < 64:
+                p.sorter((x, r + 5), (m, 1))
+                p.sorter((x - 1, r + 6), (m, 2))
+                p.sorter((x + 1, r + 6), (m, 0))
+        # The belt then turns down between stacks 2 and 3, so stack 2 gets a second go before stack 3.
+        p.sorter((61, r + 3), (stack2, 11))
+        p.sorter((61, r + 1), (m, 5))
         for dy, out, into in ((1, 9, 10), (-2, 11, 9)):
-            coke = p.machine(SMELTER, 61, lab_y + dy, "EnergeticGraphite")
-            p.sorter((63, lab_y + dy), (coke, 4))
+            coke = p.machine(SMELTER, 69, lab_y + dy, "EnergeticGraphite")
+            p.sorter((71, lab_y + dy), (coke, 4))
             p.sorter((coke, out), (m, into))
-        for y in (r + 12, r + 13, r + 14):  # over the coal belt to the shared cube belt
-            p.sorter((62, y), (64, y))
-        for x, y in ((0, r + 2), (10, r + 2), (20, r + 2), (30, r + 2), (40, r + 2), (48, lab_y), (59, lab_y + 2)):
+        for x, y in ((0, r + 2), (12, r + 2), (24, r + 2), (36, r + 2), (48, r + 2), (55, lab_y), (66, r + 5)):
             p.tower(x, y)
-    for b in p.b:  # the lowest column must be x = 0
+    for b in p.b:  # the lowest row and column must be 0
+        b["header"]["local_offset_y"] += 1
+        b["header"]["local_offset_y2"] += 1
         b["header"]["local_offset_x"] += 3
         b["header"]["local_offset_x2"] += 3
     return p
