@@ -92,5 +92,5 @@ dropping off and one picking up, are reported as a collision in the game. Tesla 
 ## Scripts
 
 - `python tools/bp_format.py [file]`: check the whole library, or show one file with a map.
-- `python tools/bp_starters.py OUTPUT_DIR`: generate the hand-designed starters (belts, blue science, wind, foundations, polar blue feed) and check them.
+- `python tools/bp_starters.py OUTPUT_DIR`: generate the hand-designed starters (belts, blue science, wind, foundations, polar blue feed, red science) and check them.
 - `python tools/bp_install_order.py`: rebuild `INSTALL_ORDER.md` and correct the numbers in the guide.

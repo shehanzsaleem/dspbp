@@ -35,9 +35,9 @@ alternatives. For what to actually build next, follow the route in `DSP_PERFECT_
 - **020** Polar Blue Science Feed 180 per min: 252 structures
 - **021** Starter Oil: 107 structures
 
-## Early foundations, oil and power
+## Red science, foundation patches, oil and power
 
-- **022** Early Foundations - v1: 214 structures
+- **022** Red Science 90 per min (place twice): 290 structures
 - **023** Foundations Patch (larger): foundations only
 - **024** Early Foundations - v3: foundations only
 - **025** Starter Oil - v2: 107 structures

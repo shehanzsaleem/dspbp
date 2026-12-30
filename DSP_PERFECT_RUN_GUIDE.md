@@ -43,7 +43,7 @@ Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150
 
 - **Before step 8**, research Steel Smelting and whatever unlocks foundations.
 - **Foundation patches:** turn on "Foundations fill depressions only" to use fewer. The larger patch is
-  `023 - Foundations Patch (larger)`. `022 - Early Foundations - v1` (214) makes 120/min, but needs Lv2 and Spray Coaters.
+  `023 - Foundations Patch (larger)`.
 - **Power is tight early.** Step 1 needs about 1.9 MW and step 2 about 5.2 MW, or roughly 7 and 18 turbines at 300 kW each.
   With less power they still run, only slower.
 - **Collect turbines before step 7.** A turbine costs 6 iron ingots, 1 gear and 3 magnetic coils, so 150 of them
@@ -84,13 +84,21 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
 - **Power:** `020` needs about 10 MW and the 12 polar labs about 6 MW.
 - **Postponed:** `041 - #12 Logistics Drone Upgrade` (247) comes back when logistics bots are wanted.
 
-### 3. Oil and red science (Lv1, then Lv3)
+### 3. Oil and red science (Lv2, then Lv3)
 
 1. `021 - Starter Oil` (107).
-2. `034 - Starter 10 Energetic Graphene` (95): graphite from coal.
-3. Red science in eight pieces that each fit Lv1: `100 - Red Science 1 of 8` through `107 - Red Science 8 of 8`.
-   `108 - Red Science Complete` is the one-stamp version (867, needs Lv3).
-4. `028 - 24 Thermal Power Plants (Coal and Refined Oil)` (98).
+2. `022 - Red Science 90 per min (place twice)` (290, needs Lv2). Two stamps make 180/min, the same as `020`.
+   - **Each stamp takes one full Mk.I belt of crude oil and one of coal** (6/s each). Two stamps need 12/s of each.
+   - **Inside:** 12 refineries, 6 graphite smelters, 9 labs, 9 thermal plants and a tank. No X-ray cracking needed.
+   - **Refined oil must keep moving** or the refineries stop, and the hydrogen with them. The thermal plants burn it, but
+     only as fast as power is needed, and wind is used first. So give this factory its own grid with about 10 wind
+     turbines per stamp to start it, not a link to the 150-turbine block.
+   - **Watch the tank.** It holds 10,000, about 28 minutes of oil if nothing is burned and 1 to 2 hours on its own grid.
+     Before it fills, put more load on that grid (the polar labs, for example) or add a tank.
+   - With the starter's 60/min, blue totals 240/min. A third stamp would bring red to 270/min, enough for all 12 labs.
+3. `034 - Starter 10 Energetic Graphene` (95) and `028 - 24 Thermal Power Plants (Coal and Refined Oil)` (98) are optional.
+4. **Later alternative:** `100 - Red Science 1 of 8` through `107 - Red Science 8 of 8`, or `108 - Red Science Complete`
+   (867, needs Lv3). They need no coal and far less oil, but use X-ray Cracking, which costs 400 red cubes.
 5. **Unlock the 900 limit (Lv3).** Most of what follows needs it.
 6. `026 - 24 Refineries Blueprint` (627), then remove the starter oil.
 7. `036 - X Ray Cracking Starter - v2` (336).

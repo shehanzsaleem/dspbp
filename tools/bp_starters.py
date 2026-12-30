@@ -17,7 +17,9 @@ import bp_format
 
 NONE = 4294967295
 BELT, SORTER, TESLA, DEPOT, SMELTER, ASM, LAB, WIND = 2001, 2011, 2201, 2101, 2302, 2303, 2901, 2203
-MODEL = {BELT: 35, SORTER: 41, TESLA: 44, DEPOT: 51, SMELTER: 62, ASM: 65, LAB: 70, WIND: 53}
+REFINERY, PLANT, TANK = 2308, 2204, 2106
+MODEL = {BELT: 35, SORTER: 41, TESLA: 44, DEPOT: 51, SMELTER: 62, ASM: 65, LAB: 70, WIND: 53,
+         REFINERY: 63, PLANT: 54, TANK: 121}
 
 
 def _clockwise(ex, ey, s=0.8):
@@ -29,14 +31,21 @@ def _clockwise(ex, ey, s=0.8):
 SLOTS = {ASM: _clockwise(0.88, 0.87), SMELTER: _clockwise(0.84, 0.79), DEPOT: _clockwise(0.84, 0.79),
          # Matrix Lab runs the other way round: top R-L, left T-B, bottom L-R, right B-T.
          LAB: [(0.86, 1.83), (0, 1.83), (-0.86, 1.83), (-2.05, 0.8), (-2.05, 0), (-2.05, -0.8),
-               (-0.8, -1.83), (0, -1.83), (0.8, -1.83), (2.05, -0.8), (2.05, 0), (2.05, 0.8)]}
+               (-0.8, -1.83), (0, -1.83), (0.8, -1.83), (2.05, -0.8), (2.05, 0), (2.05, 0.8)],
+         # Only for the one direction used here: refinery at yaw 180, thermal plant at yaw 270.
+         REFINERY: {6: (0.8, 2.86), 7: (0, 2.86), 8: (-0.8, 2.86)},
+         PLANT: {0: (-0.73, -1.69), 1: (0, -1.69), 2: (0.71, -1.69), 3: (0, 0.69), 4: (-0.73, 0.69)}}
 # Closest centre-to-centre spacing seen in the library (larger of dx, dy). Smelter-lab is
 # taken from assembler-lab, because smelters are the smaller of the two.
 MIN_GAP = {frozenset(k): v for k, v in {
     (ASM, BELT): 2, (ASM, ASM): 4, (ASM, SMELTER): 4, (ASM, TESLA): 2, (ASM, DEPOT): 3, (ASM, LAB): 5,
     (SMELTER, BELT): 2, (SMELTER, SMELTER): 3, (SMELTER, TESLA): 2, (SMELTER, DEPOT): 3, (SMELTER, LAB): 5,
     (DEPOT, BELT): 2, (DEPOT, DEPOT): 4, (DEPOT, TESLA): 2, (DEPOT, LAB): 5,
-    (LAB, BELT): 3, (LAB, LAB): 5, (LAB, TESLA): 3, (TESLA, BELT): 1, (TESLA, TESLA): 1, (WIND, WIND): 10}.items()}
+    (LAB, BELT): 3, (LAB, LAB): 5, (LAB, TESLA): 3, (TESLA, BELT): 1, (TESLA, TESLA): 1, (WIND, WIND): 10,
+    (REFINERY, REFINERY): 3, (REFINERY, BELT): 3, (REFINERY, TESLA): 2, (REFINERY, LAB): 7, (REFINERY, SMELTER): 5,
+    (REFINERY, PLANT): 7, (REFINERY, TANK): 6, (PLANT, PLANT): 4, (PLANT, BELT): 3, (PLANT, TESLA): 4,
+    (PLANT, SMELTER): 6, (PLANT, LAB): 7, (PLANT, TANK): 7, (TANK, BELT): 1.1, (TANK, TESLA): 3,
+    (TANK, SMELTER): 5, (TANK, LAB): 5}.items()}
 TESLA_REACH = 7.35  # cells; the farthest sorter powered by a tower in "#02 Smelters"
 SORTER_GAP = 0.7    # cells; closer than this and the game reports a collision
 TESLA_LINK = 11     # cells; tower spacing used in "#02 Smelters"
@@ -69,11 +78,11 @@ class Plan:
         return self._add(DEPOT, x, y, params=[blocked], output_to_slot=14, input_from_slot=15,
                          output_from_slot=15, input_to_slot=14)
 
-    def labs(self, x, y, levels, produce):
+    def labs(self, x, y, levels, produce, recipe="ElectromagneticMatrix"):
         base = below = None
         for i in range(levels):
             below = self._add(LAB, x, y, 3.0 * i, params=[1 if produce else 2, 0],
-                              recipe_id=c.RECIPE_NAME_TO_ID["ElectromagneticMatrix"] if produce else 0,
+                              recipe_id=c.RECIPE_NAME_TO_ID[recipe] if produce else 0,
                               input_object_index=below["index"] if below else NONE,
                               output_to_slot=14, input_from_slot=15, output_from_slot=15, input_to_slot=14)
             base = base or below
@@ -114,7 +123,7 @@ class Plan:
             self.b[-1]["param"] = {"Belt": param}
             self.nodes[x, y] = h
 
-    def sorter(self, src, dst):
+    def sorter(self, src, dst, only=None):
         """src/dst: (machine, slot) or the (x, y) of a belt tile."""
         ends = []
         for e in (src, dst):
@@ -126,15 +135,16 @@ class Plan:
                 ends.append((self.nodes[e]["index"], -1, e[0], e[1]))
         (i1, s1, x1, y1), (i2, s2, x2, y2) = ends
         dist = math.hypot(x2 - x1, y2 - y1)
-        length = 1 if dist < 1.5 else 2 if dist < 2.6 else 3
+        length = 1 if dist < 1.7 else 2 if dist < 2.6 else 3
         assert dist < 3.5, dist
         dx, dy = x2 - x1, y2 - y1
         yaw = (90.0 if dx > 0 else 270.0) if abs(dx) > abs(dy) else (0.0 if dy > 0 else 180.0)
         return self._add(SORTER, x1, y1, local_offset_x2=x2, local_offset_y2=y2, yaw=yaw, yaw2=yaw,
                          output_object_index=i2, input_object_index=i1, output_to_slot=s2,
-                         input_from_slot=s1, input_to_slot=1, params=[length])
+                         input_from_slot=s1, input_to_slot=1, params=[length],
+                         filter_id=c.ITEM_NAME_TO_ID[only] if only else 0)
 
-    def save(self, path, title, desc, icons):
+    def save(self, path, title, desc, icons, layout=None):
         n = [b["header"] for b in self.b]
         w = round(max(h["local_offset_x"] for h in n)) + 1
         hgt = round(max(h["local_offset_y"] for h in n)) + 1
@@ -144,8 +154,8 @@ class Plan:
             areas=[dict(index=0, parent_index=-1, tropic_anchor=0, area_segments=200, anchor_local_offset_x=0,
                         anchor_local_offset_y=0, width=w, height=hgt)],
             building_count=len(n), buildings=self.b)
-        bp = dict(header_fixed0_1=0, layout=[10, 10, 20, 30][len(icons)], header_fixed0_2=0,
-                  icons=[c.ITEM_NAME_TO_ID[i] for i in icons] + [0] * (5 - len(icons)),
+        bp = dict(header_fixed0_1=0, layout=layout or [10, 10, 20, 30][len(icons)], header_fixed0_2=0,
+                  icons=[c.ITEM_NAME_TO_ID.get(i, i) for i in icons] + [0] * (5 - len(icons)),
                   timestamp=638008146332250366, game_version="0.9.27.14659", extra_header_fields=[],
                   icon_text=quote(title, safe=""), desc=quote(desc, safe=""), data=data)
         if not c.undump(bp, path):
@@ -289,6 +299,62 @@ def polar_blue():
     return p
 
 
+def red():
+    """90 red cubes per min from one full Mk.I belt of crude oil and one of coal. Needs no X-ray cracking.
+
+    Per second: 6 crude oil -> 3 hydrogen + 6 refined oil; 6 coal -> 3 graphite; 9 labs -> 1.5 cubes.
+    Nine thermal plants burn 5.4 of the refined oil (19.4 MW); the rest goes to a tank. If refined oil has
+    nowhere to go, the refineries stop and so does the hydrogen.
+    """
+    p = Plan()
+    p.belt(6, 41, 9, "CrudeOil")
+    p.path((42, 10), (2, 10), label="Hydrogen")
+    p.belt(6, 46, 11, "RefinedOil")
+    p.path((19, 17), (3, 17), label="EnergeticGraphite")
+    p.path((15, 18), (0, 18), label="EnergyMatrix")
+    p.belt(3, 19, 22, "Coal")
+    # (centre, crude column, oil column). Next to labs, two crude columns side by side leave room for lab sorters.
+    refineries = [(7, 1, -1), (10, -1, 1), (13, 1, -1), (16, -1, 1)]
+    refineries += [(x, -1, 1) for x in (20, 23, 26, 29, 33, 36, 39, 42)]
+    for x, crude, oil in refineries:
+        m = p.machine(REFINERY, x, 5, "PlasmaRefining")
+        m["yaw"] = m["yaw2"] = 180.0
+        slot = {-1: 8, 1: 6}
+        p.sorter((x + crude, 9), (m, slot[crude]))
+        p.sorter((m, 7), (x, 10), "Hydrogen")
+        p.sorter((m, slot[oil]), (x + oil, 11), "RefinedOil")
+    for x in range(4, 20, 3):
+        m = p.machine(SMELTER, x, 20, "EnergeticGraphite")
+        p.sorter((x, 22), (m, 1))
+        p.sorter((m, 7), (x, 17))
+    for x in (3, 9, 15):
+        m = p.labs(x, 14, 3, True, "EnergyMatrix")
+        p.sorter((x - 1, 10), (m, 6))
+        p.sorter((x, 10), (m, 7))
+        p.sorter((x, 17), (m, 1))
+        p.sorter((m, 2), (x - 1, 18))
+    for x in (25, 32, 41):
+        below = None
+        for y in (14, 18, 22):
+            m = p._add(PLANT, x, y, yaw=270.0, yaw2=270.0)
+            if below:  # fuel is handed on from plant to plant
+                p.sorter((below, 3), (m, 1))
+            else:
+                p.sorter((x, 11), (m, 1))
+                p.sorter((x + 1, 11), (m, 2))
+            below = m
+    tank = p._add(TANK, 48, 11, params=[1, 1], output_to_slot=14, input_from_slot=15, output_from_slot=15,
+                  input_to_slot=14)
+    end = p._add(BELT, 46.88, 11, yaw=90.0, yaw2=90.0, input_to_slot=1, output_to_slot=3,
+                 output_object_index=tank["index"])
+    p.b[-1]["param"] = {"Belt": None}
+    p.nodes[46, 11].update(output_object_index=end["index"], output_to_slot=1)
+    for x, y in ((5, 5), (18, 5), (31, 6), (44, 5), (25, 0), (38, 0), (6, 14), (12, 14), (20, 15), (36, 15),
+                 (8, 24), (16, 24)):
+        p.tower(x, y)
+    return p
+
+
 def sorter_gap(a, b):
     """Shortest distance between two sorters, seen from above."""
     def side(p, q, r):
@@ -320,7 +386,7 @@ def check(path):
             gap = max(abs(a["x"] - b["x"]), abs(a["y"] - b["y"]))
             if gap < MIN_GAP[frozenset((a["item"], b["item"]))]:
                 bad.append(("too close", a["index"], b["index"], gap))
-    tiles = collections.Counter((round(b["x"]), round(b["y"])) for b in bs if b["item"] == BELT)
+    tiles = collections.Counter((round(b["x"], 1), round(b["y"], 1)) for b in bs if b["item"] == BELT)
     bad += [("belts overlap", k) for k, n in tiles.items() if n > 1]
     sorters = [b for b in bs if b["item"] == SORTER]
     bad += [("sorters collide", a["index"], b["index"]) for i, a in enumerate(sorters) for b in sorters[i + 1:]
@@ -337,7 +403,7 @@ def check(path):
                 used[idx, slot] += 1
     bad += [("slot used twice", k) for k, n in used.items() if n > 1]
     for b in bs:
-        if b["item"] in (SORTER, ASM, SMELTER, LAB):
+        if b["item"] in (SORTER, ASM, SMELTER, LAB, REFINERY):
             x, y = (b["x"] + b["x2"]) / 2, (b["y"] + b["y2"]) / 2
             if min(math.dist((x, y), (t["x"], t["y"])) for t in towers) > TESLA_REACH:
                 bad.append(("no power", b["index"]))
@@ -372,11 +438,17 @@ if __name__ == "__main__":
                 "Place it near the equator and join it to your base with a Tesla Tower.", ["WindTurbine"])
     foundations().save(g, "Starter Foundations",
                        "Iron ore 3 per sec and stone 3 per sec in. Makes 60 foundations per min into the chest, "
-                       "which stops at 4 stacks. Needs about 4.3 MW.", ["Foundation"])
+                       "which stops at 4 stacks. Needs about 4.3 MW.",
+                       ["Foundation", 405, "AssemblingMachineMkI"], layout=33)
     q = out / "020 - Polar Blue Science Feed 180 per min.txt"
     polar_blue().save(q, "Polar Blue Science Feed 180 per min",
                       "Iron ore 6 per sec (a full Mk.I belt) and copper ore 3 per sec in. Puts 180 blue cubes per min "
                       "on a belt for the polar labs. Together with the 60 per min starter this feeds 12 research labs. "
                       "Needs about 10 MW.", ["ElectromagneticMatrix"])
-    for f in (a, b, w, g, q):
+    e = out / "022 - Red Science 90 per min (place twice).txt"
+    red().save(e, "Red Science 90 per min (place twice)",
+               "Crude oil 6 per sec and coal 6 per sec in (one full Mk.I belt each). Makes 90 red cubes per min. "
+               "Place twice for 180. Refined oil is burned for power, about 19 MW made and used; the tank takes "
+               "the rest. Empty or add tanks before it fills, or the refineries stop.", ["EnergyMatrix"])
+    for f in (a, b, w, g, q, e):
         check(f)
