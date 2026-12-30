@@ -22,7 +22,9 @@ FOG = {"RecomposingAssembler", "NegentropySmelter", "SelfevolutionLab", "Battlef
 SECTIONS = [
     ("First stamps", "Starter Conveyor Belts"),
     ("Starter kit (skip the ones marked optional)", "#01 Circuits + Coils"),
-    ("Red science, foundation patches, oil and power", "Red Science 90 per min (place twice)"),
+    ("Red science and Mk.III sorters", "Red Science 90 per min (place twice)"),
+    ("First yellow science and interstellar stations", "Starter Yellow Science (hand-carry Titanium)"),
+    ("Later: foundations, oil, power, belts and sorters", "Foundations Patch (larger)"),
     ("Smelting", "Iron 120 per sec"),
     ("Blue science, motors, turbines", "Circuit 36"),
     ("Oil products, red science, hydrogen", "Plasma Refining 32.5"),

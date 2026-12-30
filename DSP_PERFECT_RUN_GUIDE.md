@@ -46,7 +46,7 @@ pair is in `Phase 3 - Interstellar Stations/`. Everything later is in the main f
 
 - **Before step 8**, research Steel Smelting and whatever unlocks foundations.
 - **Foundation patches:** turn on "Foundations fill depressions only" to use fewer. The larger patch is
-  `025 - Foundations Patch (larger)`.
+  `028 - Foundations Patch (larger)`.
 - **Power is tight early.** Step 1 needs about 1.9 MW and step 2 about 5.2 MW, or roughly 7 and 18 turbines at 300 kW each.
   With less power they still run, only slower.
 - **Collect turbines before step 7.** A turbine costs 6 iron ingots, 1 gear and 3 magnetic coils, so 150 of them
@@ -86,7 +86,7 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
 - **Moving the starter's cubes to the pole:** in `002 - Starter Blue Science`, remove the three research labs, lay a belt
   along the row just above the copper ingot belt, and run two Mk.I sorters from the production labs across to it.
 - **Power:** `020` needs about 10 MW and the 12 polar labs about 6 MW.
-- **Postponed:** `042 - #12 Logistics Drone Upgrade` (247) comes back when logistics bots are wanted.
+- **Postponed:** `044 - #12 Logistics Drone Upgrade` (247) comes back when logistics bots are wanted.
 
 ### 3. Oil and red science (Lv2, then Lv3)
 
@@ -108,32 +108,32 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
    - **Refineries are 4 cells apart**, so it also fits away from the equator, where cells are narrower.
    - **No by-products**, so no tank to watch and nothing to burn.
    - **Power: about 54 MW**, and unlike the 90/min version it makes none itself. That is about 180 wind turbines at 100% wind.
-     `029 - 24 Thermal Power Plants (Coal and Refined Oil)` gives about 52 MW at full load.
+     `032 - 24 Thermal Power Plants (Coal and Refined Oil)` gives about 52 MW at full load.
    - **Order:** build this and get it running, then remove the old factory. Its thermal plants go with it.
    - **To use it all:** 12 polar labs take at most 240 of each colour/min on most techs. Add labs and blue before a
      second stamp.
-   - `101 - Red Science 1 of 8` to `108 - Red Science 8 of 8`, or `109 - Red Science Complete` (867, 120/min), are older
+   - `103 - Red Science 1 of 8` to `110 - Red Science 8 of 8`, or `111 - Red Science Complete` (867, 120/min), are older
      alternatives that need no coal.
 6. `024 - Sorter Mk3 Factory from Ore 30 per min` (211, needs Lv2): stands alone, all Mk.I machines, about 5 MW.
    - **Research first:** the techs for Mk.II sorters, Mk.III sorters and electromagnetic turbines.
    - **Feed it** 4.5 iron ore/s and 0.9 copper ore/s. It makes its own motors, turbines, gears, coils and circuits.
    - **Boxes:** the left one collects Mk.III sorters. The right one is optional: put old Mk.I sorters in it after upgrading
      and they become Mk.III.
-7. `035 - Starter 10 Energetic Graphene` (95) and `029 - 24 Thermal Power Plants (Coal and Refined Oil)` (98) are optional.
-8. `027 - 24 Refineries Blueprint` (627), then remove the starter oil.
-9. `037 - X Ray Cracking Starter - v2` (336).
+
+Then go straight to part 4. Keep the starter oil: yellow science needs its refined oil.
 
 ### 4. Titanium, yellow science and interstellar logistics
 
 1. Carry about 1,200 titanium ingots home by hand; bring plenty of hydrogen for the trip.
-2. `039 - Starter Yellow Science (hand-carry Titanium)` (736). **This ends phase 2.**
+2. `025 - Starter Yellow Science (hand-carry Titanium)` (736). **This ends phase 2.**
    - Its 8 labs make yellow cubes but do no research. Carry the cubes to the polar labs.
    - It has no box for titanium: put one, with a sorter, at the start of the belt marked titanium ingot.
-   - Its other inputs are water, refined oil and graphite. Proliferator is optional, but it includes 9 spray coaters.
+   - For 200 cubes it also needs about 1,000 refined oil, 600 graphite and 200 water, plus what fills the belts.
+     `021 - Starter Oil` makes 120 refined oil/min. Proliferator is optional, but it includes 9 spray coaters.
 3. Spend the first 80 yellow cubes on High-Strength Titanium Alloy (plus 800 blue and 800 red) and the next 120 on
    Interstellar Logistics System (plus 1200 blue and 1200 red). It also needs Planetary Logistics System and
    Reinforced Thruster; check their cube costs in the game.
-4. `135 - Interstellar Station Part 1` (593), then `136 - Interstellar Station Part 2` (591). Together they make your first
+4. `026 - Interstellar Station Part 1` (593), then `027 - Interstellar Station Part 2` (591). Together they make your first
    stations and vessels, but no science. Part 2 smelts titanium ore; ingots can go straight on its titanium ingot belt.
    `137 - Jumpstart Interstellar Logistics Station` (1185, needs the level
    after Lv3) is a single-stamp alternative.
@@ -143,13 +143,16 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
 
 ### 5. Mid game
 
-1. `040 - Mk3 Belts from Raw 90-min` (768), later `034 - Mk3 Belts ILS` (414).
-2. `041 - Sorters Mk3 360-min` (990, needs the level after Lv3).
-3. `079 - Mid Game Blue Science - v2` (153).
-4. `076 - General Smelter (set recipe yourself)` (464), once per ingot.
-5. `126 - Organic Crystal Mid Game x 24` (543).
-6. `038 - Make Battery and Charge Starter & Gas Extractor Upgrade` (392), then about 40 gas extractors.
-7. `100 - Graphene Starter - v2` (427) and `111 - 216MW Hydrogen Power` (353).
+Moved here because the first yellow science and stations do not need them: `030 - 24 Refineries Blueprint` (627; replaces
+the starter oil), `040 - X Ray Cracking Starter - v2` (336) and `038 - Starter 10 Energetic Graphene` (95).
+
+1. `042 - Mk3 Belts from Raw 90-min` (768), later `037 - Mk3 Belts ILS` (414).
+2. `043 - Sorters Mk3 360-min` (990, needs the level after Lv3).
+3. `081 - Mid Game Blue Science - v2` (153).
+4. `078 - General Smelter (set recipe yourself)` (464), once per ingot.
+5. `128 - Organic Crystal Mid Game x 24` (543).
+6. `041 - Make Battery and Charge Starter & Gas Extractor Upgrade` (392), then about 40 gas extractors.
+7. `102 - Graphene Starter - v2` (427) and `113 - 216MW Hydrogen Power` (353).
 
 ### 6. One set per science colour
 
@@ -157,7 +160,7 @@ These come in two versions. **Initial** uses Mk.II assemblers, so build it first
 
 | Colour | First | Upgrade |
 |---|---|---|
-| Yellow | `129 - Structure Matrix (YELLOW) (Initial) 5 per sec` | `128 - Structure Matrix (YELLOW) (Final) 5 per sec` |
+| Yellow | `131 - Structure Matrix (YELLOW) (Initial) 5 per sec` | `130 - Structure Matrix (YELLOW) (Final) 5 per sec` |
 | Purple | `162 - Information Matrix (PURPLE) (Initial) 5 per sec` | `161 - Information Matrix (PURPLE) (Final) 5 per sec` |
 | Green | `182 - Gravity Matrix (GREEN) (Initial) 4 per sec` | `181 - Gravity Matrix (GREEN) (Final) 5 per sec` |
 
@@ -173,7 +176,7 @@ Start proliferator with `172 - Self Proliferator` (68) and `168 - Proliferator M
 ### Still to sort out
 
 - Steps 6 and 7 are chosen from what each blueprint contains. They have not been checked against a real playthrough.
-- `033 - Circuit Board 360 per sec (needs Dark Fog assembler)` cannot be built in this run.
+- `036 - Circuit Board 360 per sec (needs Dark Fog assembler)` cannot be built in this run.
 - `218 - 1. Polar HUB (Dark Fog)`, `223 - 5. Polar HUB (Complete)` and `226 - Polar HUB (Dark Fog materials)` include
   combat buildings. `225 - New Polar HUB - Logistics Bots` does not.
 

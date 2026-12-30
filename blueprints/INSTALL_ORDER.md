@@ -36,135 +36,141 @@ alternatives. For what to actually build next, follow the route in `DSP_PERFECT_
 - **020** Polar Blue Science Feed 180 per min: 252 structures [Phase 1 and 2]
 - **021** Starter Oil: 107 structures [Phase 1 and 2]
 
-## Red science, foundation patches, oil and power
+## Red science and Mk.III sorters
 
 - **022** Red Science 90 per min (place twice): 290 structures [Phase 1 and 2]
 - **023** Red Science 270 per min (X-ray + Coal): 897 structures [Phase 1 and 2]
 - **024** Sorter Mk3 Factory from Ore 30 per min: 211 structures [Phase 1 and 2]
-- **025** Foundations Patch (larger): foundations only [Phase 1 and 2]
-- **026** Early Foundations - v3: foundations only [Phase 1 and 2]
-- **027** 24 Refineries Blueprint: 627 structures [Phase 1 and 2]
-- **028** Wind Turbine for Planet - v1: 339 structures [Phase 1 and 2]
-- **029** 24 Thermal Power Plants (Coal and Refined Oil): 98 structures [Phase 1 and 2]
-- **030** Power + Solar: 969 structures [Phase 1 and 2]
-- **031** Power + Solar 2: 964 structures [Phase 1 and 2]
-- **032** Solar + Signal Tower: 976 structures [Phase 1 and 2]
-- **033** Circuit Board 360 per sec (needs Dark Fog assembler): 696 structures (⚠️ uses RecomposingAssembler)
-- **034** Mk3 Belts ILS: 414 structures
-- **035** Starter 10 Energetic Graphene: 95 structures [Phase 1 and 2]
-- **036** X Ray Cracking Starter - v1: 456 structures [Phase 1 and 2]
-- **037** X Ray Cracking Starter - v2: 336 structures [Phase 1 and 2]
-- **038** Make Battery and Charge Starter & Gas Extractor Upgrade: 392 structures
-- **039** Starter Yellow Science (hand-carry Titanium): 736 structures [Phase 1 and 2]
-- **040** Mk3 Belts from Raw 90-min: 768 structures
-- **041** Sorters Mk3 360-min: 990 structures
-- **042** #12 Logistics Drone Upgrade: 247 structures
-- **043** Logistics HUB: 254 structures
-- **044** New Early HUB (Upgraded with ILS): 2181 structures
-- **045** New Make Everything HUB: 2555 structures
-- **046** Request Everything To Here: 404 structures
+
+## First yellow science and interstellar stations
+
+- **025** Starter Yellow Science (hand-carry Titanium): 736 structures [Phase 1 and 2]
+- **026** Interstellar Station Part 1: 593 structures [Phase 3]
+- **027** Interstellar Station Part 2: 591 structures [Phase 3]
+
+## Later: foundations, oil, power, belts and sorters
+
+- **028** Foundations Patch (larger): foundations only
+- **029** Early Foundations - v3: foundations only
+- **030** 24 Refineries Blueprint: 627 structures
+- **031** Wind Turbine for Planet - v1: 339 structures
+- **032** 24 Thermal Power Plants (Coal and Refined Oil): 98 structures
+- **033** Power + Solar: 969 structures
+- **034** Power + Solar 2: 964 structures
+- **035** Solar + Signal Tower: 976 structures
+- **036** Circuit Board 360 per sec (needs Dark Fog assembler): 696 structures (⚠️ uses RecomposingAssembler)
+- **037** Mk3 Belts ILS: 414 structures
+- **038** Starter 10 Energetic Graphene: 95 structures
+- **039** X Ray Cracking Starter - v1: 456 structures
+- **040** X Ray Cracking Starter - v2: 336 structures
+- **041** Make Battery and Charge Starter & Gas Extractor Upgrade: 392 structures
+- **042** Mk3 Belts from Raw 90-min: 768 structures
+- **043** Sorters Mk3 360-min: 990 structures
+- **044** #12 Logistics Drone Upgrade: 247 structures
+- **045** Logistics HUB: 254 structures
+- **046** New Early HUB (Upgraded with ILS): 2181 structures
+- **047** New Make Everything HUB: 2555 structures
+- **048** Request Everything To Here: 404 structures
 
 ## Smelting
 
-- **047** Iron 120 per sec: 1160 structures
-- **048** Smelter - Iron 48 per sec: 510 structures
-- **049** Copper 120 per sec: 1160 structures
-- **050** Smelter - Copper 48 per sec: 510 structures
-- **051** Smelter - Stone Brick 240 per sec: 997 structures
-- **052** Smelter - Stone Brick 48 per sec: 510 structures
-- **053** Stone Brick 120 per sec: 1160 structures
-- **054** Magnet 80 per sec: 1160 structures
-- **055** Magnetic Coil 48 per sec: 464 structures
-- **056** Magnetic Coil 80 per sec: 622 structures
-- **057** Smelter - Magnet 32 per sec: 510 structures
-- **058** Graphite 120 per sec: 967 structures
-- **059** Smelter - Graphite 24 per sec: 418 structures
-- **060** Glass 60 per sec: 967 structures
-- **061** Smelter - Glass 24 per sec: 418 structures
-- **062** Crystal Silicon (Fractal) 120 per sec: 509 structures
-- **063** Crystal Silicon 30 per sec: 607 structures
-- **064** Silicon 60 per sec: 967 structures
-- **065** Smelter - Crystal Silicon 12 per sec: 260 structures
-- **066** Smelter - Silicon 120 per sec: 973 structures
-- **067** Smelter - Silicon 24 per sec: 418 structures
-- **068** Smelter - Steel 40 per sec: 701 structures
-- **069** Smelter - Steel 8 per sec: 260 structures
-- **070** Steel 20 per sec: 607 structures
-- **071** Smelter - Titanium 24 per sec: 418 structures
-- **072** Titanium 60 per sec: 967 structures
-- **073** Diamond (Coal) 30 per sec: 607 structures
-- **074** Diamonds (Kimberlite) 160 per sec: 975 structures
-- **075** Smelter - Diamond (Coal) 12 per sec: 260 structures
-- **076** General Smelter (set recipe yourself): 464 structures
+- **049** Iron 120 per sec: 1160 structures
+- **050** Smelter - Iron 48 per sec: 510 structures
+- **051** Copper 120 per sec: 1160 structures
+- **052** Smelter - Copper 48 per sec: 510 structures
+- **053** Smelter - Stone Brick 240 per sec: 997 structures
+- **054** Smelter - Stone Brick 48 per sec: 510 structures
+- **055** Stone Brick 120 per sec: 1160 structures
+- **056** Magnet 80 per sec: 1160 structures
+- **057** Magnetic Coil 48 per sec: 464 structures
+- **058** Magnetic Coil 80 per sec: 622 structures
+- **059** Smelter - Magnet 32 per sec: 510 structures
+- **060** Graphite 120 per sec: 967 structures
+- **061** Smelter - Graphite 24 per sec: 418 structures
+- **062** Glass 60 per sec: 967 structures
+- **063** Smelter - Glass 24 per sec: 418 structures
+- **064** Crystal Silicon (Fractal) 120 per sec: 509 structures
+- **065** Crystal Silicon 30 per sec: 607 structures
+- **066** Silicon 60 per sec: 967 structures
+- **067** Smelter - Crystal Silicon 12 per sec: 260 structures
+- **068** Smelter - Silicon 120 per sec: 973 structures
+- **069** Smelter - Silicon 24 per sec: 418 structures
+- **070** Smelter - Steel 40 per sec: 701 structures
+- **071** Smelter - Steel 8 per sec: 260 structures
+- **072** Steel 20 per sec: 607 structures
+- **073** Smelter - Titanium 24 per sec: 418 structures
+- **074** Titanium 60 per sec: 967 structures
+- **075** Diamond (Coal) 30 per sec: 607 structures
+- **076** Diamonds (Kimberlite) 160 per sec: 975 structures
+- **077** Smelter - Diamond (Coal) 12 per sec: 260 structures
+- **078** General Smelter (set recipe yourself): 464 structures
 
 ## Blue science, motors, turbines
 
-- **077** Circuit 36: 180 structures
-- **078** Blue Science 30: 579 structures
-- **079** Mid Game Blue Science - v2: 153 structures
-- **080** Electric Motor 24: 1292 structures
-- **081** Electric Motor 32.5 per sec: 1282 structures
-- **082** Electromagnetic Turbine 12.5: 1480 structures
-- **083** Electromagnetic Turbine 15 per sec: 1322 structures
-- **084** Electromagnetic Turbine 18.75: 1480 structures
-- **085** Electromagnetic Turbine 3 per sec: 329 structures
-- **086** Electromagnetic Turbine 4 per sec: 357 structures
-- **087** Electromagnetic Turbine 9.4 per sec: 876 structures
-- **088** Super Magnetic Ring 30: 909 structures
-- **089** Super Magnetic Ring 37.5 per sec: 1159 structures
-- **090** Super-Magnetic Ring 19.2 per sec: 962 structures
+- **079** Circuit 36: 180 structures
+- **080** Blue Science 30: 579 structures
+- **081** Mid Game Blue Science - v2: 153 structures
+- **082** Electric Motor 24: 1292 structures
+- **083** Electric Motor 32.5 per sec: 1282 structures
+- **084** Electromagnetic Turbine 12.5: 1480 structures
+- **085** Electromagnetic Turbine 15 per sec: 1322 structures
+- **086** Electromagnetic Turbine 18.75: 1480 structures
+- **087** Electromagnetic Turbine 3 per sec: 329 structures
+- **088** Electromagnetic Turbine 4 per sec: 357 structures
+- **089** Electromagnetic Turbine 9.4 per sec: 876 structures
+- **090** Super Magnetic Ring 30: 909 structures
+- **091** Super Magnetic Ring 37.5 per sec: 1159 structures
+- **092** Super-Magnetic Ring 19.2 per sec: 962 structures
 
 ## Oil products, red science, hydrogen
 
-- **091** Plasma Refining 32.5: 613 structures
-- **092** Plastic 20.8: 1117 structures
-- **093** Plastic 4.8 per sec: 659 structures
-- **094** Sulfuric Acid 10 per sec: 1197 structures
-- **095** Graphene (Fire Ice) 48 per sed: 666 structures
-- **096** Graphene 32: 583 structures
-- **097** Graphene 40 per sec: 786 structures
-- **098** Graphene 8 per sec: 793 structures
-- **099** Graphene 80 per sec: 997 structures
-- **100** Graphene Starter - v2: 427 structures
-- **101** Red Science 1 of 8: 103 structures
-- **102** Red Science 2 of 8: 99 structures
-- **103** Red Science 3 of 8: 92 structures
-- **104** Red Science 4 of 8: 92 structures
-- **105** Red Science 5 of 8: 146 structures
-- **106** Red Science 6 of 8: 146 structures
-- **107** Red Science 7 of 8: 107 structures
-- **108** Red Science 8 of 8: 104 structures
-- **109** Red Science Complete: 867 structures
-- **110** Red Science 30: 448 structures
-- **111** 216MW Hydrogen Power: 353 structures
-- **112** Hydrogen Fuel 8 per sec: 438 structures
-- **113** Fractionator: 362 structures
-- **114** Fractionator 28.8: 889 structures
-- **115** Fractionator 43.2 per sec: 723 structures
-- **116** Refractionator 48: 842 structures
-- **117** Refractionator 57.6: 897 structures
+- **093** Plasma Refining 32.5: 613 structures
+- **094** Plastic 20.8: 1117 structures
+- **095** Plastic 4.8 per sec: 659 structures
+- **096** Sulfuric Acid 10 per sec: 1197 structures
+- **097** Graphene (Fire Ice) 48 per sed: 666 structures
+- **098** Graphene 32: 583 structures
+- **099** Graphene 40 per sec: 786 structures
+- **100** Graphene 8 per sec: 793 structures
+- **101** Graphene 80 per sec: 997 structures
+- **102** Graphene Starter - v2: 427 structures
+- **103** Red Science 1 of 8: 103 structures
+- **104** Red Science 2 of 8: 99 structures
+- **105** Red Science 3 of 8: 92 structures
+- **106** Red Science 4 of 8: 92 structures
+- **107** Red Science 5 of 8: 146 structures
+- **108** Red Science 6 of 8: 146 structures
+- **109** Red Science 7 of 8: 107 structures
+- **110** Red Science 8 of 8: 104 structures
+- **111** Red Science Complete: 867 structures
+- **112** Red Science 30: 448 structures
+- **113** 216MW Hydrogen Power: 353 structures
+- **114** Hydrogen Fuel 8 per sec: 438 structures
+- **115** Fractionator: 362 structures
+- **116** Fractionator 28.8: 889 structures
+- **117** Fractionator 43.2 per sec: 723 structures
+- **118** Refractionator 48: 842 structures
+- **119** Refractionator 57.6: 897 structures
 
 ## Titanium, yellow science, interstellar logistics
 
-- **118** Titanium Alloy 35 per sec: 1369 structures
-- **119** Titanium Alloy 60: 1169 structures
-- **120** Titanium Alloy 7.2 per sec: 1201 structures
-- **121** Titanium Crystal 24: 744 structures
-- **122** Titanium Glass 33: 833 structures
-- **123** Titanium Glass 54: 1274 structures
-- **124** Frame Material 26.25: 1469 structures
-- **125** Frame Material 9.6 per sec: 948 structures
-- **126** Organic Crystal Mid Game x 24: 543 structures
-- **127** Organic Crystal Mid Game x 24 - v1: 774 structures
-- **128** Structure Matrix (YELLOW) (Final) 5 per sec: 511 structures
-- **129** Structure Matrix (YELLOW) (Initial) 5 per sec: 545 structures
-- **130** Yellow Science + Proliferator: 389 structures
-- **131** Yellow Science 1 of 3: 501 structures
-- **132** Yellow Science 2 of 3: 508 structures
-- **133** Yellow Science 3 of 3: 292 structures
-- **134** Yellow Science 30: 512 structures
-- **135** Interstellar Station Part 1: 593 structures [Phase 3]
-- **136** Interstellar Station Part 2: 591 structures [Phase 3]
+- **120** Titanium Alloy 35 per sec: 1369 structures
+- **121** Titanium Alloy 60: 1169 structures
+- **122** Titanium Alloy 7.2 per sec: 1201 structures
+- **123** Titanium Crystal 24: 744 structures
+- **124** Titanium Glass 33: 833 structures
+- **125** Titanium Glass 54: 1274 structures
+- **126** Frame Material 26.25: 1469 structures
+- **127** Frame Material 9.6 per sec: 948 structures
+- **128** Organic Crystal Mid Game x 24: 543 structures
+- **129** Organic Crystal Mid Game x 24 - v1: 774 structures
+- **130** Structure Matrix (YELLOW) (Final) 5 per sec: 511 structures
+- **131** Structure Matrix (YELLOW) (Initial) 5 per sec: 545 structures
+- **132** Yellow Science + Proliferator: 389 structures
+- **133** Yellow Science 1 of 3: 501 structures
+- **134** Yellow Science 2 of 3: 508 structures
+- **135** Yellow Science 3 of 3: 292 structures
+- **136** Yellow Science 30: 512 structures
 - **137** Jumpstart Interstellar Logistics Station: 1185 structures
 - **138** Mid Hub + ILS: 1079 structures
 - **139** Generic 2 Item 48 Assembler Build: 651 structures
