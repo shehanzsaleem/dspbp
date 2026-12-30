@@ -38,9 +38,9 @@ alternatives. For what to actually build next, follow the route in `DSP_PERFECT_
 ## Red science, foundation patches, oil and power
 
 - **022** Red Science 90 per min (place twice): 290 structures
-- **023** Foundations Patch (larger): foundations only
-- **024** Early Foundations - v3: foundations only
-- **025** Starter Oil - v2: 107 structures
+- **023** Sorter Mk3 Upgrade (add after #09): 154 structures
+- **024** Foundations Patch (larger): foundations only
+- **025** Early Foundations - v3: foundations only
 - **026** 24 Refineries Blueprint: 627 structures
 - **027** Wind Turbine for Planet - v1: 339 structures
 - **028** 24 Thermal Power Plants (Coal and Refined Oil): 98 structures

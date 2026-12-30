@@ -43,7 +43,7 @@ Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150
 
 - **Before step 8**, research Steel Smelting and whatever unlocks foundations.
 - **Foundation patches:** turn on "Foundations fill depressions only" to use fewer. The larger patch is
-  `023 - Foundations Patch (larger)`.
+  `024 - Foundations Patch (larger)`.
 - **Power is tight early.** Step 1 needs about 1.9 MW and step 2 about 5.2 MW, or roughly 7 and 18 turbines at 300 kW each.
   With less power they still run, only slower.
 - **Collect turbines before step 7.** A turbine costs 6 iron ingots, 1 gear and 3 magnetic coils, so 150 of them
@@ -97,12 +97,18 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
    - **Watch the tank.** It holds 10,000, about 28 minutes of oil if nothing is burned and 1 to 2 hours on its own grid.
      Before it fills, put more load on that grid (the polar labs, for example) or add a tank.
    - With the starter's 60/min, blue totals 240/min. A third stamp would bring red to 270/min, enough for all 12 labs.
-3. `034 - Starter 10 Energetic Graphene` (95) and `028 - 24 Thermal Power Plants (Coal and Refined Oil)` (98) are optional.
-4. **Later alternative:** `100 - Red Science 1 of 8` through `107 - Red Science 8 of 8`, or `108 - Red Science Complete`
+3. `023 - Sorter Mk3 Upgrade (add after #09)` (154, needs Lv2): about 22 Mk.III sorters/min.
+   - **Research first:** the techs for Mk.II sorters, Mk.III sorters and electromagnetic turbines. The last two need red cubes.
+   - **Placing:** it continues the iron, circuit and coil belts from the end of `016 - #09 Monitor + Lab + Tank`. Its iron
+     belt starts one tile early, because the iron belt in #09 is one tile shorter.
+   - **Left box:** Mk.I sorters. The assembler fills only 2 stacks, so put the old ones from your inventory here after
+     upgrading. **Right box:** finished Mk.III sorters, up to 2000.
+4. `034 - Starter 10 Energetic Graphene` (95) and `028 - 24 Thermal Power Plants (Coal and Refined Oil)` (98) are optional.
+5. **Later alternative:** `100 - Red Science 1 of 8` through `107 - Red Science 8 of 8`, or `108 - Red Science Complete`
    (867, needs Lv3). They need no coal and far less oil, but use X-ray Cracking, which costs 400 red cubes.
-5. **Unlock the 900 limit (Lv3).** Most of what follows needs it.
-6. `026 - 24 Refineries Blueprint` (627), then remove the starter oil.
-7. `036 - X Ray Cracking Starter - v2` (336).
+6. **Unlock the 900 limit (Lv3).** Most of what follows needs it.
+7. `026 - 24 Refineries Blueprint` (627), then remove the starter oil.
+8. `036 - X Ray Cracking Starter - v2` (336).
 
 ### 4. Titanium, yellow science and interstellar logistics
 
@@ -147,7 +153,6 @@ Start proliferator with `171 - Self Proliferator` (68) and `167 - Proliferator M
 ### Still to sort out
 
 - Steps 6 and 7 are chosen from what each blueprint contains. They have not been checked against a real playthrough.
-- `025 - Starter Oil - v2` is an exact copy of `021 - Starter Oil`.
 - `032 - Circuit Board 360 per sec (needs Dark Fog assembler)` cannot be built in this run.
 - `217 - 1. Polar HUB (Dark Fog)`, `222 - 5. Polar HUB (Complete)` and `225 - Polar HUB (Dark Fog materials)` include
   combat buildings. `224 - New Polar HUB - Logistics Bots` does not.
