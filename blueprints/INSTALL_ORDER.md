@@ -46,7 +46,7 @@ alternatives. For what to actually build next, follow the route in `DSP_PERFECT_
 
 - **025** Starter Yellow Science (hand-carry Titanium): 736 structures [Phase 1 and 2]
 - **026** Interstellar Station Part 1: 593 structures [Phase 3]
-- **027** Interstellar Station Part 2: 591 structures [Phase 3]
+- **027** Interstellar Station Part 2: 599 structures [Phase 3]
 
 ## Later: foundations, oil, power, belts and sorters
 

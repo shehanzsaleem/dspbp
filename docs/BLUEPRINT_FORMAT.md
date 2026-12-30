@@ -60,6 +60,10 @@ grid does not change, is 161 cells north to south. A blueprint taller than that 
 **No object** is 4294967295 (-1). **Belts:** each tile's output object is the next tile, output-to slot 1; the last tile
 has no output and slot 0. Eastbound yaw is 90; corners keep slot 1 and take the halfway yaw (east to north = 45). Two parameters `(item ID, 0)` put an icon on a tile.
 
+**Joining two blueprints:** players report that pasted belts connect to existing ones only with exactly one tile of
+overlap (*unconfirmed*). `Interstellar Station Part 2` has 8 belts extended one tile west for this, so its x = 4 lies on
+Part 1's x = 43, and its y = 0 on Part 1's y = 1. The pair then equals `Jumpstart Interstellar Logistics Station`.
+
 **Sorters** run from (x, y) on the input object to (x2, y2) on the output object. The slot is -1 for a belt. The single
 parameter is the length, 1 to 3 cells. Mk.I moves 1.5 items/s divided by its length.
 

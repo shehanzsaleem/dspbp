@@ -133,10 +133,12 @@ Then go straight to part 4. Keep the starter oil: yellow science needs its refin
 3. Spend the first 80 yellow cubes on High-Strength Titanium Alloy (plus 800 blue and 800 red) and the next 120 on
    Interstellar Logistics System (plus 1200 blue and 1200 red). It also needs Planetary Logistics System and
    Reinforced Thruster; check their cube costs in the game.
-4. `026 - Interstellar Station Part 1` (593), then `027 - Interstellar Station Part 2` (591). Together they make your first
+4. `026 - Interstellar Station Part 1` (593), then `027 - Interstellar Station Part 2` (599). Together they make your first
    stations and vessels, but no science. Part 2 smelts titanium ore; ingots can go straight on its titanium ingot belt.
    `137 - Jumpstart Interstellar Logistics Station` (1185, needs the level
    after Lv3) is a single-stamp alternative.
+   - **To join them:** Part 1 first. Then place Part 2 on its right, facing the same way, so the 8 belt ends on Part 2's left
+     edge sit exactly on the 8 belt ends on Part 1's right edge: one tile of overlap, no more.
 5. Titanium budget, in ingots: 600 for 200 yellow cubes, 80 per station and 20 per vessel. Two stations and one vessel
    come to 780; the rest of the 1,200 covers what sits on belts and in machines.
 6. Link titanium and silicon imports. **From here everything can be fed by stations.**
