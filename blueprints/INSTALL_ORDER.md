@@ -38,7 +38,7 @@ alternatives. For what to actually build next, follow the route in `DSP_PERFECT_
 ## Red science, foundation patches, oil and power
 
 - **022** Red Science 90 per min (place twice): 290 structures
-- **023** Sorter Mk3 Add-on (under #05 sorter box): 22 structures
+- **023** Sorter Mk3 Factory from Ore 30 per min: 211 structures
 - **024** Foundations Patch (larger): foundations only
 - **025** Early Foundations - v3: foundations only
 - **026** 24 Refineries Blueprint: 627 structures

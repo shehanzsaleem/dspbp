@@ -97,13 +97,11 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
    - **Watch the tank.** It holds 10,000, about 28 minutes of oil if nothing is burned and 1 to 2 hours on its own grid.
      Before it fills, put more load on that grid (the polar labs, for example) or add a tank.
    - With the starter's 60/min, blue totals 240/min. A third stamp would bring red to 270/min, enough for all 12 labs.
-3. `023 - Sorter Mk3 Add-on (under #05 sorter box)` (22): two assemblers, Mk.I to Mk.II to Mk.III, up to 30/min.
+3. `023 - Sorter Mk3 Factory from Ore 30 per min` (211, needs Lv2): stands alone, all Mk.I machines, about 5 MW.
    - **Research first:** the techs for Mk.II sorters, Mk.III sorters and electromagnetic turbines.
-   - **Placing:** its top box goes exactly on the Mk.I sorter box of `012 - #05 Belt+Sorter+Assembler`. If the game refuses,
-     remove that box, paste, and put back the one sorter that filled it.
-   - **Motors:** run a belt from the motor box of `015 - #08 Power + Engine + Pump` to the motor belt.
-   - **Turbines:** nothing in the hub makes them. Fill the bottom box by hand: one turbine per two sorters.
-   - **Old Mk.I sorters:** after upgrading, put them in the top box to turn them into Mk.III.
+   - **Feed it** 4.5 iron ore/s and 0.9 copper ore/s. It makes its own motors, turbines, gears, coils and circuits.
+   - **Boxes:** the left one collects Mk.III sorters. The right one is optional: put old Mk.I sorters in it after upgrading
+     and they become Mk.III.
 4. `034 - Starter 10 Energetic Graphene` (95) and `028 - 24 Thermal Power Plants (Coal and Refined Oil)` (98) are optional.
 5. **Later alternative:** `100 - Red Science 1 of 8` through `107 - Red Science 8 of 8`, or `108 - Red Science Complete`
    (867, needs Lv3). They need no coal and far less oil, but use X-ray Cracking, which costs 400 red cubes.

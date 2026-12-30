@@ -356,24 +356,55 @@ def red():
 
 
 def sorters_mk3():
-    """Two assemblers below the Mk.I sorter box of "#05": Mk.I -> Mk.II -> Mk.III, up to 30 per min.
+    """30 Mk.III sorters per min from ore. Two motor assemblers and the gear assembler run flat out.
 
-    The top box is that existing box, included so the first sorter has something to attach to. Motors arrive by
-    belt from the motor box of "#08". Nothing in the hub makes turbines, so their box is filled by hand.
+    Per second: 4.5 iron ore -> 3.25 iron + 1.25 magnets; 0.875 copper ore; 0.75 gears, 0.75 motors, 1.25 coils,
+    0.5 circuits, 0.25 turbines, 0.5 of each sorter tier.
     """
     p = Plan()
-    mk1 = p.depot(2, 8, 28)
-    mk2 = p.machine(ASM, 2, 4, "SorterMKII")
-    mk3 = p.machine(ASM, 6, 4, "SorterMKIII")
-    done = p.depot(10, 4, 0)
-    turbines = p.depot(6, 0, 0)
-    p.path((12, 2), (2, 2), label="ElectricMotor")
-    p.sorter((mk1, 7), (mk2, 1))
-    p.sorter((2, 2), (mk2, 7))
-    p.sorter((mk2, 4), (mk3, 10))
-    p.sorter((turbines, 1), (mk3, 7))
-    p.sorter((mk3, 4), (done, 10))
-    p.tower(4, 6)
+    p.belt(0, 36, -1, "IronOre")
+    p.belt(1, 31, 3, "IronIngot")
+    p.belt(33, 37, 3, "Magnet")
+    p.belt(3, 22, 7, "ElectricMotor")
+    p.belt(27, 37, 7, "CopperIngot")
+    p.path((38, 8), (2, 8), label="MagneticCoil")
+    p.belt(22, 27, 12, "CopperOre")
+    for x in (1, 4, 8, 12, 33, 36):
+        m = p.machine(SMELTER, x, 1, "IronIngot" if x < 20 else "Magnet")
+        p.sorter((x, -1), (m, 7))
+        p.sorter((m, 1), (x, 3))
+    copper = p.machine(SMELTER, 27, 10, "CopperIngot")
+    p.sorter((27, 12), (copper, 1))
+    p.sorter((copper, 7), (27, 7))
+    p.sorter((copper, 6), (28, 7))
+    motor1, gear, motor2, turbine, mk3, mk2, mk1, circuit, coil = [p.machine(ASM, x, 5, recipe) for x, recipe in (
+        (2, "ElectricMotor"), (6, "Gear"), (10, "ElectricMotor"), (14, "ElectromagneticTurbine"),
+        (18, "SorterMKIII"), (22, "SorterMKII"), (26, "SorterMKI"), (30, "CircuitBoard"), (37, "MagneticCoil"))]
+    for m in (motor1, gear, motor2, mk1, circuit, coil):
+        p.sorter((m["local_offset_x"], 3), (m, 7))
+    for m in (motor1, motor2, turbine):
+        p.sorter((m["local_offset_x"], 8), (m, 1))
+    for m in (motor1, motor2):
+        p.sorter((m, 2), (m["local_offset_x"] + 1, 7))
+    for m in (circuit, coil):
+        p.sorter((m["local_offset_x"], 7), (m, 1))
+    p.sorter((coil, 0), (36, 8))
+    p.sorter((coil, 2), (38, 8))
+    p.sorter((13, 7), (turbine, 0))
+    p.sorter((22, 7), (mk2, 1))
+    for a, b in ((gear, motor1), (circuit, mk1), (mk1, mk2), (mk2, mk3)):  # to the machine on the left
+        p.sorter((a, 10), (b, 4))
+    for a, b in ((gear, motor2), (turbine, mk3)):  # to the machine on the right
+        p.sorter((a, 4), (b, 10))
+    done = p.depot(18, 1, 0)
+    p.sorter((mk3, 7), (done, 1))
+    old = p.depot(22, 1, 0)  # optional: old Mk.I sorters, put in by hand
+    p.sorter((old, 1), (mk2, 7))
+    for x, y in ((6, 1), (12, 5), (16, 9), (24, 10), (33, 5), (30, 1)):
+        p.tower(x, y)
+    for b in p.b:  # the lowest row must be y = 0
+        b["header"]["local_offset_y"] += 1
+        b["header"]["local_offset_y2"] += 1
     return p
 
 
@@ -472,10 +503,10 @@ if __name__ == "__main__":
                "Crude oil 6 per sec and coal 6 per sec in (one full Mk.I belt each). Makes 90 red cubes per min. "
                "Place twice for 180. Refined oil is burned for power, about 19 MW made and used; the tank takes "
                "the rest. Empty or add tanks before it fills, or the refineries stop.", ["EnergyMatrix"])
-    k = out / "023 - Sorter Mk3 Add-on (under #05 sorter box).txt"
-    sorters_mk3().save(k, "Sorter Mk3 Add-on (under #05 sorter box)",
-                       "Two assemblers: Mk.I to Mk.II to Mk.III. The top box is the sorter box you already have in #05. "
-                       "Run a belt from the motor box in #08 to the motor belt. Fill the bottom box with electromagnetic "
-                       "turbines by hand. Finished Mk.III sorters go to the right box.", ["SorterMKIII"])
+    k = out / "023 - Sorter Mk3 Factory from Ore 30 per min.txt"
+    sorters_mk3().save(k, "Sorter Mk3 Factory from Ore 30 per min",
+                       "Iron ore 4.5 per sec and copper ore 0.9 per sec in. Makes 30 Mk.III sorters per min into the left "
+                       "box. The right box is optional: put old Mk.I sorters in it and they are upgraded too. "
+                       "Needs about 5 MW.", ["SorterMKIII"])
     for f in (a, b, w, g, q, e, k):
         check(f)
