@@ -50,8 +50,9 @@ Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150
   take about 900 iron, 150 gears and 450 coils. The hub's circuits, coils and gears feed this. Place the block near the
   equator, on land, and join it to the base with a Tesla Tower.
 - **Optional:** `006 - #3.1 Storage (optional)` and `008 - #4.1 Gears (optional)`.
-- **Later:** `017 - #10 Steel Smelting` uses Mk.II belts and Mk.III sorters. `018 - #11 Chemicals` (298) and
-  `019 - #12 Logistics Drone Upgrade` (247) also use Mk.II assemblers, and need Mass Construction Lv2.
+- **Later:** `018 - #11 Chemicals` (298) and `019 - #12 Logistics Drone Upgrade` (247) use only Mk.I belts, sorters and
+  assemblers, but need Mass Construction Lv2 for their size. `017 - #10 Steel Smelting` (106) still uses Mk.II belts
+  and Mk.III sorters.
 
 #### Run times
 
