@@ -13,7 +13,7 @@ Read `docs/BLUEPRINT_FORMAT.md` before reading or generating blueprints, and `DS
 - The game folder `F:\Documents\Dyson Sphere Program\Blueprint` is what the user plays from. Finished changes must be
   there as well as in `blueprints/`; compare hashes afterwards. Never copy or delete its `steam_autocloud.vdf`.
 - Before renaming or overwriting, check both folders still match: the user may have saved new blueprints in the game.
-- Numbers run 001 upwards with no gaps. After any change run `python tools/bp_install_order.py`, then copy the
+- Numbers run 001 upwards with no gaps, across the main folder and the `Phase ...` folders together. After any change run `python tools/bp_install_order.py`, then copy the
   library's `.md` files to the game folder.
 - File names can be wrong. Check contents with `python tools/bp_format.py "<file>"`.
 - Generated blueprints cannot be tested here. Say so until the user has pasted them in the game.

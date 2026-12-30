@@ -22,6 +22,9 @@
 Follow this from top to bottom. `INSTALL_ORDER.md` lists the whole library; this picks one path through it.
 Sizes are structure counts, and must fit your Mass Construction level (Lv1 = 150, Lv2 = 300, Lv3 = 900).
 
+**Folders:** parts 1 to 3 and the yellow starter are in `Phase 1 and 2 - Blue and Red Science/`, which ends at your first yellow cubes. The station
+pair is in `Phase 3 - Interstellar Stations/`. Everything later is in the main folder.
+
 ### 1. Starter base (Mass Construction Lv1)
 
 | Step | Blueprint | Size | Why |
@@ -122,13 +125,20 @@ Research Mass Construction Lv2 first (300 blue cubes): everything here except st
 
 ### 4. Titanium, yellow science and interstellar logistics
 
-1. Carry titanium home by hand; bring plenty of hydrogen for the trip.
-2. `039 - Starter Yellow Science (hand-carry Titanium)` (736).
-3. Spend the first 80 yellow cubes on Titanium Alloy and the next 120 on Interstellar Logistics.
+1. Carry about 1,200 titanium ingots home by hand; bring plenty of hydrogen for the trip.
+2. `039 - Starter Yellow Science (hand-carry Titanium)` (736). **This ends phase 2.**
+   - Its 8 labs make yellow cubes but do no research. Carry the cubes to the polar labs.
+   - It has no box for titanium: put one, with a sorter, at the start of the belt marked titanium ingot.
+   - Its other inputs are water, refined oil and graphite. Proliferator is optional, but it includes 9 spray coaters.
+3. Spend the first 80 yellow cubes on High-Strength Titanium Alloy (plus 800 blue and 800 red) and the next 120 on
+   Interstellar Logistics System (plus 1200 blue and 1200 red). It also needs Planetary Logistics System and
+   Reinforced Thruster; check their cube costs in the game.
 4. `135 - Interstellar Station Part 1` (593), then `136 - Interstellar Station Part 2` (591). Together they make your first
-   stations and vessels. `137 - Jumpstart Interstellar Logistics Station` (1185, needs the level
+   stations and vessels, but no science. Part 2 smelts titanium ore; ingots can go straight on its titanium ingot belt.
+   `137 - Jumpstart Interstellar Logistics Station` (1185, needs the level
    after Lv3) is a single-stamp alternative.
-5. Budget about 1000 titanium ingots: 320 for two stations, 480 for four vessels, the rest for science.
+5. Titanium budget, in ingots: 600 for 200 yellow cubes, 80 per station and 20 per vessel. Two stations and one vessel
+   come to 780; the rest of the 1,200 covers what sits on belts and in machines.
 6. Link titanium and silicon imports. **From here everything can be fed by stations.**
 
 ### 5. Mid game
